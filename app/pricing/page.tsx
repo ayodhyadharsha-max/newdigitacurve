@@ -9,6 +9,39 @@ export const metadata = {
   },
 };
 
+
+const pricingSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://www.digitacurve.com',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Pricing & Packages',
+          item: 'https://www.digitacurve.com/pricing',
+        },
+      ],
+    },
+    {
+      '@type': 'PriceSpecification',
+      name: 'Digitacurve Growth Packages',
+      description: 'Transparent fixed pricing for custom website development, SEO, and performance marketing in India.',
+      priceCurrency: 'INR',
+      minPrice: '24999',
+      maxPrice: '99999',
+      url: 'https://www.digitacurve.com/pricing',
+    },
+  ],
+};
+
 export default function PricingPage() {
   const plans = [
     {
@@ -62,6 +95,7 @@ export default function PricingPage() {
 
   return (
     <div className="min-h-screen bg-white text-slate-900 selection:bg-blue-600 selection:text-white">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pricingSchema) }} />
       <section className="relative pt-24 pb-20 overflow-hidden border-b border-slate-200 text-center">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-6">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-600 font-mono text-xs font-bold">

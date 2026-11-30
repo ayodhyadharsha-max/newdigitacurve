@@ -73,6 +73,98 @@ export const metadata = {
   },
 };
 
+
+const digitalMarketingSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://www.digitacurve.com',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Digital Marketing & SEO',
+          item: 'https://www.digitacurve.com/digital-marketing',
+        },
+      ],
+    },
+    {
+      '@type': 'Service',
+      '@id': 'https://www.digitacurve.com/digital-marketing#service',
+      name: 'Digital Marketing & SEO Agency India',
+      serviceType: 'Search Engine Optimization, Google Ads, Meta Ads, Influencer Marketing, Social Media Marketing',
+      provider: {
+        '@type': 'Organization',
+        name: 'Digitacurve',
+        url: 'https://www.digitacurve.com',
+        logo: 'https://www.digitacurve.com/media/logo-v2.png',
+        telephone: '+91-9315822996',
+        founder: {
+          '@type': 'Person',
+          name: 'Rishabh Jaiswal',
+        },
+      },
+      areaServed: [
+        { '@type': 'Country', name: 'India', sameAs: 'https://en.wikipedia.org/wiki/India' },
+        { '@type': 'City', name: 'Ahmedabad', sameAs: 'https://en.wikipedia.org/wiki/Ahmedabad' },
+        { '@type': 'City', name: 'Surat', sameAs: 'https://en.wikipedia.org/wiki/Surat' },
+        { '@type': 'City', name: 'Vadodara', sameAs: 'https://en.wikipedia.org/wiki/Vadodara' },
+        { '@type': 'City', name: 'Pune', sameAs: 'https://en.wikipedia.org/wiki/Pune' },
+        { '@type': 'City', name: 'Jaipur', sameAs: 'https://en.wikipedia.org/wiki/Jaipur' },
+        { '@type': 'City', name: 'Indore', sameAs: 'https://en.wikipedia.org/wiki/Indore' },
+        { '@type': 'City', name: 'Lucknow', sameAs: 'https://en.wikipedia.org/wiki/Lucknow' },
+        { '@type': 'City', name: 'Noida', sameAs: 'https://en.wikipedia.org/wiki/Noida' },
+        { '@type': 'AdministrativeArea', name: 'Delhi NCR', sameAs: 'https://en.wikipedia.org/wiki/National_Capital_Region_(India)' },
+      ],
+      description:
+        'Digitacurve is India leading data-driven digital marketing and SEO agency specializing in Google Ads, Meta ads, influencer marketing, local Google Maps 3-pack dominance, and accountable B2B lead generation.',
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What digital marketing services does Digitacurve deliver in India?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Digitacurve delivers 360-degree digital marketing services including Technical SEO audits, local Google Maps 3-Pack optimization, certified Google PPC Search & Performance Max management, Meta (Instagram/Facebook) advertising, influencer marketing campaigns, and conversion rate optimization (CRO).',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How does Digitacurve filter out junk or unqualified leads from ad campaigns?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Digitacurve employs a strict pre-qualification funnel: disabling low-quality placements like Audience Network, setting minimum budget qualifiers (₹30k+/mo), enforcing 10-digit phone verification, excluding non-business age groups, and implementing server-side Meta Conversions API (CAPI) to optimize ad algorithms for verified buyers.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How long does it take to see results from SEO and performance marketing?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Performance advertising (Google Ads and Meta Ads) generates qualified inbound inquiries within 48 to 72 hours of campaign launch. Technical SEO and local Google Maps rankings typically show measurable keyword rank improvements and organic traffic gains within 45 to 90 days.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which regional cities does Digitacurve provide SEO and social media marketing for?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'We provide specialized regional SEO, influencer marketing, and paid ad management across Ahmedabad, Surat, Vadodara, Pune, Jaipur, Indore, Lucknow, Delhi NCR, Noida, Gurugram, and pan-India with local language ad variants and geotargeted radius bids.',
+          },
+        },
+      ],
+    },
+  ],
+};
+
 export default function DigitalMarketingPage() {
   const services = [
     {
@@ -127,6 +219,7 @@ export default function DigitalMarketingPage() {
 
   return (
     <div className="min-h-screen bg-white text-slate-900 selection:bg-blue-600 selection:text-white">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(digitalMarketingSchema) }} />
       {/* Hero Section */}
       <section className="relative pt-24 pb-20 overflow-hidden border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">

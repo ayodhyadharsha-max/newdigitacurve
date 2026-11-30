@@ -32,6 +32,98 @@ export const metadata = {
   },
 };
 
+
+const webDevSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://www.digitacurve.com',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Website Development',
+          item: 'https://www.digitacurve.com/web-development',
+        },
+      ],
+    },
+    {
+      '@type': 'Service',
+      '@id': 'https://www.digitacurve.com/web-development#service',
+      name: 'Website Development Company India',
+      serviceType: 'Next.js 15 Web Applications, Shopify E-Commerce, WordPress Modernization',
+      provider: {
+        '@type': 'Organization',
+        name: 'Digitacurve',
+        url: 'https://www.digitacurve.com',
+        logo: 'https://www.digitacurve.com/media/logo-v2.png',
+        telephone: '+91-9315822996',
+        founder: {
+          '@type': 'Person',
+          name: 'Rishabh Jaiswal',
+        },
+      },
+      areaServed: [
+        { '@type': 'Country', name: 'India', sameAs: 'https://en.wikipedia.org/wiki/India' },
+        { '@type': 'City', name: 'Ahmedabad', sameAs: 'https://en.wikipedia.org/wiki/Ahmedabad' },
+        { '@type': 'City', name: 'Surat', sameAs: 'https://en.wikipedia.org/wiki/Surat' },
+        { '@type': 'City', name: 'Vadodara', sameAs: 'https://en.wikipedia.org/wiki/Vadodara' },
+        { '@type': 'City', name: 'Pune', sameAs: 'https://en.wikipedia.org/wiki/Pune' },
+        { '@type': 'City', name: 'Jaipur', sameAs: 'https://en.wikipedia.org/wiki/Jaipur' },
+        { '@type': 'City', name: 'Indore', sameAs: 'https://en.wikipedia.org/wiki/Indore' },
+        { '@type': 'City', name: 'Lucknow', sameAs: 'https://en.wikipedia.org/wiki/Lucknow' },
+        { '@type': 'City', name: 'Noida', sameAs: 'https://en.wikipedia.org/wiki/Noida' },
+        { '@type': 'AdministrativeArea', name: 'Delhi NCR', sameAs: 'https://en.wikipedia.org/wiki/National_Capital_Region_(India)' },
+      ],
+      description:
+        'Digitacurve is India premier web development agency engineering custom Next.js 15 web applications, high-converting Shopify e-commerce portals, and headless WordPress architectures with sub-second LCP speeds.',
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What technologies does Digitacurve use for custom website development?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Digitacurve specializes in Next.js 15, React 19, TypeScript, Tailwind CSS, Shopify Liquid & Hydrogen, Node.js, and edge-deployed cloud databases. Our web applications achieve 99+ mobile Google PageSpeed scores with sub-0.8s Largest Contentful Paint (LCP).',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How does Next.js compare to traditional WordPress for business websites?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Next.js pre-renders pages as static HTML and edge-serves content globally, delivering 4x to 6x faster load times than traditional PHP-based WordPress sites. It eliminates plugin bloat, prevents security vulnerabilities, and dramatically improves Google Core Web Vitals and SEO rankings.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which Indian cities does Digitacurve provide website development services in?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Digitacurve provides dedicated website development, custom Shopify engineering, and corporate web application services across major commercial hubs including Ahmedabad, Surat, Vadodara, Pune, Jaipur, Indore, Lucknow, Noida, Gurugram, Delhi NCR, and pan-India.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can you migrate our existing WordPress or PHP website to Next.js without losing search rankings?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. Digitacurve executes seamless WordPress-to-Next.js migrations with exact 1-to-1 URL slug mapping, 301 redirect mapping, canonical preservation, and upgraded Schema.org structured data, typically boosting search traffic by 35% to 80% due to speed improvements.',
+          },
+        },
+      ],
+    },
+  ],
+};
+
 export default function WebDevelopmentPage() {
   const capabilities = [
     {
@@ -97,6 +189,7 @@ export default function WebDevelopmentPage() {
 
   return (
     <div className="min-h-screen bg-white text-slate-900 selection:bg-blue-600 selection:text-white">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webDevSchema) }} />
       {/* Hero Section */}
       <section className="relative pt-24 pb-20 overflow-hidden border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
