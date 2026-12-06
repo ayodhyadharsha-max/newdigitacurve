@@ -55,7 +55,7 @@ export default function Footer() {
           <div className="lg:col-span-4 space-y-5">
             <Link href="/" className="inline-block">
               <img
-                src="/media/logo-dark.png?v=5"
+                src="/media/logo-dark.png?v=6"
                 alt="Digitacurve Logo"
                 className="h-9 sm:h-10 w-auto object-contain"
               />

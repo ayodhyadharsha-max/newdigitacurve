@@ -80,8 +80,8 @@ export default function MeetAiWidget() {
           {/* Drawer Header */}
           <div className="p-4 bg-white/60 backdrop-blur-xl border-b border-white/80 flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded-full bg-blue-600 flex items-center justify-center font-black text-xs text-white shadow-md">
-                DC
+              <div className="w-8 h-8 rounded-full bg-white border border-slate-200 flex items-center justify-center shadow-md overflow-hidden p-1">
+                <img src="/images/logo-icon.png?v=6" alt="Digitacurve" className="w-full h-full object-contain" />
               </div>
               <div>
                 <div className="text-xs font-black text-slate-900 flex items-center gap-1.5">
@@ -199,8 +199,8 @@ export default function MeetAiWidget() {
           onClick={() => setIsOpen(!isOpen)}
           className="group bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-full liquid-glass-button border border-white/40 flex items-center gap-3 transition-all hover:scale-105 shadow-xl shadow-blue-600/30"
         >
-          <div className="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center font-black text-xs text-white">
-            DC
+          <div className="w-8 h-8 rounded-full bg-white flex items-center justify-center shadow-sm overflow-hidden p-1">
+            <img src="/images/logo-icon.png?v=6" alt="Digitacurve" className="w-full h-full object-contain" />
           </div>
           <div className="hidden sm:flex flex-col items-start pr-2">
             <span className="text-xs font-black tracking-tight leading-none">

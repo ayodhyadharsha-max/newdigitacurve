@@ -113,11 +113,11 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: '/favicon.ico?v=3' },
-      { url: '/icon.png?v=3', type: 'image/png' },
+      { url: '/favicon.ico?v=6' },
+      { url: '/icon.png?v=6', type: 'image/png' },
     ],
-    shortcut: '/favicon.ico?v=3',
-    apple: '/apple-icon.png?v=3',
+    shortcut: '/favicon.ico?v=6',
+    apple: '/apple-icon.png?v=6',
   },
   verification: {
     google: [
