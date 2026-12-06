@@ -1,9 +1,10 @@
 import Link from 'next/link';
 import { ArrowUpRight, Plane, Compass, CreditCard, Globe } from 'lucide-react';
+import QuickAuditForm from '@/components/QuickAuditForm';
 
 export const metadata = {
-  title: 'Travel Agency Website & Booking Engine Development Noida | Digitacurve',
-  description: 'Custom travel agency web development, tour booking engines, package showcases, and performance marketing for travel operators in Noida & India.',
+  title: 'Travel Agency Digital Marketing | Tour Websites & Lead Generation India',
+  description: 'Specialized Travel Agency Digital Marketing in India: tour package booking websites, Google Ads for travel agencies, SEO, and WhatsApp itinerary lead funnels.',
   alternates: {
     canonical: 'https://www.digitacurve.com/solutions/travel-tourism',
   },
@@ -38,13 +39,13 @@ export default function TravelTourismPage() {
               <span>INDUSTRY SOLUTION / TRAVEL &amp; TOURISM</span>
             </div>
             <h1 className="text-5xl sm:text-7xl font-black tracking-tight leading-[0.95] uppercase text-slate-900">
-              TRAVEL &amp; TOURISM <br />
+              TRAVEL AGENCY <br />
               <span className="text-cyan-600 italic">
-                BOOKING ENGINES.
+                DIGITAL MARKETING.
               </span>
             </h1>
             <p className="text-slate-600 text-lg sm:text-xl font-light leading-relaxed">
-              Transform your travel agency with automated booking workflows, stunning itinerary pages, and targeted traveler lead funnels.
+              Capture seasonal holiday bookings, honeymoon packages, and corporate tours with fast travel websites, SEO, Google Ads, and automated WhatsApp inquiry funnels.
             </p>
             <div className="flex flex-wrap gap-4 pt-4">
               <Link
@@ -80,16 +81,20 @@ export default function TravelTourismPage() {
         </div>
       </section>
 
-      <section className="py-20 text-center bg-slate-50">
-        <div className="max-w-3xl mx-auto px-4 space-y-6">
-          <h2 className="text-4xl font-black uppercase text-slate-900">READY TO INCREASE TOUR BOOKINGS?</h2>
-          <p className="text-slate-600 text-sm font-light">Get in touch with Digitacurve to upgrade your travel portal today.</p>
-          <Link
-            href="/company/contact"
-            className="inline-flex items-center gap-2 bg-cyan-600 hover:bg-cyan-700 text-white font-bold text-sm px-9 py-4 rounded-full shadow-lg shadow-cyan-600/30 transition-all hover:scale-105"
-          >
-            GET STARTED NOW <ArrowUpRight className="w-4 h-4" />
-          </Link>
+      <section className="py-20 bg-slate-50 border-t border-slate-200">
+        <div className="max-w-3xl mx-auto px-4 space-y-8">
+          <div className="text-center space-y-3">
+            <h2 className="text-3xl sm:text-4xl font-black uppercase text-slate-900">SCALE YOUR TRAVEL AGENCY BOOKINGS</h2>
+            <p className="text-slate-600 text-sm font-light">Share your destination focus below to get a custom travel website, SEO &amp; Google Ads lead plan.</p>
+          </div>
+          <QuickAuditForm
+            sourcePage="/solutions/travel-tourism"
+            defaultService="Website Development & SEO"
+            heading="REQUEST TRAVEL MARKETING AUDIT"
+            subheading="Custom tour package websites, Google Search Ads, and direct WhatsApp lead routing."
+            ctaLabel="GET TRAVEL GROWTH PLAN"
+            compact
+          />
         </div>
       </section>
     </div>

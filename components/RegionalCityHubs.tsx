@@ -108,18 +108,33 @@ export default function RegionalCityHubs() {
       waMessage: 'Hi Rishabh, I need digital marketing and SEO services in Indore.',
     },
     {
+      city: 'AYODHYA',
+      state: 'UTTAR PRADESH',
+      badge: 'PRIORITY UP HUB',
+      keywords: [
+        'Digital Marketing Agency Ayodhya',
+        'SEO Company Ayodhya',
+        'Hotel & Travel Lead Generation',
+        'Website Development Ayodhya',
+      ],
+      description:
+        'Helping Ayodhya hotels, homestays, real estate developers, hospitals, and local brands capture pilgrim and investor demand via Google Maps SEO & Google Ads.',
+      guideLink: '/ayodhya',
+      waMessage: 'Hi Rishabh, I need digital marketing, SEO, or website development in Ayodhya.',
+    },
+    {
       city: 'LUCKNOW',
       state: 'UTTAR PRADESH',
       badge: 'CAPITAL REGION',
       keywords: [
         'Digital Marketing Agency Lucknow',
         'Website Development Company Lucknow',
-        'Digital Marketing Company Lucknow',
+        'SEO & Google Ads Lucknow',
         'Lead Generation Company',
       ],
       description:
         'Empowering Lucknow healthcare providers, education institutions, real estate developments, and retail businesses with verified Google Ads management and modern web design.',
-      guideLink: '/blog/digital-marketing-website-development-company-lucknow-uttar-pradesh-2026',
+      guideLink: '/lucknow',
       waMessage: 'Hi Rishabh, I need a website development and digital marketing agency in Lucknow.',
     },
     {

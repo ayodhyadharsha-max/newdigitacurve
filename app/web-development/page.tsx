@@ -222,6 +222,14 @@ export default function WebDevelopmentPage() {
                 VIEW PACKAGES
               </Link>
             </div>
+            <div className="flex flex-wrap gap-2 pt-2 text-xs font-semibold">
+              <Link href="/wordpress-development" className="px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-blue-50 text-slate-700 hover:text-blue-700 transition-colors">
+                WordPress Development Company India →
+              </Link>
+              <Link href="/shopify-development" className="px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-blue-50 text-slate-700 hover:text-blue-700 transition-colors">
+                Shopify Website Development Company →
+              </Link>
+            </div>
           </div>
         </div>
       </section>

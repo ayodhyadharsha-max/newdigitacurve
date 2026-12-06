@@ -3,8 +3,8 @@ import { ArrowUpRight, Building2, MapPin, MessageSquare, Layers } from 'lucide-r
 import QuickAuditForm from '@/components/QuickAuditForm';
 
 export const metadata = {
-  title: 'Real Estate Website Development & Lead Generation Noida | Digitacurve',
-  description: 'Custom Next.js real estate websites, property landing pages, Google & Meta PPC ads, and instant WhatsApp lead capture funnels for builders & brokers in Noida & India.',
+  title: 'Real Estate Lead Generation Agency India | Property Websites & Ads',
+  description: 'Real Estate Lead Generation Agency in India building custom property websites, high-converting Google & Meta buyer funnels, and instant WhatsApp qualification for builders & brokers.',
   alternates: {
     canonical: 'https://www.digitacurve.com/solutions/real-estate',
   },
@@ -41,11 +41,11 @@ export default function RealEstatePage() {
             <h1 className="text-5xl sm:text-7xl font-black tracking-tight leading-[0.95] uppercase text-slate-900">
               REAL ESTATE <br />
               <span className="text-blue-600 italic">
-                GROWTH ENGINE.
+                LEAD GENERATION AGENCY.
               </span>
             </h1>
             <p className="text-slate-600 text-lg sm:text-xl font-light leading-relaxed">
-              Supercharge your property sales with custom real estate websites, high-converting landing pages, and automated buyer lead capture funnels.
+              Generate verified property buyer &amp; investor inquiries with custom real estate websites, targeted Google &amp; Meta Ads, and instant WhatsApp qualification funnels.
             </p>
             <div className="flex flex-wrap gap-4 pt-4">
               <Link

@@ -13,17 +13,17 @@ import FaqSection from '@/components/FaqSection';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Digitacurve™ | Web Development, SEO & Performance Ads Agency Noida',
+  title: 'Digitacurve™ | Digital Marketing Agency India, Web Dev & SEO',
   description:
-    'Sub-second Next.js websites, Google Maps 3-Pack SEO & high-intent Google/Meta Ads in Noida, Delhi NCR & Pan-India. Packages from ₹24,999 with direct Founder access.',
+    'Trusted Digital Marketing Agency in India & Noida offering Next.js, WordPress & Shopify websites (from ₹24,999), SEO services, and Google/Meta lead generation.',
   keywords: [
-    'Web Development Agency Noida',
-    'Next.js Website Development India',
-    'SEO Agency Delhi NCR',
-    'Digital Marketing Company India',
-    'Google Ads Agency Noida',
-    'Real Estate Lead Generation Agency',
-    'Shopify Website Development India',
+    'Digital Marketing Agency India',
+    'SEO Company India',
+    'Website Development Company India',
+    'Google Ads Agency India',
+    'Lead Generation Agency India',
+    'Social Media Marketing Agency India',
+    'Digital Marketing Agency Noida',
   ],
   alternates: {
     canonical: 'https://www.digitacurve.com',

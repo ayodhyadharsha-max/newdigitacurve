@@ -202,47 +202,59 @@ export default function Footer() {
         <div className="pt-10 pb-6 border-t border-slate-200 mt-12">
           <div className="text-[11px] font-mono text-blue-600 font-bold uppercase tracking-widest mb-4 flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-blue-600 animate-pulse" />
-            POPULAR DIGITAL SERVICES &amp; REGIONAL GROWTH HUBS (2026)
+            CORE DIGITAL SERVICES &amp; PRIORITY CITIES
           </div>
           <div className="flex flex-wrap gap-x-5 gap-y-2.5 text-xs text-slate-600 font-medium leading-relaxed">
-            <Link href="/blog/seo-company-digital-marketing-agency-near-me-2026-guide" className="hover:text-blue-600 transition-colors font-bold text-blue-700">
-              SEO Company &amp; Digital Marketing Agency Near Me
+            <Link href="/digital-marketing" className="hover:text-blue-600 transition-colors font-bold text-blue-700">
+              Digital Marketing Agency India
             </Link>
             <span className="text-slate-300">·</span>
-            <Link href="/blog/influencer-marketing-agency-india-brand-collaborations-roi-2026" className="hover:text-blue-600 transition-colors">
-              Influencer Marketing Agency India
+            <Link href="/google-ads-agency" className="hover:text-blue-600 transition-colors">
+              Google Ads Agency India
             </Link>
             <span className="text-slate-300">·</span>
-            <Link href="/blog/social-media-marketing-agency-ahmedabad-surat-gujarat-growth-2026" className="hover:text-blue-600 transition-colors">
-              Social Media Marketing Ahmedabad &amp; Surat
+            <Link href="/seo-services" className="hover:text-blue-600 transition-colors">
+              SEO Company India &amp; Small Business SEO
             </Link>
             <span className="text-slate-300">·</span>
-            <Link href="/blog/social-media-marketing-agency-pune-jaipur-roi-framework-2026" className="hover:text-blue-600 transition-colors">
-              Social Media Marketing Pune &amp; Jaipur
+            <Link href="/offshore-seo-services" className="hover:text-blue-600 transition-colors">
+              Offshore SEO Services
             </Link>
             <span className="text-slate-300">·</span>
-            <Link href="/blog/digital-marketing-agency-seo-company-ahmedabad-surat-vadodara-2026" className="hover:text-blue-600 transition-colors">
-              Digital Marketing &amp; SEO Gujarat (Ahmedabad, Surat, Vadodara)
+            <Link href="/web-development" className="hover:text-blue-600 transition-colors">
+              Website Development Company India
             </Link>
             <span className="text-slate-300">·</span>
-            <Link href="/blog/digital-marketing-agency-seo-company-pune-jaipur-indore-2026" className="hover:text-blue-600 transition-colors">
-              Digital Marketing &amp; SEO Pune, Jaipur &amp; Indore
+            <Link href="/wordpress-development" className="hover:text-blue-600 transition-colors">
+              WordPress Development Company India
             </Link>
             <span className="text-slate-300">·</span>
-            <Link href="/blog/digital-marketing-website-development-company-lucknow-uttar-pradesh-2026" className="hover:text-blue-600 transition-colors">
-              Digital Marketing &amp; Web Development Lucknow
+            <Link href="/shopify-development" className="hover:text-blue-600 transition-colors">
+              Shopify Website Development Company
             </Link>
             <span className="text-slate-300">·</span>
-            <Link href="/blog/website-development-company-ahmedabad-surat-pune-jaipur-indore-2026" className="hover:text-blue-600 transition-colors">
-              Website Development Company (Shopify &amp; WordPress)
+            <Link href="/lead-generation" className="hover:text-blue-600 transition-colors">
+              Lead Generation Agency India
             </Link>
             <span className="text-slate-300">·</span>
-            <Link href="/blog/google-ads-agency-meta-ads-lead-generation-agency-india-2026" className="hover:text-blue-600 transition-colors">
-              Google Ads &amp; Meta Ads Lead Generation Agency India
+            <Link href="/social-media-marketing" className="hover:text-blue-600 transition-colors">
+              Social Media Marketing Agency India
             </Link>
             <span className="text-slate-300">·</span>
-            <Link href="/performance-marketing" className="hover:text-blue-600 transition-colors font-semibold text-blue-600">
-              Performance Marketing Agency (Instant WhatsApp)
+            <Link href="/ayodhya" className="hover:text-blue-600 transition-colors">
+              Digital Marketing Agency Ayodhya
+            </Link>
+            <span className="text-slate-300">·</span>
+            <Link href="/lucknow" className="hover:text-blue-600 transition-colors">
+              Digital Marketing Agency Lucknow
+            </Link>
+            <span className="text-slate-300">·</span>
+            <Link href="/solutions/real-estate" className="hover:text-blue-600 transition-colors">
+              Real Estate Lead Generation Agency
+            </Link>
+            <span className="text-slate-300">·</span>
+            <Link href="/solutions/travel-tourism" className="hover:text-blue-600 transition-colors">
+              Travel Agency Digital Marketing
             </Link>
           </div>
         </div>

@@ -6,7 +6,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     '',
     '/performance-marketing',
+    '/google-ads-agency',
+    '/seo-services',
+    '/offshore-seo-services',
     '/web-development',
+    '/wordpress-development',
+    '/shopify-development',
+    '/lead-generation',
+    '/social-media-marketing',
+    '/ayodhya',
+    '/lucknow',
     '/app-development',
     '/digital-marketing',
     '/solutions/real-estate',
@@ -127,7 +136,28 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/terms',
   ];
 
-  const highPriority = ['', '/performance-marketing', '/digital-marketing', '/web-development', '/app-development', '/pricing', '/portfolio', '/company/contact', '/blog'];
+  const highPriority = [
+    '',
+    '/performance-marketing',
+    '/google-ads-agency',
+    '/seo-services',
+    '/offshore-seo-services',
+    '/digital-marketing',
+    '/web-development',
+    '/wordpress-development',
+    '/shopify-development',
+    '/lead-generation',
+    '/social-media-marketing',
+    '/ayodhya',
+    '/lucknow',
+    '/solutions/real-estate',
+    '/solutions/travel-tourism',
+    '/app-development',
+    '/pricing',
+    '/portfolio',
+    '/company/contact',
+    '/blog',
+  ];
   const releaseDate = new Date('2026-12-07T00:00:00.000Z');
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,

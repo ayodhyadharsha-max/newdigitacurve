@@ -144,41 +144,41 @@ export default function Header() {
                     </Link>
 
                     <Link
-                      href="/digital-marketing"
+                      href="/seo-services"
                       className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-slate-50 text-slate-800 transition-all group"
                     >
                       <div className="w-7 h-7 rounded-lg bg-indigo-50 flex items-center justify-center text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white transition-colors">
                         <Search className="w-3.5 h-3.5" />
                       </div>
                       <div>
-                        <div className="text-xs font-bold">SEO Optimization</div>
-                        <div className="text-[10px] text-slate-500">Search ranking &amp; technical SEO</div>
+                        <div className="text-xs font-bold">SEO Company India</div>
+                        <div className="text-[10px] text-slate-500">Small business, local &amp; offshore SEO</div>
                       </div>
                     </Link>
 
                     <Link
-                      href="/digital-marketing"
+                      href="/google-ads-agency"
                       className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-slate-50 text-slate-800 transition-all group"
                     >
                       <div className="w-7 h-7 rounded-lg bg-orange-50 flex items-center justify-center text-orange-600 group-hover:bg-orange-600 group-hover:text-white transition-colors">
                         <Target className="w-3.5 h-3.5" />
                       </div>
                       <div>
-                        <div className="text-xs font-bold">Pay-Per-Click (PPC)</div>
-                        <div className="text-[10px] text-slate-500">Google Ads &amp; Meta Ads</div>
+                        <div className="text-xs font-bold">Google Ads &amp; Lead Gen</div>
+                        <div className="text-[10px] text-slate-500">Google Ads management &amp; PPC</div>
                       </div>
                     </Link>
 
                     <Link
-                      href="/digital-marketing"
+                      href="/social-media-marketing"
                       className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-slate-50 text-slate-800 transition-all group"
                     >
                       <div className="w-7 h-7 rounded-lg bg-pink-50 flex items-center justify-center text-pink-600 group-hover:bg-pink-600 group-hover:text-white transition-colors">
                         <Share2 className="w-3.5 h-3.5" />
                       </div>
                       <div>
-                        <div className="text-xs font-bold">Social Media Manager</div>
-                        <div className="text-[10px] text-slate-500">Content strategy &amp; visual growth</div>
+                        <div className="text-xs font-bold">Social Media Marketing</div>
+                        <div className="text-[10px] text-slate-500">Instagram Reels &amp; Meta Ads</div>
                       </div>
                     </Link>
                   </div>
