@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { ExternalLink, ArrowUpRight, FolderGit2 } from 'lucide-react';
+import QuickAuditForm from '@/components/QuickAuditForm';
 
 export const metadata = {
   title: 'Portfolio & Case Studies | Next.js Websites & SEO Projects Noida - Digitacurve',
@@ -106,17 +107,20 @@ export default function PortfolioPage() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="py-20 text-center bg-slate-50 border-t border-slate-200">
-        <div className="max-w-3xl mx-auto px-4 space-y-6">
-          <h2 className="text-4xl font-black uppercase text-slate-900">WANT YOUR BRAND FEATURED HERE?</h2>
-          <p className="text-slate-600 text-sm font-light">Let Digitacurve engineer your next web application or growth campaign.</p>
-          <Link
-            href="/company/contact"
-            className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-9 py-4 rounded-full shadow-lg shadow-blue-600/30 transition-all hover:scale-105"
-          >
-            START A PROJECT WITH US <ArrowUpRight className="w-4 h-4" />
-          </Link>
+      {/* CTA & Quick Inquiry */}
+      <section className="py-20 bg-slate-50 border-t border-slate-200">
+        <div className="max-w-3xl mx-auto px-4 space-y-8">
+          <div className="text-center space-y-3">
+            <h2 className="text-3xl sm:text-4xl font-black uppercase text-slate-900">BUILD YOUR NEXT HIGH-CONVERTING PLATFORM</h2>
+            <p className="text-slate-600 text-sm font-light">Share your industry and goals below to get a tailored roadmap and transparent timeline from Founder Rishabh Jaiswal.</p>
+          </div>
+          <QuickAuditForm
+            sourcePage="/portfolio"
+            defaultService="Website Development & SEO"
+            heading="START A PROJECT LIKE THESE"
+            subheading="Tell us what you want to build or scale — get a custom scope within 24 hours."
+            compact
+          />
         </div>
       </section>
     </div>

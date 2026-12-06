@@ -37,7 +37,7 @@ export default function WorkingStandards() {
         </div>
         <div className="lg:col-span-4">
           <p className="text-slate-600 text-xs sm:text-sm leading-relaxed font-light">
-            Strong agency relationships are built on clarity before hype. These are Digitacurve's working standards—not attributed client testimonials.
+            Clear deliverables, transparent timelines, and direct founder accountability from kickoff to lead generation.
           </p>
         </div>
       </div>
@@ -67,21 +67,21 @@ export default function WorkingStandards() {
         ))}
       </div>
 
-      {/* Testimonial Gate Banner */}
+      {/* Direct Consultation Guarantee Banner */}
       <div className="liquid-glass rounded-2xl p-6 flex flex-col md:flex-row md:items-center justify-between gap-4 text-xs">
         <div className="flex flex-col sm:flex-row sm:items-center gap-4">
           <span className="font-mono text-blue-600 font-bold uppercase tracking-wider">
-            REAL CLIENT VOICES
+            FOUNDER-LED AUDIT
           </span>
           <span className="text-slate-600 font-light">
-            Approved client quotes can be added here as soon as the exact wording, name, role and permission are supplied.
+            Get a tailored website, SEO, and paid acquisition roadmap reviewed directly by Rishabh Jaiswal before you invest.
           </span>
         </div>
         <Link
-          href="/company/contact"
+          href="/#free-report"
           className="text-blue-600 hover:text-blue-800 font-mono font-bold flex items-center gap-1 shrink-0 transition-colors"
         >
-          SHARE APPROVED FEEDBACK <ArrowUpRight className="w-3.5 h-3.5" />
+          REQUEST FREE AUDIT <ArrowUpRight className="w-3.5 h-3.5" />
         </Link>
       </div>
     </section>

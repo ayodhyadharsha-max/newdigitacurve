@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { ArrowUpRight, TrendingUp, Search, Target, BarChart3, Megaphone, Share2, CheckCircle2, Users, Sparkles, MapPin } from 'lucide-react';
+import QuickAuditForm from '@/components/QuickAuditForm';
 
 export const metadata = {
   title: 'Digital Marketing & SEO Agency Noida & India | Influencer, Google Ads & SMM',
@@ -334,29 +335,23 @@ export default function DigitalMarketingPage() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="py-20 bg-slate-50 text-center">
-        <div className="max-w-3xl mx-auto px-4 space-y-6">
-          <h2 className="text-4xl font-black tracking-tight uppercase text-slate-900">WANT TO DOMINATE YOUR MARKET SEARCH &amp; ADS?</h2>
-          <p className="text-slate-600 text-sm font-light">
-            Contact our growth team today for a comprehensive audit of your digital marketing and SEO setup.
-          </p>
-          <div className="flex flex-wrap justify-center gap-4">
-            <Link
-              href="/company/contact"
-              className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-9 py-4 rounded-full shadow-lg shadow-blue-600/30 transition-all hover:scale-105"
-            >
-              TALK TO A GROWTH STRATEGIST <ArrowUpRight className="w-4 h-4" />
-            </Link>
-            <a
-              href="https://wa.me/919315822996?text=Hi%20Digitacurve%2C%20I%20want%20to%20discuss%20Digital%20Marketing%20and%20SEO"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20ba59] text-white font-bold text-sm px-8 py-4 rounded-full shadow-lg shadow-emerald-500/20 transition-all hover:scale-105"
-            >
-              CHAT ON WHATSAPP
-            </a>
+      {/* Inline Audit & Inquiry CTA */}
+      <section className="py-20 bg-slate-50 border-t border-slate-200">
+        <div className="max-w-3xl mx-auto px-4 space-y-8">
+          <div className="text-center space-y-3">
+            <h2 className="text-3xl sm:text-4xl font-black tracking-tight uppercase text-slate-900">WANT QUALIFIED LEADS FROM SEARCH &amp; ADS?</h2>
+            <p className="text-slate-600 text-sm font-light">
+              Share your website or business details below to get a custom SEO, Google Ads, and Meta Ads audit within 24 hours.
+            </p>
           </div>
+          <QuickAuditForm
+            sourcePage="/digital-marketing"
+            defaultService="SEO & Google Maps Ranking"
+            heading="GET YOUR FREE SEO & ADS AUDIT"
+            subheading="No middlemen. Direct channel strategy with Founder Rishabh Jaiswal."
+            ctaLabel="REQUEST MARKETING ROADMAP"
+            compact
+          />
         </div>
       </section>
     </div>

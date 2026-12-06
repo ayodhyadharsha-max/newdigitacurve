@@ -123,13 +123,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/blog/real-estate-lead-generation-2026',
     '/blog/seo-domain-authority-guide',
     '/company/contact',
+    '/privacy',
+    '/terms',
   ];
 
-  const highPriority = ['', '/performance-marketing', '/digital-marketing', '/web-development', '/pricing', '/company/contact', '/blog'];
+  const highPriority = ['', '/performance-marketing', '/digital-marketing', '/web-development', '/app-development', '/pricing', '/portfolio', '/company/contact', '/blog'];
+  const releaseDate = new Date('2026-12-07T00:00:00.000Z');
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date(),
-    changeFrequency: highPriority.includes(route) ? 'daily' : 'weekly',
-    priority: route === '' ? 1.0 : highPriority.includes(route) ? 0.95 : 0.85,
+    lastModified: releaseDate,
+    changeFrequency: highPriority.includes(route) ? 'weekly' : 'monthly',
+    priority: route === '' ? 1.0 : highPriority.includes(route) ? 0.95 : 0.8,
   }));
 }

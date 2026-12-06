@@ -2,6 +2,13 @@ import Link from 'next/link';
 import { ArrowLeft, ArrowUpRight, Calendar, Clock, Tag, User } from 'lucide-react';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
+import QuickAuditForm from '@/components/QuickAuditForm';
+
+function toIsoDate(dateStr: string): string {
+  const parsed = new Date(dateStr);
+  if (Number.isNaN(parsed.getTime())) return '2026-12-01';
+  return parsed.toISOString().split('T')[0];
+}
 
 const postsMap: Record<string, { title: string; category: string; date: string; readTime: string; content: string[] }> = {
   'seo-company-digital-marketing-agency-near-me-2026-guide': {
@@ -1768,8 +1775,8 @@ export default function BlogPostDetail({ params }: { params: { slug: string } })
         url: 'https://www.digitacurve.com/media/logo-v2.png',
       },
     },
-    datePublished: post.date,
-    dateModified: post.date,
+    datePublished: toIsoDate(post.date),
+    dateModified: toIsoDate(post.date),
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': `https://www.digitacurve.com/blog/${params.slug}`,
@@ -1864,9 +1871,58 @@ export default function BlogPostDetail({ params }: { params: { slug: string } })
         </div>
 
         <div className="article-body-content py-8 space-y-6 text-slate-700 text-base sm:text-lg leading-relaxed font-light">
-          {post.content.slice(1).map((paragraph, idx) => (
-            <p key={idx}>{paragraph}</p>
-          ))}
+          {post.content.slice(1).map((paragraph, idx) => {
+            const colonIdx = paragraph.indexOf(': ');
+            if (colonIdx > 8 && colonIdx < 85 && !paragraph.slice(0, colonIdx).includes('http')) {
+              const heading = paragraph.slice(0, colonIdx).trim();
+              const rest = paragraph.slice(colonIdx + 2).trim();
+              return (
+                <section key={idx} className="space-y-2.5 pt-2">
+                  <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight leading-snug">
+                    {heading}
+                  </h2>
+                  <p>{rest}</p>
+                </section>
+              );
+            }
+            return <p key={idx}>{paragraph}</p>;
+          })}
+        </div>
+
+        {/* Contextual Internal Links to Core Service Pages */}
+        <div className="p-6 rounded-2xl bg-blue-50/70 border border-blue-200 space-y-3 mb-8">
+          <div className="text-[11px] font-mono font-bold text-blue-700 uppercase tracking-wider">
+            EXPLORE DIGITACURVE SERVICES &amp; PACKAGES
+          </div>
+          <div className="flex flex-wrap gap-2.5 text-xs font-bold">
+            <Link href="/web-development" className="px-3.5 py-2 rounded-full bg-white border border-blue-200 text-slate-800 hover:border-blue-600 hover:text-blue-600 transition-colors">
+              Next.js Web Development →
+            </Link>
+            <Link href="/digital-marketing" className="px-3.5 py-2 rounded-full bg-white border border-blue-200 text-slate-800 hover:border-blue-600 hover:text-blue-600 transition-colors">
+              SEO &amp; Digital Marketing →
+            </Link>
+            <Link href="/performance-marketing" className="px-3.5 py-2 rounded-full bg-white border border-blue-200 text-slate-800 hover:border-blue-600 hover:text-blue-600 transition-colors">
+              Google &amp; Meta Ads Funnels →
+            </Link>
+            <Link href="/pricing" className="px-3.5 py-2 rounded-full bg-white border border-blue-200 text-slate-800 hover:border-blue-600 hover:text-blue-600 transition-colors">
+              Transparent Pricing (₹24,999+) →
+            </Link>
+            <Link href="/solutions/real-estate" className="px-3.5 py-2 rounded-full bg-white border border-blue-200 text-slate-800 hover:border-blue-600 hover:text-blue-600 transition-colors">
+              Real Estate Growth Systems →
+            </Link>
+          </div>
+        </div>
+
+        {/* Inline Blog Lead Capture */}
+        <div className="mt-8">
+          <QuickAuditForm
+            sourcePage={`/blog/${params.slug}`}
+            defaultService="SEO & Google Maps Ranking"
+            heading="WANT US TO IMPLEMENT THIS FOR YOUR BUSINESS?"
+            subheading="Request a free technical SEO, website, or paid ads audit directly from Founder Rishabh Jaiswal."
+            ctaLabel="REQUEST FREE GROWTH AUDIT"
+            compact
+          />
         </div>
 
         {/* Article Footer CTA */}

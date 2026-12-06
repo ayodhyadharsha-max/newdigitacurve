@@ -47,8 +47,20 @@ export default function ContactPage() {
         body: JSON.stringify(currentData),
       });
 
-      const data = await response.json();
+      const data = await response.json().catch(() => ({}));
       if (response.ok && data.success) {
+        try {
+          const w = window as unknown as { dataLayer?: Array<Record<string, unknown>> };
+          if (w.dataLayer) {
+            w.dataLayer.push({
+              event: 'contact_form_submitted',
+              service: currentData.service,
+              source_page: '/company/contact',
+            });
+          }
+        } catch {
+          // Ignore analytics errors
+        }
         setSubmitted(true);
         setFormData({
           name: '',
@@ -58,10 +70,13 @@ export default function ContactPage() {
           message: '',
         });
       } else {
-        setSubmitted(true);
+        setError(
+          data.message ||
+            'Unable to send the form right now. Please tap WhatsApp or Call on the right to connect instantly.'
+        );
       }
-    } catch (err: any) {
-      setSubmitted(true);
+    } catch {
+      setError('Network error while submitting. Please reach us directly on WhatsApp (+91 93158 22996).');
     } finally {
       setSending(false);
     }

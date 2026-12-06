@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { ArrowUpRight, Check, Zap, ShieldCheck } from 'lucide-react';
+import QuickAuditForm from '@/components/QuickAuditForm';
 
 export const metadata = {
   title: 'Pricing & Packages | Next.js Web Dev & SEO Agency Noida - Digitacurve',
@@ -170,20 +171,24 @@ export default function PricingPage() {
         </div>
       </section>
 
-      {/* FAQ Banner */}
+      {/* Direct Package Inquiry Section */}
       <section className="py-20 bg-slate-50 border-t border-b border-slate-200">
-        <div className="max-w-4xl mx-auto px-4 text-center space-y-4">
-          <ShieldCheck className="w-10 h-10 text-blue-600 mx-auto" />
-          <h2 className="text-3xl font-black uppercase text-slate-900">NEED A CUSTOM TAILORED PROPOSAL?</h2>
-          <p className="text-slate-600 text-sm font-light">
-            We build bespoke solutions for specialized business requirements, multi-city enterprises, and dynamic web applications.
-          </p>
-          <Link
-            href="/company/contact"
-            className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-8 py-3.5 rounded-full shadow-md"
-          >
-            GET CUSTOM QUOTE
-          </Link>
+        <div className="max-w-3xl mx-auto px-4 space-y-8">
+          <div className="text-center space-y-3">
+            <ShieldCheck className="w-10 h-10 text-blue-600 mx-auto" />
+            <h2 className="text-3xl font-black uppercase text-slate-900">LOCK IN YOUR PACKAGE OR GET A CUSTOM QUOTE</h2>
+            <p className="text-slate-600 text-sm font-light">
+              Not sure whether Essential Growth (₹24,999), Business Scaler (₹49,999), or a custom scope fits best? Request a quick recommendation below.
+            </p>
+          </div>
+          <QuickAuditForm
+            sourcePage="/pricing"
+            defaultService="Website Development & SEO"
+            heading="REQUEST PACKAGE RECOMMENDATION"
+            subheading="Direct scope, timeline, and zero hidden charges."
+            ctaLabel="BOOK MY PACKAGE CONSULTATION"
+            compact
+          />
         </div>
       </section>
     </div>

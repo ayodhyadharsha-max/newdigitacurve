@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { ArrowUpRight, Code, Cpu, Smartphone, Zap, Shield, CheckCircle2, Server, Layout, ShoppingBag, Globe, MapPin } from 'lucide-react';
+import QuickAuditForm from '@/components/QuickAuditForm';
 
 export const metadata = {
   title: 'Website Development Company India | Next.js, Shopify & WordPress Agency',
@@ -323,29 +324,23 @@ export default function WebDevelopmentPage() {
         </div>
       </section>
 
-      {/* Bottom CTA */}
-      <section className="py-20 bg-slate-50 border-t border-slate-200 text-center">
-        <div className="max-w-3xl mx-auto px-4 space-y-6">
-          <h2 className="text-4xl font-black tracking-tight uppercase text-slate-900">READY TO UPGRADE YOUR DIGITAL PRESENCE?</h2>
-          <p className="text-slate-600 text-sm font-light">
-            Let Digitacurve engineer a high-performing web application tailored specifically to your audience and business goals.
-          </p>
-          <div className="flex flex-wrap justify-center gap-4">
-            <Link
-              href="/company/contact"
-              className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-9 py-4 rounded-full shadow-lg shadow-blue-600/30 transition-all hover:scale-105"
-            >
-              GET STARTED NOW <ArrowUpRight className="w-4 h-4" />
-            </Link>
-            <a
-              href="https://wa.me/919315822996?text=Hi%20Digitacurve%2C%20I%20want%20to%20discuss%20Website%20Development"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20ba59] text-white font-bold text-sm px-8 py-4 rounded-full shadow-lg shadow-emerald-500/20 transition-all hover:scale-105"
-            >
-              CHAT ON WHATSAPP
-            </a>
+      {/* Bottom CTA & Inline Inquiry */}
+      <section className="py-20 bg-slate-50 border-t border-slate-200">
+        <div className="max-w-3xl mx-auto px-4 space-y-8">
+          <div className="text-center space-y-3">
+            <h2 className="text-3xl sm:text-4xl font-black tracking-tight uppercase text-slate-900">READY TO LAUNCH A SUB-SECOND WEBSITE?</h2>
+            <p className="text-slate-600 text-sm font-light">
+              Packages start from ₹24,999. Share your requirements below for a custom build scope and live timeline.
+            </p>
           </div>
+          <QuickAuditForm
+            sourcePage="/web-development"
+            defaultService="Website Development & SEO"
+            heading="REQUEST YOUR WEBSITE PROPOSAL"
+            subheading="Direct technical architecture review with Founder Rishabh Jaiswal."
+            ctaLabel="GET WEBSITE QUOTE & TIMELINE"
+            compact
+          />
         </div>
       </section>
     </div>

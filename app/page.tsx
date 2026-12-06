@@ -13,85 +13,69 @@ import FaqSection from '@/components/FaqSection';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Digitacurve™ | #1 Web Development & SEO Agency Noida (From ₹24,999)',
+  title: 'Digitacurve™ | Web Development, SEO & Performance Ads Agency Noida',
   description:
-    'Sub-second Next.js websites & Google Maps 3-Pack SEO in Noida, Gurugram & Delhi NCR. Fixed transparent packages from ₹24,999, sub-0.8s speed, and direct WhatsApp with Founder RJ.',
+    'Sub-second Next.js websites, Google Maps 3-Pack SEO & high-intent Google/Meta Ads in Noida, Delhi NCR & Pan-India. Packages from ₹24,999 with direct Founder access.',
   keywords: [
-    'Next.js Web Development Agency Noida',
-    'Web Development Company Gurugram Cyber City',
+    'Web Development Agency Noida',
+    'Next.js Website Development India',
     'SEO Agency Delhi NCR',
-    'Digital Marketing Agency South Delhi',
-    'Website Design Company Gurgaon',
-    'Performance Marketing Agency Noida',
-    'influencer marketing agency',
-    'influencer marketing agency india',
-    'social media marketing agency',
-    'social media agency india',
-    'social media marketing company india',
-    'digital marketing company',
-    'digital marketing agency near me',
-    'digital marketing company india',
-    'digital marketing agency india',
-    'digital marketing services',
-    'seo company india',
-    'seo services india',
-    'seo company near me',
-    'google ads agency',
-    'google ads agency near me',
-    'google ads agency india',
-    'google ads management services',
-    'hire google ads expert',
-    'meta ads agency',
-    'facebook ads agency',
-    'facebook marketing agency',
-    'instagram marketing agency',
-    'instagram marketing services',
-    'website development company',
-    'website development company near me',
-    'website development services',
-    'web development agency india',
-    'website development company india',
-    'website design company india',
-    'shopify website development',
-    'shopify development company',
-    'wordpress website development',
-    'ecommerce website development india',
-    'lead generation agency',
-    'lead generation company',
-    'lead generation agency india',
-    'performance marketing company',
-    'performance marketing agency',
-    'digital marketing agency ahmedabad',
-    'digital marketing company surat',
-    'digital marketing agency vadodara',
-    'digital marketing agency jaipur',
-    'digital marketing agency pune',
-    'digital marketing agency indore',
-    'digital marketing agency lucknow',
-    'social media marketing agency ahmedabad',
-    'social media marketing agency surat',
-    'social media marketing agency jaipur',
-    'social media marketing agency pune',
-    'website development company ahmedabad',
-    'website development company surat',
-    'website development company pune',
-    'website development company jaipur',
-    'website development company indore',
-    'website development company lucknow',
-    'seo company ahmedabad',
-    'seo company surat',
-    'seo company vadodara',
-    'seo company jaipur',
-    'seo company indore'
+    'Digital Marketing Company India',
+    'Google Ads Agency Noida',
+    'Real Estate Lead Generation Agency',
+    'Shopify Website Development India',
   ],
   alternates: {
     canonical: 'https://www.digitacurve.com',
   },
 };
 
+const homeFaqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Where is Digitacurve based?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Digitacurve and its core leadership team led by Rishabh Jaiswal are based in Noida, serving businesses and brands across India with zero location friction.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Do I get direct access to the founder?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes. Rishabh Jaiswal oversees strategy and execution directly on every project. No junior account manager pass-offs.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'What are your pricing structures?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'We offer fixed project pricing for websites starting from ₹24,999 and monthly retainers for growth systems (SEO + Google/Meta Ads) with zero hidden fees.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How fast can we launch a website or campaign?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'High-conversion landing pages and ad campaigns launch in 7–14 days. Full multi-page web builds typically take 3–4 weeks.',
+      },
+    },
+  ],
+};
+
 export default function Home() {
   return (
     <div className="bg-white text-slate-900">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeFaqSchema) }}
+      />
       <HeroSection />
       <MarqueeBanner />
       <RosterPulse />

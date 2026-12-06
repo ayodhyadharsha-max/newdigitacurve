@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { ArrowUpRight, Building2, MapPin, MessageSquare, Layers } from 'lucide-react';
+import QuickAuditForm from '@/components/QuickAuditForm';
 
 export const metadata = {
   title: 'Real Estate Website Development & Lead Generation Noida | Digitacurve',
@@ -80,16 +81,20 @@ export default function RealEstatePage() {
         </div>
       </section>
 
-      <section className="py-20 text-center bg-slate-50">
-        <div className="max-w-3xl mx-auto px-4 space-y-6">
-          <h2 className="text-4xl font-black uppercase text-slate-900">LAUNCH YOUR REAL ESTATE PORTAL</h2>
-          <p className="text-slate-600 text-sm font-light">Partner with Digitacurve to get a property portal that converts site traffic into qualified buyer inquiries.</p>
-          <Link
-            href="/company/contact"
-            className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-9 py-4 rounded-full shadow-lg shadow-blue-600/30 transition-all hover:scale-105"
-          >
-            CONTACT REAL ESTATE TEAM <ArrowUpRight className="w-4 h-4" />
-          </Link>
+      <section className="py-20 bg-slate-50 border-t border-slate-200">
+        <div className="max-w-3xl mx-auto px-4 space-y-8">
+          <div className="text-center space-y-3">
+            <h2 className="text-3xl sm:text-4xl font-black uppercase text-slate-900">LAUNCH YOUR REAL ESTATE PORTAL &amp; BUYER FUNNEL</h2>
+            <p className="text-slate-600 text-sm font-light">Share your project or brokerage details below to receive a custom real estate website and site-visit ad plan.</p>
+          </div>
+          <QuickAuditForm
+            sourcePage="/solutions/real-estate"
+            defaultService="Real Estate / Healthcare Portal"
+            heading="REQUEST REAL ESTATE FUNNEL PLAN"
+            subheading="Custom property portals, Google Search Ads, and WhatsApp lead filtering."
+            ctaLabel="GET REAL ESTATE STRATEGY"
+            compact
+          />
         </div>
       </section>
     </div>

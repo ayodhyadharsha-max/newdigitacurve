@@ -150,15 +150,15 @@ export default function HeroSection() {
           </div>
 
           {/* Headline */}
-          <h1 className="text-2xl sm:text-5xl lg:text-6xl font-black tracking-tighter uppercase leading-[0.95] text-slate-950">
-            <span className="block">EVERY BUSINESS.</span>
-            <span className="block">EVERY STAGE.</span>
-            <span className="block text-blue-600 italic">BUILT TO GROW.</span>
+          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tighter uppercase leading-[0.98] text-slate-950">
+            <span className="block">NEXT.JS WEBSITES.</span>
+            <span className="block">SEO &amp; PAID GROWTH.</span>
+            <span className="block text-blue-600 italic">BUILT TO CONVERT.</span>
           </h1>
 
           {/* Subheading Intro */}
           <p className="text-xs sm:text-base text-slate-600 font-light leading-relaxed">
-            Leading Next.js website development, Google Ads PPC, and performance SEO agency. We engineer sub-second web applications and high-conversion lead generation systems across India.
+            Founder-led Web Development, Technical SEO &amp; Google/Meta Ads agency in Noida, Delhi NCR &amp; Pan-India. Custom sites from ₹24,999 engineered for sub-second speed and real buyer leads.
           </p>
 
           {/* Action CTAs */}

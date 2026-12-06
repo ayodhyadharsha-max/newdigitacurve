@@ -79,7 +79,7 @@ export default function BrandUniverse() {
             MORE ENERGY.
           </h2>
           <p className="text-blue-100 text-sm sm:text-base leading-relaxed font-light">
-            National brands, cafés, salons, real estate and healthcare—organized into one cinematic identity system. Names are shown without copied rankings, ratings or unsupported performance claims.
+            Category design inspiration and industry systems across retail, hospitality, mobility, real estate, and healthcare—built to show the visual standard we bring to modern digital brands.
           </p>
         </div>
 
