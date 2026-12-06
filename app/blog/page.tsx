@@ -11,6 +11,38 @@ export const metadata = {
 
 const blogPosts = [
   {
+    slug: 'seo-vs-geo-aeo-ai-search-guide-2026',
+    title: 'SEO vs GEO & AEO in 2026: How to Rank on Google, ChatGPT Search & Perplexity',
+    category: 'AI Search, GEO & Technical SEO',
+    date: 'Dec 07, 2026',
+    readTime: '9 min read',
+    excerpt: 'Comparison of SEO, AEO, and GEO frameworks for ranking in Google SERPs while earning structured citations across ChatGPT, Gemini, and Perplexity.',
+  },
+  {
+    slug: 'chatgpt-ads-ai-performance-marketing-india-2026',
+    title: 'ChatGPT Ads & AI Performance Marketing India: Media Buying & ROAS Blueprint',
+    category: 'AI Performance Marketing & Paid Media',
+    date: 'Dec 07, 2026',
+    readTime: '8 min read',
+    excerpt: 'How Indian D2C and B2B brands prepare funnels, exact-match search campaigns, and server-side CAPI tracking for AI-driven paid media.',
+  },
+  {
+    slug: 'youtube-seo-video-discovery-reels-marketing-india',
+    title: 'YouTube SEO, Video Discovery & Social Media Optimization Guide for Indian Brands',
+    category: 'Video SEO, Reels & Brand Reputation',
+    date: 'Dec 07, 2026',
+    readTime: '8 min read',
+    excerpt: 'Ranking searchable YouTube tutorials alongside Instagram Reels hooks to lower paid acquisition cost and strengthen online brand trust.',
+  },
+  {
+    slug: 'b2b-content-marketing-cro-attribution-playbook-india',
+    title: 'B2B Content Marketing, CRO & Attribution Playbook: Content Value vs Velocity',
+    category: 'B2B Marketing, CRO & Analytics',
+    date: 'Dec 07, 2026',
+    readTime: '9 min read',
+    excerpt: 'Why high-utility B2B guides paired with landing page CRO and server-verified GA4 attribution outperform high-volume thin blogging.',
+  },
+  {
     slug: 'seo-company-digital-marketing-agency-near-me-2026-guide',
     title: 'SEO Company & Digital Marketing Agency Near Me 2026: Pricing, Red Flags & Local Google 3-Pack Rankings',
     category: 'Local Search & High-Intent Acquisition',

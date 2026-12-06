@@ -17,12 +17,20 @@ export interface RelatedServiceLink {
   href: string;
 }
 
+export interface ComparisonTableConfig {
+  title: string;
+  headers: string[];
+  rows: string[][];
+}
+
 export interface ServiceLandingConfig {
   slug: string;
   badge: string;
   h1Prefix: string;
   h1Highlight: string;
   intro: string;
+  directAnswer?: string;
+  comparisonTable?: ComparisonTableConfig;
   primaryCtaText: string;
   waMessage: string;
   serviceName: string;
@@ -70,7 +78,7 @@ export default function ServiceLandingTemplate({ config }: { config: ServiceLand
         name: config.serviceName,
         serviceType: config.serviceType,
         url: canonicalUrl,
-        description: config.intro,
+        description: config.directAnswer || config.intro,
         provider: {
           '@type': 'Organization',
           name: 'Digitacurve',
@@ -83,6 +91,16 @@ export default function ServiceLandingTemplate({ config }: { config: ServiceLand
           },
         },
         areaServed: config.areaServed,
+      },
+      {
+        '@type': 'WebPage',
+        '@id': `${canonicalUrl}#webpage`,
+        url: canonicalUrl,
+        name: config.serviceName,
+        speakable: {
+          '@type': 'SpeakableSpecification',
+          cssSelector: ['h1', '.aeo-direct-answer'],
+        },
       },
       {
         '@type': 'FAQPage',
@@ -153,6 +171,17 @@ export default function ServiceLandingTemplate({ config }: { config: ServiceLand
 
       {/* Capabilities / Service Scope */}
       <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-slate-200">
+        {config.directAnswer && (
+          <div className="aeo-direct-answer mb-12 p-6 rounded-2xl bg-gradient-to-br from-blue-50 via-indigo-50/40 to-slate-50 border border-blue-200 shadow-sm max-w-4xl">
+            <div className="text-[11px] font-mono font-bold text-blue-700 uppercase tracking-wider mb-2">
+              QUICK EXECUTIVE SUMMARY (AEO / GEO DIRECT ANSWER)
+            </div>
+            <p className="text-slate-800 text-sm sm:text-base font-medium leading-relaxed">
+              {config.directAnswer}
+            </p>
+          </div>
+        )}
+
         <div className="max-w-3xl mb-12 space-y-3">
           <p className="text-xs font-mono text-blue-600 tracking-widest uppercase font-bold">
             {config.sectionLabel}
@@ -176,6 +205,43 @@ export default function ServiceLandingTemplate({ config }: { config: ServiceLand
             </div>
           ))}
         </div>
+
+        {config.comparisonTable && (
+          <div className="mt-14 space-y-4">
+            <h3 className="text-2xl font-black tracking-tight uppercase text-slate-900">
+              {config.comparisonTable.title}
+            </h3>
+            <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+              <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead className="bg-slate-900 text-white">
+                  <tr>
+                    {config.comparisonTable.headers.map((header, i) => (
+                      <th key={i} className="px-4 py-3.5 font-mono font-bold uppercase tracking-wider">
+                        {header}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-200 bg-white">
+                  {config.comparisonTable.rows.map((row, rIdx) => (
+                    <tr key={rIdx} className={rIdx % 2 === 1 ? 'bg-slate-50/70' : 'bg-white'}>
+                      {row.map((cell, cIdx) => (
+                        <td
+                          key={cIdx}
+                          className={`px-4 py-3.5 leading-relaxed ${
+                            cIdx === 0 ? 'font-bold text-slate-900' : 'text-slate-600 font-light'
+                          }`}
+                        >
+                          {cell}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        )}
       </section>
 
       {/* Execution Process */}

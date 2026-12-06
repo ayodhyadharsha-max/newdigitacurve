@@ -150,8 +150,8 @@ export default function RegionalCityHubs() {
       ],
       description:
         'Headquartered in Noida and operating across Delhi NCR, Gurugram, Mumbai, Bengaluru, and pan-India with sub-second speed, transparent pricing, and direct access to Founder RJ.',
-      guideLink: '/blog/seo-company-digital-marketing-agency-near-me-2026-guide',
-      waMessage: 'Hi Rishabh, I am searching for the best digital marketing & SEO agency near me.',
+      guideLink: '/gurugram-delhi-ncr',
+      waMessage: 'Hi Rishabh, I am searching for the best digital marketing & SEO agency in Delhi NCR & Gurugram.',
     },
   ];
 

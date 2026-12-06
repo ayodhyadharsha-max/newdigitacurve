@@ -217,6 +217,22 @@ export default function Footer() {
               SEO Company India &amp; Small Business SEO
             </Link>
             <span className="text-slate-300">·</span>
+            <Link href="/geo-aeo-agency" className="hover:text-blue-600 transition-colors">
+              GEO &amp; AEO AI Search Agency
+            </Link>
+            <span className="text-slate-300">·</span>
+            <Link href="/ecommerce-performance-marketing" className="hover:text-blue-600 transition-colors">
+              Ecommerce &amp; D2C Performance Marketing
+            </Link>
+            <span className="text-slate-300">·</span>
+            <Link href="/conversion-rate-optimization" className="hover:text-blue-600 transition-colors">
+              Conversion Rate Optimization (CRO)
+            </Link>
+            <span className="text-slate-300">·</span>
+            <Link href="/gurugram-delhi-ncr" className="hover:text-blue-600 transition-colors">
+              Performance Marketing Gurugram &amp; Delhi NCR
+            </Link>
+            <span className="text-slate-300">·</span>
             <Link href="/offshore-seo-services" className="hover:text-blue-600 transition-colors">
               Offshore SEO Services
             </Link>

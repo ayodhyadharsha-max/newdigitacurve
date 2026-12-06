@@ -10,7 +10,183 @@ function toIsoDate(dateStr: string): string {
   return parsed.toISOString().split('T')[0];
 }
 
-const postsMap: Record<string, { title: string; category: string; date: string; readTime: string; content: string[] }> = {
+interface BlogPostEntry {
+  title: string;
+  category: string;
+  date: string;
+  readTime: string;
+  content: string[];
+  comparisonTable?: {
+    title: string;
+    headers: string[];
+    rows: string[][];
+  };
+  faqs?: Array<{ question: string; answer: string }>;
+  relatedLinks?: Array<{ label: string; href: string }>;
+}
+
+const postsMap: Record<string, BlogPostEntry> = {
+  'seo-vs-geo-aeo-ai-search-guide-2026': {
+    title: 'SEO vs GEO & AEO in 2026: How to Rank on Google, ChatGPT Search & Perplexity',
+    category: 'AI Search, GEO & Technical SEO',
+    date: 'Dec 07, 2026',
+    readTime: '9 min read',
+    content: [
+      'SEO optimizes websites to rank in Google search listings, whereas GEO (Generative Engine Optimization) and AEO structure factual answers, Schema.org entities, and clean crawlable HTML so ChatGPT Search, Google AI Overviews, and Perplexity cite your brand accurately. Combining both systems lets Indian and global businesses capture both search clicks and AI recommendations.',
+      'Why Traditional Keyword Stuffing Fails AI Search Engines: Modern search engines and large language models evaluate semantic clarity, Core Web Vitals, clean canonical URLs, and verifiable entity relationships. Repeating dozens of city names on a thin page dilutes topical authority and prevents both Googlebot and AI retrievers from trusting your page as a primary source.',
+      'Technical Crawling, Indexing & Google Search Console Foundations: Before optimizing for generative answers, your domain must deliver server-rendered HTML with HTTP 200 status codes, clean XML sitemaps, valid canonical tags, and intentional robots.txt rules allowing Googlebot, GPTBot, OAI-SearchBot, and PerplexityBot.',
+      'Building Inverted-Pyramid .aeo-direct-answer Sections & Comparison Tables: Both Google AI Overviews and LLM answer engines extract concise 45–60 word definitions and structured HTML tables far more reliably than walls of marketing fluff. Placing a direct summary immediately under your H1 followed by scannable comparison matrices improves readability for humans and machines alike.',
+      'Connecting Schema.org Knowledge Graphs Across Service Silos: Map one primary commercial intent per URL—such as separate pages for Technical SEO, Google Ads Management, GEO/AEO, and Offshore SEO—then connect them with Organization, Service, BreadcrumbList, and FAQPage JSON-LD markup.',
+    ],
+    comparisonTable: {
+      title: 'SEO vs AEO vs GEO Comparison Matrix (2026)',
+      headers: ['Criteria', 'Traditional SEO', 'AEO (Answer Engine)', 'GEO (Generative Search)'],
+      rows: [
+        ['Target Surface', 'Google & Bing classic blue links', 'Featured snippets & voice answers', 'ChatGPT Search, Perplexity & AI Overviews'],
+        ['Core Asset', 'Topic clusters, speed & internal links', '45–60 word direct answers & FAQs', 'Entity schema, tables & verifiable facts'],
+        ['Crawl Signal', 'Clean canonicals & XML sitemaps', 'Speakable & FAQPage JSON-LD', 'SSR/SSG HTML + clean AI bot permissions'],
+        ['Conversion Goal', 'Qualified organic page visits', 'Zero-friction next step CTA', 'High-intent referral clicks & direct inquiries'],
+      ],
+    },
+    faqs: [
+      {
+        question: 'Does GEO replace traditional Google SEO in 2026?',
+        answer:
+          'No. GEO builds directly on top of clean technical SEO, Core Web Vitals, and authoritative service architecture—sites that fail technical crawling rarely earn sustained AI citations.',
+      },
+      {
+        question: 'How should Digitacurve clients implement GEO without spamming?',
+        answer:
+          'Create dedicated URLs for each core service, open with a 45–60 word factual answer, add a structured comparison table, and deploy valid Service and FAQPage JSON-LD matching visible content.',
+      },
+    ],
+    relatedLinks: [
+      { label: 'GEO & AEO Agency India', href: '/geo-aeo-agency' },
+      { label: 'SEO Company India', href: '/seo-services' },
+      { label: 'Offshore SEO Services', href: '/offshore-seo-services' },
+      { label: 'Conversion Rate Optimization', href: '/conversion-rate-optimization' },
+    ],
+  },
+  'chatgpt-ads-ai-performance-marketing-india-2026': {
+    title: 'ChatGPT Ads & AI Performance Marketing India: Media Buying & ROAS Blueprint',
+    category: 'AI Performance Marketing & Paid Media',
+    date: 'Dec 07, 2026',
+    readTime: '8 min read',
+    content: [
+      'ChatGPT Ads and AI-driven performance marketing shift paid acquisition from broad banner clicks toward conversational intent and automated Google/Meta bidding grounded in clean conversion data. Digitacurve prepares Indian D2C and B2B brands through exact-match Search campaigns, Google Demand Gen, server-side CAPI tracking, and sub-second landing pages built for high-intent buyers.',
+      'Why Automated Bidding Fails Without Clean Conversion Signals: AI-first ad engines—including Google Performance Max, Demand Gen, Meta Advantage+, and emerging conversational ad placements—optimize toward whatever signal you feed them. Counting unvalidated button clicks as conversions trains ad algorithms to buy cheap, low-intent traffic instead of real buyers.',
+      'High-Intent Search, Google Demand Gen & Meta Creative Testing: Pair bottom-funnel exact-match Search ads with structured video and comparison creatives across Meta and YouTube. Weekly search-term pruning eliminates job seekers and irrelevant cities before ad spend leaks.',
+      'Landing Page Speed & Pre-Qualification for Paid Traffic: Sending paid clicks to sluggish pages or unverified multi-field traps crushes ROAS. Fast Next.js and Shopify landing pages with autofill-safe phone validation and instant WhatsApp routing turn expensive ad clicks into measurable sales conversations.',
+    ],
+    comparisonTable: {
+      title: 'Legacy Media Buying vs AI-Driven Performance Marketing Stack',
+      headers: ['Stack Layer', 'Legacy Paid Campaigns', 'AI-Ready Performance Stack'],
+      rows: [
+        ['Signal Tracking', 'Client-side pixels losing mobile events', 'Server-verified GTM, GA4 & Meta CAPI events'],
+        ['Targeting Control', 'Broad match without negative filters', 'Commercial exact-match + weekly negative scrubbing'],
+        ['Creative Cadence', 'Static ads refreshed once per quarter', 'Bi-weekly hook testing + offer comparison formats'],
+        ['Post-Click Flow', 'Generic homepage with slow forms', 'Dedicated fast landing funnel + WhatsApp fast-track'],
+      ],
+    },
+    faqs: [
+      {
+        question: 'How can Indian brands prepare for ChatGPT Ads and conversational ad placements?',
+        answer:
+          'Publish transparent comparison pricing, clear FAQ answers, fast mobile landing pages, and accurate server-side conversion tracking so conversational discovery traffic converts immediately.',
+      },
+      {
+        question: 'What budget is practical for testing performance marketing in India?',
+        answer:
+          'Most B2B, real estate, and D2C campaigns need ₹30,000 to ₹60,000+ monthly ad spend to gather reliable conversion data while keeping Cost Per Qualified Lead controlled.',
+      },
+    ],
+    relatedLinks: [
+      { label: 'Google Ads Agency India', href: '/google-ads-agency' },
+      { label: 'Ecommerce Performance Marketing', href: '/ecommerce-performance-marketing' },
+      { label: 'Performance Marketing Agency Gurugram', href: '/gurugram-delhi-ncr' },
+      { label: 'GEO & AEO Agency', href: '/geo-aeo-agency' },
+    ],
+  },
+  'youtube-seo-video-discovery-reels-marketing-india': {
+    title: 'YouTube SEO, Video Discovery & Social Media Optimization Guide for Indian Brands',
+    category: 'Video SEO, Reels & Brand Reputation',
+    date: 'Dec 07, 2026',
+    readTime: '8 min read',
+    content: [
+      'YouTube SEO and video discovery optimization improve rankings in YouTube Search, Google Video carousels, and Instagram Reels feeds by structuring search-intent video titles, retention hooks, chapters, transcripts, and VideoObject schema. Pairing short-form Reels with searchable long-form YouTube explainers lowers acquisition costs and strengthens brand reputation across competitive Indian and offshore markets.',
+      'Targeting Buyer Search Intent in YouTube Search & Google Video Carousels: Buyers researching software, real estate projects, aesthetic clinics, and digital agencies increasingly search reviews and walkthroughs on YouTube before submitting an inquiry. Structuring clear problem-focused titles, timestamped chapters, and accurate captions unlocks compounding organic video discovery.',
+      'Turning Instagram Reels & Video Discovery Into Paid Creative Winners: Organic social optimization services work best when short-form hooks (problem callout in the first 2 seconds, visual proof in seconds 3–10) double as testable Meta Ads creatives and YouTube Shorts.',
+      'Online Reputation Management (ORM) Through Educational Video: Publishing transparent founder walkthroughs, pricing explanations, and honest FAQ videos ensures prospects searching your brand name find trustworthy, authoritative assets rather than empty listings.',
+    ],
+    comparisonTable: {
+      title: 'Short-Form Reels vs Searchable YouTube SEO Strategy',
+      headers: ['Channel Focus', 'Instagram Reels & Shorts', 'YouTube Search & Long-Form SEO'],
+      rows: [
+        ['Primary Intent', 'Top-of-funnel discovery & retargeting', 'High-intent research, comparisons & tutorials'],
+        ['Shelf Life', '48 hours to a few weeks', 'Months to years via evergreen search traffic'],
+        ['Key Optimization', '2-second hook, captions, saves & shares', 'Keyword title, chapters, transcript & VideoObject'],
+        ['Conversion Bridge', 'Story/DM CTA to WhatsApp funnel', 'Pinned description links to dedicated audit pages'],
+      ],
+    },
+    faqs: [
+      {
+        question: 'Does YouTube SEO help local service businesses and B2B companies in India?',
+        answer:
+          'Yes. Explainer videos answering pricing, process, and local city questions frequently appear directly inside Google Search results and build buyer trust before a prospect calls.',
+      },
+      {
+        question: 'How does video marketing support Online Reputation Management (ORM)?',
+        answer:
+          'Clear founder-led explainer videos and structured FAQ content control your branded search narrative accurately without relying on artificial reviews.',
+      },
+    ],
+    relatedLinks: [
+      { label: 'Social Media Marketing Agency India', href: '/social-media-marketing' },
+      { label: 'Lead Generation Agency India', href: '/lead-generation' },
+      { label: 'SEO Company India', href: '/seo-services' },
+      { label: 'Transparent Packages', href: '/pricing' },
+    ],
+  },
+  'b2b-content-marketing-cro-attribution-playbook-india': {
+    title: 'B2B Content Marketing, CRO & Attribution Playbook: Content Value vs Velocity',
+    category: 'B2B Marketing, CRO & Analytics',
+    date: 'Dec 07, 2026',
+    readTime: '9 min read',
+    content: [
+      'B2B content marketing generates pipeline only when paired with Conversion Rate Optimization (CRO) and honest multi-touch attribution. Focusing on high-value comparison guides over thin content velocity, adding clear landing-page offers, removing form friction, and connecting GA4 plus WhatsApp CRM tracking turns organic readers into qualified sales conversations across India.',
+      'Content Velocity vs Content Value in B2B SEO: Publishing hundreds of thin 300-word filler articles creates index bloat and fails to convert decision makers. One thorough buyer guide backed by comparison tables, realistic scope breakdowns, and clean internal links to pricing and service pages consistently outperforms shallow high-volume publishing.',
+      'Multi-Touch Attribution Without False Conversion Inflation: Separate top-of-funnel link clicks from confirmed server-verified form submissions and WhatsApp conversations inside Google Tag Manager and GA4. Honest channel attribution prevents over-crediting branded search while undervaluing SEO and B2B content.',
+      'Landing Page CRO for High-Ticket Service Buyers: Every B2B article and landing page needs scannable headings, zero broken or placeholder links, flexible phone formatting (+91 and international autofill support), and a concrete next step such as a focused 15-minute funnel audit.',
+    ],
+    comparisonTable: {
+      title: 'Thin Content Velocity vs Value-Led B2B Content + CRO',
+      headers: ['Dimension', 'High-Volume Thin Blogging', 'Value-Led Content + CRO System'],
+      rows: [
+        ['Article Depth', 'Generic 250–350 word summaries', 'Structured H2 guides with comparison tables & FAQs'],
+        ['Internal Linking', 'Orphaned posts with no funnel path', 'Contextual 200 OK links to service & pricing pages'],
+        ['Conversion UX', 'Generic footer link only', 'Embedded QuickAuditForm + instant WhatsApp option'],
+        ['Measurement', 'Pageviews only', 'GTM/GA4 form submissions + qualified sales pipeline'],
+      ],
+    },
+    faqs: [
+      {
+        question: 'Why does content value matter more than publishing speed for B2B SEO?',
+        answer:
+          'Google Helpful Content systems reward depth, original comparisons, and clear problem solving while filtering out repetitive thin articles.',
+      },
+      {
+        question: 'How do you connect blog traffic to measurable B2B inquiries?',
+        answer:
+          'By embedding context-aware audit forms directly inside articles, linking clearly to relevant commercial service pages, and tagging source_page on every CRM and WhatsApp submission.',
+      },
+    ],
+    relatedLinks: [
+      { label: 'Conversion Rate Optimization (CRO)', href: '/conversion-rate-optimization' },
+      { label: 'Lead Generation Agency India', href: '/lead-generation' },
+      { label: 'Performance Marketing Gurugram & NCR', href: '/gurugram-delhi-ncr' },
+      { label: 'Website Development Company India', href: '/web-development' },
+    ],
+  },
   'seo-company-digital-marketing-agency-near-me-2026-guide': {
     title: "SEO Company & Digital Marketing Agency Near Me 2026: Pricing, Red Flags & Local Google 3-Pack Rankings",
     category: "Local Search & High-Intent Acquisition",
@@ -1812,6 +1988,21 @@ export default function BlogPostDetail({ params }: { params: { slug: string } })
     ],
   };
 
+  const faqJsonLd = post.faqs && post.faqs.length > 0
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: post.faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: f.answer,
+          },
+        })),
+      }
+    : null;
+
   return (
     <div className="min-h-screen bg-white text-slate-900 selection:bg-blue-600 selection:text-white">
       <script
@@ -1822,6 +2013,12 @@ export default function BlogPostDetail({ params }: { params: { slug: string } })
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
       <article className="pt-20 pb-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Breadcrumb Navigation */}
         <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-2 text-xs font-mono text-slate-500 flex-wrap">
@@ -1889,27 +2086,80 @@ export default function BlogPostDetail({ params }: { params: { slug: string } })
           })}
         </div>
 
+        {post.comparisonTable && (
+          <div className="my-8 space-y-4">
+            <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight uppercase">
+              {post.comparisonTable.title}
+            </h2>
+            <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+              <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead className="bg-slate-900 text-white">
+                  <tr>
+                    {post.comparisonTable.headers.map((header, i) => (
+                      <th key={i} className="px-4 py-3 font-mono font-bold uppercase tracking-wider">
+                        {header}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-200 bg-white">
+                  {post.comparisonTable.rows.map((row, rIdx) => (
+                    <tr key={rIdx} className={rIdx % 2 === 1 ? 'bg-slate-50/70' : 'bg-white'}>
+                      {row.map((cell, cIdx) => (
+                        <td
+                          key={cIdx}
+                          className={`px-4 py-3 leading-relaxed ${
+                            cIdx === 0 ? 'font-bold text-slate-900' : 'text-slate-600 font-light'
+                          }`}
+                        >
+                          {cell}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        )}
+
+        {post.faqs && post.faqs.length > 0 && (
+          <div className="my-8 space-y-4">
+            <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight uppercase">
+              Frequently Asked Questions
+            </h2>
+            <div className="space-y-3">
+              {post.faqs.map((faq, idx) => (
+                <div key={idx} className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
+                  <h3 className="text-sm sm:text-base font-bold text-slate-900">{faq.question}</h3>
+                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-light">{faq.answer}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
         {/* Contextual Internal Links to Core Service Pages */}
         <div className="p-6 rounded-2xl bg-blue-50/70 border border-blue-200 space-y-3 mb-8">
           <div className="text-[11px] font-mono font-bold text-blue-700 uppercase tracking-wider">
             EXPLORE DIGITACURVE SERVICES &amp; PACKAGES
           </div>
           <div className="flex flex-wrap gap-2.5 text-xs font-bold">
-            <Link href="/web-development" className="px-3.5 py-2 rounded-full bg-white border border-blue-200 text-slate-800 hover:border-blue-600 hover:text-blue-600 transition-colors">
-              Next.js Web Development →
-            </Link>
-            <Link href="/digital-marketing" className="px-3.5 py-2 rounded-full bg-white border border-blue-200 text-slate-800 hover:border-blue-600 hover:text-blue-600 transition-colors">
-              SEO &amp; Digital Marketing →
-            </Link>
-            <Link href="/performance-marketing" className="px-3.5 py-2 rounded-full bg-white border border-blue-200 text-slate-800 hover:border-blue-600 hover:text-blue-600 transition-colors">
-              Google &amp; Meta Ads Funnels →
-            </Link>
-            <Link href="/pricing" className="px-3.5 py-2 rounded-full bg-white border border-blue-200 text-slate-800 hover:border-blue-600 hover:text-blue-600 transition-colors">
-              Transparent Pricing (₹24,999+) →
-            </Link>
-            <Link href="/solutions/real-estate" className="px-3.5 py-2 rounded-full bg-white border border-blue-200 text-slate-800 hover:border-blue-600 hover:text-blue-600 transition-colors">
-              Real Estate Growth Systems →
-            </Link>
+            {(post.relatedLinks || [
+              { label: 'Next.js Web Development', href: '/web-development' },
+              { label: 'SEO Company India', href: '/seo-services' },
+              { label: 'Google Ads Agency India', href: '/google-ads-agency' },
+              { label: 'Transparent Pricing (₹24,999+)', href: '/pricing' },
+              { label: 'Real Estate Lead Generation', href: '/solutions/real-estate' },
+            ]).map((item, idx) => (
+              <Link
+                key={idx}
+                href={item.href}
+                className="px-3.5 py-2 rounded-full bg-white border border-blue-200 text-slate-800 hover:border-blue-600 hover:text-blue-600 transition-colors"
+              >
+                {item.label} →
+              </Link>
+            ))}
           </div>
         </div>
 
