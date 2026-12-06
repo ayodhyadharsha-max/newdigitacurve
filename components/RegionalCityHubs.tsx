@@ -1,9 +1,18 @@
 'use client';
 
+import { useRef } from 'react';
 import Link from 'next/link';
-import { ArrowUpRight, MapPin, CheckCircle2 } from 'lucide-react';
+import { ArrowUpRight, MapPin, CheckCircle2, ChevronLeft, ChevronRight } from 'lucide-react';
 
 export default function RegionalCityHubs() {
+  const sliderRef = useRef<HTMLDivElement | null>(null);
+
+  const scrollSlider = (direction: 'left' | 'right') => {
+    const el = sliderRef.current;
+    if (!el) return;
+    const step = Math.max(300, Math.round(el.clientWidth * 0.75));
+    el.scrollBy({ left: direction === 'left' ? -step : step, behavior: 'smooth' });
+  };
   const cityHubs = [
     {
       city: 'AHMEDABAD',
@@ -138,30 +147,51 @@ export default function RegionalCityHubs() {
       <div className="liquid-blob w-80 h-80 bg-emerald-400/10 bottom-10 -left-20 animate-liquid-float-slow" />
 
       {/* Header */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-end mb-12 lg:mb-16 relative z-10">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-end mb-8 lg:mb-10 relative z-10">
         <div className="lg:col-span-8 space-y-3">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-mono font-bold uppercase tracking-wider">
             <MapPin className="w-3.5 h-3.5" />
-            02 / REGIONAL CITY HUBS & EXPANSION
+            02 / REGIONAL CITY HUBS &amp; EXPANSION
           </div>
           <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[0.95] text-slate-950 uppercase">
             COMMERCIAL CITY HUBS.<br />
             <span className="text-blue-600">PAN-INDIA DOMINANCE.</span>
           </h2>
         </div>
-        <div className="lg:col-span-4">
-          <p className="text-slate-600 text-xs sm:text-sm leading-relaxed font-light">
-            Dedicated digital growth, SEO, web development & influencer networks deployed specifically for India&apos;s fastest growing economic powerhouses.
+        <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col items-start lg:items-end justify-between gap-4">
+          <p className="text-slate-600 text-xs sm:text-sm leading-relaxed font-light lg:text-right">
+            Dedicated digital growth, SEO, web development &amp; influencer networks across India&apos;s fastest growing commercial hubs.
           </p>
+          <div className="flex items-center gap-2 shrink-0">
+            <button
+              type="button"
+              onClick={() => scrollSlider('left')}
+              aria-label="Scroll city hubs left"
+              className="w-10 h-10 rounded-full bg-white border border-slate-200 hover:border-blue-600 hover:bg-blue-50 text-slate-700 hover:text-blue-600 flex items-center justify-center shadow-sm transition-all cursor-pointer"
+            >
+              <ChevronLeft className="w-5 h-5" />
+            </button>
+            <button
+              type="button"
+              onClick={() => scrollSlider('right')}
+              aria-label="Scroll city hubs right"
+              className="w-10 h-10 rounded-full bg-white border border-slate-200 hover:border-blue-600 hover:bg-blue-50 text-slate-700 hover:text-blue-600 flex items-center justify-center shadow-sm transition-all cursor-pointer"
+            >
+              <ChevronRight className="w-5 h-5" />
+            </button>
+          </div>
         </div>
       </div>
 
-      {/* Regional Cards Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 relative z-10">
+      {/* Horizontal Regional Cards Slider */}
+      <div
+        ref={sliderRef}
+        className="flex gap-4 sm:gap-5 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-4 relative z-10 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      >
         {cityHubs.map((hub, idx) => (
           <div
             key={idx}
-            className="liquid-glass-card rounded-2xl p-5 sm:p-6 flex flex-col justify-between hover:border-blue-400 transition-all duration-300 hover:shadow-xl hover:shadow-blue-500/10 group"
+            className="w-[80vw] sm:w-[300px] lg:w-[310px] shrink-0 snap-start liquid-glass-card rounded-2xl p-5 flex flex-col justify-between hover:border-blue-400 transition-all duration-300 hover:shadow-xl hover:shadow-blue-500/10 group"
           >
             <div>
               {/* City Header */}
