@@ -1,13 +1,33 @@
 import Link from 'next/link';
 import { ArrowUpRight, Plane, Compass, CreditCard, Globe } from 'lucide-react';
 import QuickAuditForm from '@/components/QuickAuditForm';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata = {
-  title: 'Travel Agency Digital Marketing | Tour Websites & Lead Generation India',
-  description: 'Specialized Travel Agency Digital Marketing in India: tour package booking websites, Google Ads for travel agencies, SEO, and WhatsApp itinerary lead funnels.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/solutions/travel-tourism',
-  },
+export const metadata = buildPageMetadata({
+  title: 'Travel Agency Digital Marketing & Booking Websites India',
+  description:
+    'Specialized Travel Agency Digital Marketing in India: tour package booking portals, Google Search Ads, SEO, and automated WhatsApp itinerary lead funnels.',
+  path: '/solutions/travel-tourism',
+});
+
+const travelSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.digitacurve.com' },
+        { '@type': 'ListItem', position: 2, name: 'Travel Agency Digital Marketing', item: 'https://www.digitacurve.com/solutions/travel-tourism' },
+      ],
+    },
+    {
+      '@type': 'Service',
+      name: 'Travel Agency Digital Marketing India',
+      serviceType: 'Tour Operator Websites, Travel Google Ads & Holiday Booking Funnels',
+      url: 'https://www.digitacurve.com/solutions/travel-tourism',
+      provider: { '@type': 'Organization', name: 'Digitacurve', url: 'https://www.digitacurve.com' },
+    },
+  ],
 };
 
 export default function TravelTourismPage() {
@@ -31,6 +51,7 @@ export default function TravelTourismPage() {
 
   return (
     <div className="min-h-screen bg-white text-slate-900 selection:bg-blue-600 selection:text-white">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(travelSchema) }} />
       <section className="relative pt-24 pb-20 overflow-hidden border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-3xl space-y-6">

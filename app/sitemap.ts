@@ -170,7 +170,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/company/contact',
     '/blog',
   ];
-  const releaseDate = new Date('2026-12-07T00:00:00.000Z');
+  const releaseDate = new Date('2026-12-09T00:00:00.000Z');
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: releaseDate,

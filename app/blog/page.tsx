@@ -1,12 +1,30 @@
 import Link from 'next/link';
 import { ArrowUpRight, BookOpen, Calendar, Clock, Tag } from 'lucide-react';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata = {
-  title: 'Insights & Articles | Digitacurve Blog',
-  description: 'Actionable strategies on modern web development, SEO ranking, performance marketing, and digital growth from the Digitacurve team.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/blog',
-  },
+export const metadata = buildPageMetadata({
+  title: 'SEO, GEO & Web Engineering Insights | Digitacurve Blog',
+  description:
+    'Actionable playbooks on technical SEO, Generative Engine Optimization (GEO), Google Ads, Conversion Rate Optimization, and Next.js engineering.',
+  path: '/blog',
+});
+
+const blogIndexSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.digitacurve.com' },
+        { '@type': 'ListItem', position: 2, name: 'Insights & Blog', item: 'https://www.digitacurve.com/blog' },
+      ],
+    },
+    {
+      '@type': 'CollectionPage',
+      name: 'Digitacurve Insights & SEO Playbooks',
+      url: 'https://www.digitacurve.com/blog',
+    },
+  ],
 };
 
 const blogPosts = [
@@ -895,6 +913,7 @@ const blogPosts = [
 export default function BlogListingPage() {
   return (
     <div className="min-h-screen bg-white text-slate-900 selection:bg-blue-600 selection:text-white">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogIndexSchema) }} />
       <section className="relative pt-24 pb-20 overflow-hidden border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-6">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-600 font-mono text-xs font-bold">

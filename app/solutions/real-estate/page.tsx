@@ -1,13 +1,33 @@
 import Link from 'next/link';
 import { ArrowUpRight, Building2, MapPin, MessageSquare, Layers } from 'lucide-react';
 import QuickAuditForm from '@/components/QuickAuditForm';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata = {
-  title: 'Real Estate Lead Generation Agency India | Property Websites & Ads',
-  description: 'Real Estate Lead Generation Agency in India building custom property websites, high-converting Google & Meta buyer funnels, and instant WhatsApp qualification for builders & brokers.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/solutions/real-estate',
-  },
+export const metadata = buildPageMetadata({
+  title: 'Real Estate Lead Generation Agency India | Websites & Ads',
+  description:
+    'Real Estate Lead Generation Agency in India building property landing portals, Google & Meta buyer funnels, and instant WhatsApp qualification for builders.',
+  path: '/solutions/real-estate',
+});
+
+const realEstateSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.digitacurve.com' },
+        { '@type': 'ListItem', position: 2, name: 'Real Estate Lead Generation', item: 'https://www.digitacurve.com/solutions/real-estate' },
+      ],
+    },
+    {
+      '@type': 'Service',
+      name: 'Real Estate Lead Generation Agency India',
+      serviceType: 'Real Estate Websites, Property Buyer Ads & CRM Lead Filtering',
+      url: 'https://www.digitacurve.com/solutions/real-estate',
+      provider: { '@type': 'Organization', name: 'Digitacurve', url: 'https://www.digitacurve.com' },
+    },
+  ],
 };
 
 export default function RealEstatePage() {
@@ -31,6 +51,7 @@ export default function RealEstatePage() {
 
   return (
     <div className="min-h-screen bg-white text-slate-900 selection:bg-blue-600 selection:text-white">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(realEstateSchema) }} />
       <section className="relative pt-24 pb-20 overflow-hidden border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-3xl space-y-6">

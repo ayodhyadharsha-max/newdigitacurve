@@ -1,12 +1,33 @@
 import Link from 'next/link';
 import { ArrowUpRight, HeartPulse, Stethoscope, CalendarCheck, Activity } from 'lucide-react';
+import QuickAuditForm from '@/components/QuickAuditForm';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata = {
-  title: 'Healthcare & Clinic Website Development Noida | Patient Booking & Local SEO',
-  description: 'Custom healthcare web development, doctor appointment booking engines, patient inquiry forms, and hospital local SEO systems for clinics and doctors in Noida & India.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/solutions/healthcare',
-  },
+export const metadata = buildPageMetadata({
+  title: 'Healthcare & Clinic Website Design & Local SEO India',
+  description:
+    'Custom clinic & hospital websites, appointment booking workflows, and Google Maps local SEO for doctors and healthcare brands in Noida & India.',
+  path: '/solutions/healthcare',
+});
+
+const healthcareSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.digitacurve.com' },
+        { '@type': 'ListItem', position: 2, name: 'Healthcare Solution', item: 'https://www.digitacurve.com/solutions/healthcare' },
+      ],
+    },
+    {
+      '@type': 'Service',
+      name: 'Healthcare & Clinic Digital Marketing & Web Development',
+      serviceType: 'Clinic Websites, Patient Appointment Funnels & Local Healthcare SEO',
+      url: 'https://www.digitacurve.com/solutions/healthcare',
+      provider: { '@type': 'Organization', name: 'Digitacurve', url: 'https://www.digitacurve.com' },
+    },
+  ],
 };
 
 export default function HealthcarePage() {
@@ -30,6 +51,7 @@ export default function HealthcarePage() {
 
   return (
     <div className="min-h-screen bg-white text-slate-900 selection:bg-blue-600 selection:text-white">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(healthcareSchema) }} />
       <section className="relative pt-24 pb-20 overflow-hidden border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-3xl space-y-6">
@@ -80,16 +102,20 @@ export default function HealthcarePage() {
         </div>
       </section>
 
-      <section className="py-20 text-center bg-slate-50">
-        <div className="max-w-3xl mx-auto px-4 space-y-6">
-          <h2 className="text-4xl font-black uppercase text-slate-900">ELEVATE YOUR HEALTHCARE BRAND</h2>
-          <p className="text-slate-600 text-sm font-light">Let Digitacurve build your clinical portal and manage patient acquisition marketing.</p>
-          <Link
-            href="/company/contact"
-            className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm px-9 py-4 rounded-full shadow-lg shadow-emerald-600/30 transition-all hover:scale-105"
-          >
-            TALK TO OUR TEAM <ArrowUpRight className="w-4 h-4" />
-          </Link>
+      <section className="py-20 bg-slate-50 border-t border-slate-200">
+        <div className="max-w-3xl mx-auto px-4 space-y-8">
+          <div className="text-center space-y-3">
+            <h2 className="text-3xl sm:text-4xl font-black uppercase text-slate-900">ELEVATE YOUR CLINIC OR HOSPITAL GROWTH</h2>
+            <p className="text-slate-600 text-sm font-light">Share your practice specialty and city below to get a patient booking &amp; local SEO plan.</p>
+          </div>
+          <QuickAuditForm
+            sourcePage="/solutions/healthcare"
+            defaultService="Real Estate / Healthcare Portal"
+            heading="REQUEST HEALTHCARE GROWTH PLAN"
+            subheading="Patient appointment booking portals, local Maps SEO, and Google Search ads."
+            ctaLabel="GET HEALTHCARE STRATEGY"
+            compact
+          />
         </div>
       </section>
     </div>

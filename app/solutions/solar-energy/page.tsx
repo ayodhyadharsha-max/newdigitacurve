@@ -1,12 +1,33 @@
 import Link from 'next/link';
 import { ArrowUpRight, Sun, Calculator, ShieldCheck, TrendingUp } from 'lucide-react';
+import QuickAuditForm from '@/components/QuickAuditForm';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata = {
-  title: 'Solar Energy Website & Lead Generation Company Noida | Digitacurve',
-  description: 'Custom solar energy website design, solar ROI calculator web tools, Google PPC ads, and lead generation systems for solar rooftop installers.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/solutions/solar-energy',
-  },
+export const metadata = buildPageMetadata({
+  title: 'Solar Energy Website & Lead Generation Agency India',
+  description:
+    'Custom solar rooftop websites, solar savings calculator tools, Google PPC ads, and lead generation funnels for solar EPCs across India.',
+  path: '/solutions/solar-energy',
+});
+
+const solarSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.digitacurve.com' },
+        { '@type': 'ListItem', position: 2, name: 'Solar Energy Solution', item: 'https://www.digitacurve.com/solutions/solar-energy' },
+      ],
+    },
+    {
+      '@type': 'Service',
+      name: 'Solar Energy Website & Lead Generation Platform',
+      serviceType: 'Solar EPC Websites, ROI Calculators & Solar Lead Generation Ads',
+      url: 'https://www.digitacurve.com/solutions/solar-energy',
+      provider: { '@type': 'Organization', name: 'Digitacurve', url: 'https://www.digitacurve.com' },
+    },
+  ],
 };
 
 export default function SolarEnergyPage() {
@@ -30,6 +51,7 @@ export default function SolarEnergyPage() {
 
   return (
     <div className="min-h-screen bg-white text-slate-900 selection:bg-blue-600 selection:text-white">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(solarSchema) }} />
       <section className="relative pt-24 pb-20 overflow-hidden border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-3xl space-y-6">
@@ -80,16 +102,20 @@ export default function SolarEnergyPage() {
         </div>
       </section>
 
-      <section className="py-20 text-center bg-slate-50">
-        <div className="max-w-3xl mx-auto px-4 space-y-6">
-          <h2 className="text-4xl font-black uppercase text-slate-900">START GENERATING SOLAR LEADS</h2>
-          <p className="text-slate-600 text-sm font-light">Empower your sales reps with qualified rooftop solar inquiries.</p>
-          <Link
-            href="/company/contact"
-            className="inline-flex items-center gap-2 bg-amber-600 hover:bg-amber-700 text-white font-bold text-sm px-9 py-4 rounded-full shadow-lg shadow-amber-600/30 transition-all hover:scale-105"
-          >
-            TALK TO SOLAR DIGITAL EXPERTS <ArrowUpRight className="w-4 h-4" />
-          </Link>
+      <section className="py-20 bg-slate-50 border-t border-slate-200">
+        <div className="max-w-3xl mx-auto px-4 space-y-8">
+          <div className="text-center space-y-3">
+            <h2 className="text-3xl sm:text-4xl font-black uppercase text-slate-900">START GENERATING QUALIFIED SOLAR LEADS</h2>
+            <p className="text-slate-600 text-sm font-light">Share your target states/cities below to launch a residential or C&amp;I rooftop solar lead funnel.</p>
+          </div>
+          <QuickAuditForm
+            sourcePage="/solutions/solar-energy"
+            defaultService="Google Ads & Meta Ads Leads"
+            heading="REQUEST SOLAR LEAD FUNNEL PLAN"
+            subheading="Custom solar ROI calculators, subsidy landing pages, and verified buyer inquiries."
+            ctaLabel="GET SOLAR GROWTH ROADMAP"
+            compact
+          />
         </div>
       </section>
     </div>

@@ -1,13 +1,31 @@
 import Link from 'next/link';
-import { ExternalLink, ArrowUpRight, FolderGit2 } from 'lucide-react';
+import { ExternalLink, FolderGit2 } from 'lucide-react';
 import QuickAuditForm from '@/components/QuickAuditForm';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata = {
-  title: 'Portfolio & Case Studies | Next.js Websites & SEO Projects Noida - Digitacurve',
-  description: 'Explore Digitacurve portfolio of high-converting Next.js web applications, real estate lead engines, healthcare portals, and PPC ad campaigns.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/portfolio',
-  },
+export const metadata = buildPageMetadata({
+  title: 'Portfolio & Vertical Capabilities | Next.js & SEO - Digitacurve',
+  description:
+    'Explore Digitacurve capability builds across Real Estate lead systems, Healthcare booking portals, Solar ROI calculators, and E-Commerce growth.',
+  path: '/portfolio',
+});
+
+const portfolioSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.digitacurve.com' },
+        { '@type': 'ListItem', position: 2, name: 'Portfolio', item: 'https://www.digitacurve.com/portfolio' },
+      ],
+    },
+    {
+      '@type': 'CollectionPage',
+      name: 'Digitacurve Capabilities & Work Roster',
+      url: 'https://www.digitacurve.com/portfolio',
+    },
+  ],
 };
 
 export default function PortfolioPage() {
@@ -48,6 +66,7 @@ export default function PortfolioPage() {
 
   return (
     <div className="min-h-screen bg-white text-slate-900 selection:bg-blue-600 selection:text-white">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(portfolioSchema) }} />
       <section className="relative pt-24 pb-20 overflow-hidden border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-6">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-600 font-mono text-xs font-bold">

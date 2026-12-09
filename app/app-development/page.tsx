@@ -1,12 +1,33 @@
 import Link from 'next/link';
-import { ArrowUpRight, Smartphone, Cpu, Shield, Zap, CheckCircle2, Layers, Code2, Globe } from 'lucide-react';
+import { ArrowUpRight, Smartphone, Shield, Zap, Code2, Layers, Globe } from 'lucide-react';
+import QuickAuditForm from '@/components/QuickAuditForm';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata = {
-  title: 'Mobile App Development Company Noida & India | iOS, Android & Apple Intelligence',
-  description: 'Custom mobile app development agency in Noida & India. Specialized in iOS (SwiftUI), Android (Kotlin), React Native, Flutter, and Apple Intelligence (AI) feature integration for high-converting business applications.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/app-development',
-  },
+export const metadata = buildPageMetadata({
+  title: 'Mobile App Development Company Noida & India | iOS & Android',
+  description:
+    'Custom iOS (SwiftUI), Android (Kotlin), React Native & Flutter mobile app development in Noida and India with secure APIs and scalable cloud backends.',
+  path: '/app-development',
+});
+
+const appDevSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.digitacurve.com' },
+        { '@type': 'ListItem', position: 2, name: 'Mobile App Development', item: 'https://www.digitacurve.com/app-development' },
+      ],
+    },
+    {
+      '@type': 'Service',
+      name: 'Mobile App Development Company India',
+      serviceType: 'iOS, Android, React Native & Flutter App Development',
+      url: 'https://www.digitacurve.com/app-development',
+      provider: { '@type': 'Organization', name: 'Digitacurve', url: 'https://www.digitacurve.com' },
+    },
+  ],
 };
 
 export default function AppDevelopmentPage() {
@@ -45,6 +66,7 @@ export default function AppDevelopmentPage() {
 
   return (
     <div className="bg-white text-slate-900 min-h-screen">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(appDevSchema) }} />
       {/* Hero Header */}
       <section className="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-slate-200">
         <div className="max-w-3xl space-y-6">
@@ -147,22 +169,24 @@ export default function AppDevelopmentPage() {
         </div>
       </section>
 
-      {/* Bottom CTA */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center space-y-6">
-        <h2 className="text-3xl sm:text-5xl font-black uppercase text-slate-900">
-          HAVE AN APP IDEA IN MIND?
-        </h2>
-        <p className="text-slate-600 text-sm max-w-xl mx-auto font-light">
-          Talk directly with Rishabh Jaiswal to plan your app features, tech stack, and launch roadmap.
-        </p>
-        <div>
-          <Link
-            href="/company/contact"
-            className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs sm:text-sm px-8 py-4 rounded-full shadow-lg shadow-blue-600/30 transition-all hover:scale-105"
-          >
-            BOOK A FREE APP CONSULTATION <ArrowUpRight className="w-4 h-4" />
-          </Link>
+      {/* Bottom CTA & Inline App Inquiry */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-3xl mx-auto space-y-8">
+        <div className="text-center space-y-3">
+          <h2 className="text-3xl sm:text-5xl font-black uppercase text-slate-900">
+            HAVE AN APP IDEA IN MIND?
+          </h2>
+          <p className="text-slate-600 text-sm max-w-xl mx-auto font-light">
+            Talk directly with Rishabh Jaiswal to plan your app features, tech stack, and launch roadmap.
+          </p>
         </div>
+        <QuickAuditForm
+          sourcePage="/app-development"
+          defaultService="Full Growth Retainer"
+          heading="REQUEST YOUR APP DEVELOPMENT QUOTE"
+          subheading="Direct scope review for iOS, Android, Flutter, or custom backend systems."
+          ctaLabel="GET APP ARCHITECTURE & QUOTE"
+          compact
+        />
       </section>
     </div>
   );

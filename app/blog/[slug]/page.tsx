@@ -1860,23 +1860,59 @@ const postsMap: Record<string, BlogPostEntry> = {
     ],
   },
   'real-estate-lead-generation-2026': {
-    title: 'The 2026 Playbook for Real Estate Digital Lead Generation in Tier-1 & Tier-2 Indian Cities',
+    title: 'Real Estate Digital Lead Generation Playbook for Indian Builders & Brokers (2026)',
     category: 'Industry Solutions',
-    date: 'Aug 28, 2026',
-    readTime: '6 min read',
+    date: 'Dec 09, 2026',
+    readTime: '7 min read',
     content: [
-      'Real estate buyers in markets like Noida NCR, Gurgaon, and Bangalore demand instant access to floor plans, pricing tiers, and site location highlights before talking to a sales agent.',
-      'Our specialized Real Estate Digital Suite equips property developers with interactive project portals, direct PDF brochure downloads, and integrated CRM routing.',
+      'Real estate developers and brokers in Indian Tier-1 and Tier-2 markets convert far more site visits when paid Google Search and Meta traffic lands on single-project fast websites equipped with budget qualifiers, location highlights, and instant WhatsApp routing instead of generic multi-project portals.',
+      'Why Generic Builder Websites Waste Paid Ad Budget: Slow WordPress pages with dozens of competing projects distract active homebuyers and inflate bounce rates on mobile 4G networks. Dedicated landing funnels focused on one residential layout or apartment tower keep buyer attention locked on configuration pricing and location advantages.',
+      'Filtering Broker & Timepass Calls Before Sales Handoff: Adding mandatory budget brackets, buyer-vs-partner role selectors, and real phone normalization stops non-serious inquiries before they reach your CRM or site-visit executives.',
+      'Combining Local SEO Maps With Micro-Market Google Search: Exact-match Google Search keywords tailored to high-intent airport corridors, expressways, and IT hubs capture active investors while Meta retargeting keeps your project visible across Instagram and Facebook.',
+    ],
+    comparisonTable: {
+      title: 'Generic Property Portal vs Dedicated Project Lead Funnel',
+      headers: ['Funnel Element', 'Generic Builder Site', 'Dedicated Digitacurve Project Funnel'],
+      rows: [
+        ['Page Focus', 'Dozens of completed & ongoing projects mixed', 'Single priority project with clear ticket size & RERA trust'],
+        ['Mobile Load Speed', 'Heavy scripts slowing 4G visitors', 'Sub-second Next.js rendering built for mobile ad clicks'],
+        ['Lead Quality Control', 'Name + Phone only (high junk rate)', 'Role, budget range & location intent verification'],
+        ['Sales Follow-Up', 'Slow unmonitored email inbox', 'Instant WhatsApp handoff + CRM webhook logging'],
+      ],
+    },
+    relatedLinks: [
+      { label: 'Real Estate Lead Generation Agency', href: '/solutions/real-estate' },
+      { label: 'Lead Generation Agency India', href: '/lead-generation' },
+      { label: 'Performance Marketing Gurugram & NCR', href: '/gurugram-delhi-ncr' },
+      { label: 'Google Ads Agency India', href: '/google-ads-agency' },
     ],
   },
   'seo-domain-authority-guide': {
-    title: 'Technical SEO Audit Checklist: Dominating Local & Pan-India Search Rankings',
+    title: 'Technical SEO Audit Checklist: Crawlability, Schema & Ranking Foundations',
     category: 'SEO',
-    date: 'Aug 18, 2026',
+    date: 'Dec 09, 2026',
     readTime: '8 min read',
     content: [
-      'Top search engine rankings require a solid technical foundation. From XML sitemaps to structured Organization and LocalBusiness schemas, every detail matters for Google indexing.',
-      'Our team in Noida handles end-to-end technical SEO audits to ensure your brand ranks for competitive local and pan-India commercial keywords.',
+      'Sustainable Google rankings require a clean technical SEO foundation: single-canonical URL enforcement, HTTP 200 status codes without broken redirect chains, fast Core Web Vitals on mobile, descriptive internal anchor links, and valid JSON-LD Schema matching visible content across every indexable page.',
+      'Fixing Canonical & Duplicate URL Leaks: Enforce one canonical host (such as https://www.digitacurve.com) with 308/301 redirects from non-www and legacy .html clones so link equity never splits across duplicate versions of the same page.',
+      'XML Sitemap & Robots.txt Hygiene: Keep sitemap.xml limited exclusively to canonical, indexable HTTP 200 routes with honest modification timestamps, while blocking API/private thank-you endpoints cleanly in robots.txt.',
+      '1-to-1 Keyword Mapping Without Cannibalization: Map each primary commercial query to its own dedicated service or city landing page rather than stuffing dozens of competing cities onto a single page.',
+    ],
+    comparisonTable: {
+      title: 'Technical SEO Health Checklist (Priority Order)',
+      headers: ['Priority', 'Audit Area', 'Passing Standard'],
+      rows: [
+        ['P0', 'HTTPS & WWW Canonicalization', 'Single preferred host with permanent redirect from non-preferred versions'],
+        ['P0', 'Sitemap & Status Codes', 'Only canonical HTTP 200 URLs listed; zero 404 or placeholder canonicals'],
+        ['P1', 'Structured Data (JSON-LD)', 'BreadcrumbList, Service/Article & FAQPage matching visible page copy'],
+        ['P1', 'On-Page & Internal Linking', 'Unique H1 per route, scannable H2s, and clear links to core commercial pages'],
+      ],
+    },
+    relatedLinks: [
+      { label: 'SEO Company India', href: '/seo-services' },
+      { label: 'Offshore SEO Services', href: '/offshore-seo-services' },
+      { label: 'GEO & AEO Agency', href: '/geo-aeo-agency' },
+      { label: 'SEO vs GEO Guide', href: '/blog/seo-vs-geo-aeo-ai-search-guide-2026' },
     ],
   },
 };
@@ -1894,7 +1930,8 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       title: 'Article Not Found | Digitacurve Blog',
     };
   }
-  const excerpt = post.content[0] || post.title;
+  const rawDesc = post.content[0] || post.title;
+  const excerpt = rawDesc.length > 160 ? rawDesc.slice(0, 157).replace(/\s+\S*$/, '') + '...' : rawDesc;
   return {
     title: post.title,
     description: excerpt,
@@ -1905,7 +1942,9 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       title: post.title,
       description: excerpt,
       url: `https://www.digitacurve.com/blog/${params.slug}`,
+      siteName: 'Digitacurve',
       type: 'article',
+      images: ['/media/logo-v2.png'],
     },
     twitter: {
       card: 'summary_large_image',

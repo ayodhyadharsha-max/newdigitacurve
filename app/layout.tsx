@@ -138,13 +138,6 @@ const jsonLd = {
         latitude: 28.5355,
         longitude: 77.3910,
       },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '58',
-        bestRating: '5',
-        worstRating: '1',
-      },
       openingHoursSpecification: [
         {
           '@type': 'OpeningHoursSpecification',
@@ -188,6 +181,11 @@ const jsonLd = {
           '@type': 'City',
           name: 'Lucknow',
           sameAs: 'https://en.wikipedia.org/wiki/Lucknow',
+        },
+        {
+          '@type': 'City',
+          name: 'Ayodhya',
+          sameAs: 'https://en.wikipedia.org/wiki/Ayodhya',
         },
         {
           '@type': 'City',
