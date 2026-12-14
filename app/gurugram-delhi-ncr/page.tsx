@@ -1,14 +1,12 @@
-import type { Metadata } from 'next';
 import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/ServiceLandingTemplate';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Performance Marketing & SEO Agency in Gurugram, Noida & Delhi NCR',
+export const metadata = buildPageMetadata({
+  title: 'Performance Marketing & SEO Agency Gurugram & Delhi NCR',
   description:
     'ROI-focused Digital Marketing, Performance Marketing, SEO, Google Ads & Next.js Web Development Agency serving Gurugram Cyber City, Noida & South Delhi NCR.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/gurugram-delhi-ncr',
-  },
-};
+  path: '/gurugram-delhi-ncr',
+});
 
 const config: ServiceLandingConfig = {
   slug: '/gurugram-delhi-ncr',

@@ -1,37 +1,22 @@
 import Link from 'next/link';
 import { ArrowUpRight, Code, Cpu, Smartphone, Zap, Shield, CheckCircle2, Server, Layout, ShoppingBag, Globe, MapPin } from 'lucide-react';
 import QuickAuditForm from '@/components/QuickAuditForm';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata = {
-  title: 'Website Development Company India | Next.js, Shopify & WordPress Agency',
-  description: 'Leading website development company in India. Next.js 15 web applications, Shopify e-commerce, and WordPress web development across Ahmedabad, Surat, Pune, Jaipur, Indore, Lucknow, and Delhi NCR.',
+export const metadata = buildPageMetadata({
+  title: 'Website Development Company India | Next.js & Shopify',
+  description:
+    'Custom website development company in India building fast Next.js web applications, Shopify e-commerce stores, and WordPress portals engineered for conversions.',
+  path: '/web-development',
   keywords: [
-    'website development company',
-    'website development company near me',
-    'website development services',
-    'web development agency india',
     'website development company india',
-    'website design company india',
-    'web design agency',
-    'website designing company',
-    'wordpress website development',
+    'web development agency india',
+    'Next.js web development agency',
     'shopify website development',
-    'shopify development company',
-    'ecommerce website development india',
+    'wordpress website development',
     'ecommerce website development company',
-    'website development company ahmedabad',
-    'website development company surat',
-    'website development company pune',
-    'website development company jaipur',
-    'website development company indore',
-    'website development company lucknow',
-    'Next.js 15 Web Development',
-    'React Web Applications'
   ],
-  alternates: {
-    canonical: 'https://www.digitacurve.com/web-development',
-  },
-};
+});
 
 
 const webDevSchema = {

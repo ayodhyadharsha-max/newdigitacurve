@@ -1,14 +1,12 @@
-import type { Metadata } from 'next';
 import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/ServiceLandingTemplate';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'SEO Company India | SEO Services for Small Business & Local Growth',
+export const metadata = buildPageMetadata({
+  title: 'SEO Company India | Technical & Small Business SEO',
   description:
-    'Trusted SEO company in India providing technical SEO, Google Business Profile optimization, and practical SEO services for small businesses looking for organic enquiries.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/seo-services',
-  },
-};
+    'Trusted SEO company in India providing technical SEO, Google Business Profile optimization, and practical SEO services for small businesses seeking real enquiries.',
+  path: '/seo-services',
+});
 
 const config: ServiceLandingConfig = {
   slug: '/seo-services',

@@ -1,14 +1,12 @@
-import type { Metadata } from 'next';
 import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/ServiceLandingTemplate';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Google Ads Agency India | Certified Google Ads Management Services',
+export const metadata = buildPageMetadata({
+  title: 'Google Ads Agency India | Certified PPC Management',
   description:
-    'ROI-focused Google Ads agency in India offering Google Ads management services, Search PPC, negative keyword scrubbing, conversion tracking, and lead funnels.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/google-ads-agency',
-  },
-};
+    'ROI-focused Google Ads agency in India offering Search PPC management, negative keyword control, conversion tracking, and qualified buyer lead funnels.',
+  path: '/google-ads-agency',
+});
 
 const config: ServiceLandingConfig = {
   slug: '/google-ads-agency',

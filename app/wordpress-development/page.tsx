@@ -1,14 +1,12 @@
-import type { Metadata } from 'next';
 import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/ServiceLandingTemplate';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'WordPress Development Company India | Fast Custom Themes & SEO Migrations',
+export const metadata = buildPageMetadata({
+  title: 'WordPress Development Company India | Themes & Migrations',
   description:
-    'Reliable WordPress development company in India building fast, secure business websites, custom themes, WooCommerce stores, and SEO-safe WordPress-to-Next.js upgrades.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/wordpress-development',
-  },
-};
+    'WordPress development company in India building fast custom themes, WooCommerce stores, security hardening, and SEO-safe WordPress-to-Next.js migrations.',
+  path: '/wordpress-development',
+});
 
 const config: ServiceLandingConfig = {
   slug: '/wordpress-development',

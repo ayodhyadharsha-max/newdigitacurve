@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/thank-you', '/thank-you.html'],
+        disallow: ['/api/'],
       },
       {
         userAgent: [
@@ -21,7 +21,7 @@ export default function robots(): MetadataRoute.Robots {
           'Diffbot',
         ],
         allow: '/',
-        disallow: ['/api/', '/thank-you'],
+        disallow: ['/api/'],
       },
     ],
     sitemap: 'https://www.digitacurve.com/sitemap.xml',

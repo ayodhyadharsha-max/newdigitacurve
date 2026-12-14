@@ -1,12 +1,11 @@
-import type { Metadata } from 'next';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Contact Us | Digitacurve Digital Agency Noida',
-  description: 'Get in touch with Digitacurve for custom Next.js web application development, SEO, PPC performance marketing, and digital growth consultation.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/company/contact',
-  },
-};
+export const metadata = buildPageMetadata({
+  title: 'Contact Us | Digital Marketing & Web Agency in Noida',
+  description:
+    'Contact Digitacurve in Noida for custom Next.js web applications, technical SEO, Google Ads PPC management, and performance marketing.',
+  path: '/company/contact',
+});
 
 
 const contactSchema = {

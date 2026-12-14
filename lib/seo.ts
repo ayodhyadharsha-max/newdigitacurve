@@ -25,10 +25,10 @@ export function buildPageMetadata({ title, description, path, keywords }: PageSe
       description,
       images: [
         {
-          url: '/media/logo-v2.png',
-          width: 388,
-          height: 88,
-          alt: 'Digitacurve Digital Agency',
+          url: '/media/og-cover.png',
+          width: 1200,
+          height: 630,
+          alt: 'Digitacurve — Next.js Web Development, SEO & Lead Systems',
         },
       ],
     },
@@ -36,7 +36,7 @@ export function buildPageMetadata({ title, description, path, keywords }: PageSe
       card: 'summary_large_image',
       title,
       description,
-      images: ['/media/logo-v2.png'],
+      images: ['/media/og-cover.png'],
     },
   };
 }

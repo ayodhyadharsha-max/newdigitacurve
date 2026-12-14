@@ -277,9 +277,12 @@ export default function Footer() {
 
         {/* GIANT FOOTER WATERMARK - DIGITACURVE */}
         <div className="pt-16 pb-4 overflow-hidden border-b border-slate-200">
-          <h1 className="text-[14vw] font-black tracking-tighter leading-none bg-gradient-to-b from-slate-300 via-slate-200 to-transparent bg-clip-text text-transparent hover:from-blue-600 hover:to-indigo-800 transition-all duration-500 uppercase select-none text-center">
+          <div
+            aria-hidden="true"
+            className="text-[14vw] font-black tracking-tighter leading-none bg-gradient-to-b from-slate-300 via-slate-200 to-transparent bg-clip-text text-transparent hover:from-blue-600 hover:to-indigo-800 transition-all duration-500 uppercase select-none text-center"
+          >
             DIGITACURVE
-          </h1>
+          </div>
         </div>
 
         {/* Bottom Copyright Metadata */}
@@ -288,11 +291,11 @@ export default function Footer() {
             © 2026 DIGITACURVE · FOUNDER: RISHABH JAISWAL (RJ) · NOIDA, INDIA
           </div>
           <div className="flex items-center gap-4 text-[11px]">
-            <Link href="/company/contact" className="hover:text-blue-600 transition-colors">
+            <Link href="/privacy" className="hover:text-blue-600 transition-colors">
               PRIVACY POLICY
             </Link>
             <span>·</span>
-            <Link href="/company/contact" className="hover:text-blue-600 transition-colors">
+            <Link href="/terms" className="hover:text-blue-600 transition-colors">
               TERMS &amp; CONDITIONS
             </Link>
           </div>

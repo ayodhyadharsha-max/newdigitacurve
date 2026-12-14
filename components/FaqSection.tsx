@@ -70,6 +70,8 @@ export default function FaqSection() {
               className="liquid-glass-card rounded-2xl overflow-hidden transition-all duration-300"
             >
               <button
+                type="button"
+                aria-expanded={openIndex === idx}
                 onClick={() => setOpenIndex(openIndex === idx ? null : idx)}
                 className="w-full p-6 text-left flex items-center justify-between gap-4 font-bold text-slate-900 hover:text-blue-600 transition-colors"
               >
@@ -81,11 +83,15 @@ export default function FaqSection() {
                 </span>
               </button>
 
-              {openIndex === idx && (
-                <div className="px-6 pb-6 text-xs sm:text-sm text-slate-600 leading-relaxed font-light border-t border-slate-100 pt-4">
-                  {faq.a}
-                </div>
-              )}
+              <div
+                className={
+                  openIndex === idx
+                    ? 'px-6 pb-6 text-xs sm:text-sm text-slate-600 leading-relaxed font-light border-t border-slate-100 pt-4'
+                    : 'hidden'
+                }
+              >
+                {faq.a}
+              </div>
             </div>
           ))}
         </div>

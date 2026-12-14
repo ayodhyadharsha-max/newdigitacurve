@@ -1,14 +1,12 @@
-import type { Metadata } from 'next';
 import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/ServiceLandingTemplate';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Digital Marketing Agency in Ayodhya | SEO, Website & Google Ads',
+export const metadata = buildPageMetadata({
+  title: 'Digital Marketing Agency in Ayodhya | SEO & Web Design',
   description:
-    'Trusted Digital Marketing Agency in Ayodhya helping hospitality, real estate, healthcare, education & local businesses grow via Google Maps SEO, Google Ads & fast websites.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/ayodhya',
-  },
-};
+    'Digital marketing agency in Ayodhya helping hotels, real estate builders, hospitals, and local brands scale via Google Maps 3-Pack SEO, Ads, and fast websites.',
+  path: '/ayodhya',
+});
 
 const config: ServiceLandingConfig = {
   slug: '/ayodhya',

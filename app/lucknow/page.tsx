@@ -1,14 +1,12 @@
-import type { Metadata } from 'next';
 import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/ServiceLandingTemplate';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Digital Marketing Agency in Lucknow | SEO, Google Ads & Web Design',
+export const metadata = buildPageMetadata({
+  title: 'Digital Marketing Agency in Lucknow | SEO & Google Ads',
   description:
-    'Result-driven Digital Marketing Agency in Lucknow serving Gomti Nagar, Hazratganj & across Uttar Pradesh with Next.js websites, Google Maps SEO & lead generation.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/lucknow',
-  },
-};
+    'Digital Marketing Agency in Lucknow serving Gomti Nagar, Hazratganj, and Uttar Pradesh with Next.js websites, Google Maps 3-Pack SEO, and qualified lead generation.',
+  path: '/lucknow',
+});
 
 const config: ServiceLandingConfig = {
   slug: '/lucknow',

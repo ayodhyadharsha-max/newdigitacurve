@@ -67,10 +67,10 @@ export const metadata: Metadata = {
       'Digitacurve offers custom Next.js web applications, SEO, PPC, and 360° lead generation systems based in Noida, serving clients across India.',
     images: [
       {
-        url: '/media/logo-v2.png',
+        url: '/media/og-cover.png',
         width: 1200,
         height: 630,
-        alt: 'Digitacurve Agency',
+        alt: 'Digitacurve — Next.js Web Development, SEO & Lead Systems',
       },
     ],
   },
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Digitacurve: Next.js Web Development Agency | SEO & GEO Company',
     description: 'Custom Next.js web development, SEO, PPC & digital growth systems.',
-    images: ['/media/logo-v2.png'],
+    images: ['/media/og-cover.png'],
   },
 };
 

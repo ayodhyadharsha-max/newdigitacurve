@@ -1,17 +1,22 @@
 import Link from 'next/link';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata = {
-  title: 'Terms & Conditions | Digitacurve Digital Agency',
-  description: 'Terms and conditions for engaging Digitacurve web development, SEO, and performance marketing services.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/terms',
-  },
-};
+export const metadata = buildPageMetadata({
+  title: 'Terms & Conditions of Service',
+  description:
+    'Review Digitacurve Terms and Conditions for custom Next.js website development, technical SEO, and performance advertising engagements.',
+  path: '/terms',
+});
 
 export default function TermsPage() {
   return (
     <div className="min-h-screen bg-white text-slate-900 py-24 px-4 sm:px-6 lg:px-8">
       <div className="max-w-3xl mx-auto space-y-6">
+        <nav aria-label="Breadcrumb" className="text-xs font-mono text-slate-500 flex items-center gap-2">
+          <Link href="/" className="hover:text-blue-600">Home</Link>
+          <span>/</span>
+          <span className="text-slate-800 font-semibold">Terms &amp; Conditions</span>
+        </nav>
         <h1 className="text-4xl font-black uppercase tracking-tight">Terms &amp; Conditions</h1>
         <p className="text-sm text-slate-600 leading-relaxed">
           All website development, SEO, and performance advertising engagements with Digitacurve operate on mutually agreed written scopes, milestone deliverables, and transparent pricing before project kickoff.

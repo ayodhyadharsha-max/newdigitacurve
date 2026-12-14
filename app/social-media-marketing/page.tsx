@@ -1,14 +1,12 @@
-import type { Metadata } from 'next';
 import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/ServiceLandingTemplate';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Social Media Marketing Agency India | Instagram Reels, Meta Ads & Brand Growth',
+export const metadata = buildPageMetadata({
+  title: 'Social Media Marketing Agency India | Reels & Meta Ads',
   description:
-    'ROI-driven social media marketing agency in India offering Instagram Reels strategy, Facebook & Instagram Ads, content production, and WhatsApp DM lead funnels.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/social-media-marketing',
-  },
-};
+    'ROI-driven social media marketing agency in India offering Instagram Reels strategy, Facebook & Instagram Ads, content production, and WhatsApp DM funnels.',
+  path: '/social-media-marketing',
+});
 
 const config: ServiceLandingConfig = {
   slug: '/social-media-marketing',

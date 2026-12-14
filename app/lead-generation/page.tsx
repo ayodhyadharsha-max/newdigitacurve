@@ -1,14 +1,12 @@
-import type { Metadata } from 'next';
 import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/ServiceLandingTemplate';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Lead Generation Agency India | B2B, Real Estate & High-Intent Funnels',
+export const metadata = buildPageMetadata({
+  title: 'Lead Generation Agency India | B2B & High-Intent Funnels',
   description:
     'Accountable lead generation agency in India combining high-converting landing pages, Google & Meta Ads, form qualification filters, and instant WhatsApp routing.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/lead-generation',
-  },
-};
+  path: '/lead-generation',
+});
 
 const config: ServiceLandingConfig = {
   slug: '/lead-generation',

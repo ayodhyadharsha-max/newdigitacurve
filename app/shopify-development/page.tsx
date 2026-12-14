@@ -1,14 +1,12 @@
-import type { Metadata } from 'next';
 import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/ServiceLandingTemplate';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Shopify Website Development Company | High-Converting D2C Stores India',
+export const metadata = buildPageMetadata({
+  title: 'Shopify Website Development Company India | D2C Stores',
   description:
-    'Specialized Shopify website development company in India building fast custom Shopify storefronts, product conversion funnels, Razorpay/Cashfree checkouts, and Shopify SEO.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/shopify-development',
-  },
-};
+    'Specialized Shopify website development company in India building fast custom storefronts, UPI/COD conversion checkouts, and technical Shopify SEO.',
+  path: '/shopify-development',
+});
 
 const config: ServiceLandingConfig = {
   slug: '/shopify-development',

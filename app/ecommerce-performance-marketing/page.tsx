@@ -1,14 +1,12 @@
-import type { Metadata } from 'next';
 import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/ServiceLandingTemplate';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Ecommerce & D2C Performance Marketing Agency India | Scale ROAS',
+export const metadata = buildPageMetadata({
+  title: 'Ecommerce & D2C Performance Marketing Agency India',
   description:
-    'Specialized D2C and ecommerce performance marketing agency in India combining Meta Ads media buying, Google Shopping/PMax, creative testing, and Meta CAPI tracking.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/ecommerce-performance-marketing',
-  },
-};
+    'Specialized D2C and ecommerce performance marketing in India combining Meta Ads media buying, Google Shopping/PMax, creative testing, and Meta CAPI.',
+  path: '/ecommerce-performance-marketing',
+});
 
 const config: ServiceLandingConfig = {
   slug: '/ecommerce-performance-marketing',

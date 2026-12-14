@@ -1,14 +1,12 @@
-import type { Metadata } from 'next';
 import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/ServiceLandingTemplate';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Offshore SEO Services India | Dedicated Technical & White-Label SEO',
+export const metadata = buildPageMetadata({
+  title: 'Offshore SEO Services India | Technical & White-Label SEO',
   description:
-    'Reliable offshore SEO services from India for US, UK, Canada, UAE & Australia businesses and partner agencies. Technical SEO, Next.js speed, schema, and clean reporting.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/offshore-seo-services',
-  },
-};
+    'Reliable offshore SEO services from India for US, UK, Canada, UAE, and Australia brands and partner agencies. Technical SEO, Next.js speed, and clean schema.',
+  path: '/offshore-seo-services',
+});
 
 const config: ServiceLandingConfig = {
   slug: '/offshore-seo-services',

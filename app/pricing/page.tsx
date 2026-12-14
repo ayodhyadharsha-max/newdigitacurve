@@ -1,14 +1,14 @@
 import Link from 'next/link';
 import { ArrowUpRight, Check, Zap, ShieldCheck } from 'lucide-react';
 import QuickAuditForm from '@/components/QuickAuditForm';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata = {
-  title: 'Pricing & Packages | Next.js Web Dev & SEO Agency Noida - Digitacurve',
-  description: 'Transparent pricing packages for website development, SEO, and Google/Meta Ads management. Fixed scopes, zero hidden costs, and founder-led execution.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/pricing',
-  },
-};
+export const metadata = buildPageMetadata({
+  title: 'Pricing & Packages | Web Dev, SEO & Ads Agency India',
+  description:
+    'Transparent pricing packages from ₹24,999 for Next.js website development, SEO, and Google/Meta Ads management. Fixed scopes and founder-led execution.',
+  path: '/pricing',
+});
 
 
 const pricingSchema = {

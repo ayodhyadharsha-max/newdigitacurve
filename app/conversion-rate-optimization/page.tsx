@@ -1,14 +1,12 @@
-import type { Metadata } from 'next';
 import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/ServiceLandingTemplate';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Conversion Rate Optimization (CRO) & Landing Page Agency India',
+export const metadata = buildPageMetadata({
+  title: 'Conversion Rate Optimization (CRO) Agency India',
   description:
-    'Data-driven Conversion Rate Optimization (CRO) and landing page optimization services in India. Turn existing website & ad clicks into more qualified inquiries and lower CPL.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/conversion-rate-optimization',
-  },
-};
+    'Data-driven CRO and landing page optimization services in India. Turn existing website and ad clicks into verified leads and lower Cost Per Lead.',
+  path: '/conversion-rate-optimization',
+});
 
 const config: ServiceLandingConfig = {
   slug: '/conversion-rate-optimization',

@@ -1,14 +1,12 @@
-import type { Metadata } from 'next';
 import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/ServiceLandingTemplate';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'GEO Agency & AEO Services India | AI SEO & ChatGPT Search Optimization',
+export const metadata = buildPageMetadata({
+  title: 'GEO & AEO Agency India | AI Search & ChatGPT SEO',
   description:
-    'Digitacurve is an AI SEO, Generative Engine Optimization (GEO), and Answer Engine Optimization (AEO) agency in India helping brands win citations in ChatGPT, Gemini & Perplexity.',
-  alternates: {
-    canonical: 'https://www.digitacurve.com/geo-aeo-agency',
-  },
-};
+    'AI SEO, Generative Engine Optimization (GEO), and Answer Engine Optimization (AEO) services in India to improve brand clarity across ChatGPT, Gemini, and Perplexity.',
+  path: '/geo-aeo-agency',
+});
 
 const config: ServiceLandingConfig = {
   slug: '/geo-aeo-agency',
