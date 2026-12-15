@@ -207,12 +207,30 @@ const jsonLd = {
           name: 'India',
           sameAs: 'https://en.wikipedia.org/wiki/India',
         },
-        'United States',
-        'United Kingdom',
-        'Canada',
-        'UAE',
-        'Australia',
-        'Ireland',
+        {
+          '@type': 'Country',
+          name: 'United States',
+        },
+        {
+          '@type': 'Country',
+          name: 'United Kingdom',
+        },
+        {
+          '@type': 'Country',
+          name: 'Canada',
+        },
+        {
+          '@type': 'Country',
+          name: 'UAE',
+        },
+        {
+          '@type': 'Country',
+          name: 'Australia',
+        },
+        {
+          '@type': 'Country',
+          name: 'Ireland',
+        },
       ],
       founder: {
         '@type': 'Person',
@@ -258,9 +276,8 @@ const jsonLd = {
           {
             '@type': 'Offer',
             name: 'Enterprise Custom Growth',
-            price: 'Custom',
             priceCurrency: 'INR',
-            description: 'Bespoke Next.js microservices, AI Agent APIs, machine-readable manifests, headless commerce & DPDP compliance',
+            description: 'Bespoke Next.js microservices, AI Agent APIs, machine-readable manifests, headless commerce & DPDP compliance (custom scoped quote)',
             itemOffered: {
               '@type': 'Service',
               name: 'Enterprise Custom Software & AEO/GEO Engineering',
@@ -269,9 +286,8 @@ const jsonLd = {
           {
             '@type': 'Offer',
             name: 'WordPress to Next.js 15 Migration',
-            price: 'Custom',
             priceCurrency: 'INR',
-            description: 'Zero-downtime re-platforming from legacy WordPress to sub-second Next.js 15, retaining 100% SEO rank equity',
+            description: 'Zero-downtime re-platforming from legacy WordPress to sub-second Next.js 15, retaining 100% SEO rank equity (custom scoped quote)',
             itemOffered: {
               '@type': 'Service',
               name: 'WordPress to Next.js Modernization',
@@ -280,9 +296,8 @@ const jsonLd = {
           {
             '@type': 'Offer',
             name: 'Real Estate & PropTech Lead Engine',
-            price: 'Custom',
             priceCurrency: 'INR',
-            description: 'High-ticket luxury buyer acquisition funnels for Gurugram & Noida real estate developers and channel partners',
+            description: 'High-ticket luxury buyer acquisition funnels for Gurugram & Noida real estate developers and channel partners (custom scoped quote)',
             itemOffered: {
               '@type': 'Service',
               name: 'Real Estate PropTech Performance Marketing',

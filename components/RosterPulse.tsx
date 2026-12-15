@@ -76,6 +76,10 @@ export default function RosterPulse() {
               <img
                 src={brand.logoImg}
                 alt={brand.name}
+                width={180}
+                height={64}
+                loading="lazy"
+                decoding="async"
                 className="max-h-16 max-w-full object-contain"
               />
             </div>

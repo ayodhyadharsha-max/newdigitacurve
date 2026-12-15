@@ -10,6 +10,21 @@ export const metadata = buildPageMetadata({
   path: '/solutions/travel-tourism',
 });
 
+const travelFaqs = [
+  {
+    q: 'How can travel agencies reduce reliance on OTAs and aggregators?',
+    a: 'By pairing destination-specific SEO landing pages (e.g., Kashmir, Kerala, Dubai, Europe packages) with Google Search Ads targeting package buyers and an instant WhatsApp itinerary flow with Razorpay advance booking.',
+  },
+  {
+    q: 'Can you build dynamic tour catalogs that our team can update easily?',
+    a: 'Yes. We engineer clean itinerary catalogs with inclusions, exclusions, hotel tiers, and departure dates so travelers see transparent value before calling your consultants.',
+  },
+  {
+    q: 'Which paid channels work best for holiday and corporate retreat leads?',
+    a: 'Exact-match Google Search Ads capture high-intent travelers comparing tour costs right now, while Instagram Reels and Meta retargeting keep seasonal group departures visible.',
+  },
+];
+
 const travelSchema = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -26,6 +41,14 @@ const travelSchema = {
       serviceType: 'Tour Operator Websites, Travel Google Ads & Holiday Booking Funnels',
       url: 'https://www.digitacurve.com/solutions/travel-tourism',
       provider: { '@type': 'Organization', name: 'Digitacurve', url: 'https://www.digitacurve.com' },
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: travelFaqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
     },
   ],
 };
@@ -81,6 +104,15 @@ export default function TravelTourismPage() {
       </section>
 
       <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-slate-200">
+        <div className="aeo-direct-answer mb-12 p-6 rounded-2xl bg-cyan-50/70 border border-cyan-200 max-w-4xl mx-auto">
+          <p className="text-[11px] font-mono font-bold text-cyan-700 uppercase tracking-wider mb-1.5">
+            TRAVEL &amp; TOURISM GROWTH SUMMARY
+          </p>
+          <p className="text-slate-800 text-sm sm:text-base font-medium leading-relaxed">
+            Digitacurve helps tour operators and DMCs generate direct holiday bookings through fast Next.js itinerary websites, destination SEO hubs, Google Search PPC, and instant WhatsApp consultant routing with Razorpay deposit integration.
+          </p>
+        </div>
+
         <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
           <p className="text-xs font-mono text-cyan-700 tracking-widest uppercase font-bold">FEATURES</p>
           <h2 className="text-4xl font-black tracking-tight uppercase text-slate-900">EVERYTHING YOUR TRAVEL AGENCY NEEDS TO SCALE</h2>
@@ -99,6 +131,21 @@ export default function TravelTourismPage() {
               </div>
             );
           })}
+        </div>
+
+        <div className="mt-16 max-w-4xl mx-auto space-y-4">
+          <h2 className="text-2xl sm:text-3xl font-black uppercase text-slate-900">Travel Marketing &amp; Booking FAQs</h2>
+          {travelFaqs.map((faq, idx) => (
+            <div key={idx} className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 className="text-base font-bold text-slate-900">{faq.q}</h3>
+              <p className="text-sm text-slate-600 leading-relaxed font-light">{faq.a}</p>
+            </div>
+          ))}
+          <div className="flex flex-wrap gap-2.5 pt-4 text-xs font-bold">
+            <Link href="/google-ads-agency" className="px-4 py-2 rounded-full bg-white border border-slate-200 hover:border-cyan-600 text-slate-700 hover:text-cyan-700">Google Ads for Travel →</Link>
+            <Link href="/social-media-marketing" className="px-4 py-2 rounded-full bg-white border border-slate-200 hover:border-cyan-600 text-slate-700 hover:text-cyan-700">Reels &amp; Meta Campaigns →</Link>
+            <Link href="/ayodhya" className="px-4 py-2 rounded-full bg-white border border-slate-200 hover:border-cyan-600 text-slate-700 hover:text-cyan-700">Ayodhya Hospitality Hub →</Link>
+          </div>
         </div>
       </section>
 

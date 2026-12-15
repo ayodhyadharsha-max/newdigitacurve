@@ -10,6 +10,21 @@ export const metadata = buildPageMetadata({
   path: '/solutions/real-estate',
 });
 
+const realEstateFaqs = [
+  {
+    q: 'How does Digitacurve filter out junk and broker inquiries in real estate ads?',
+    a: 'We separate direct buyer intent from low-budget searches using exact-match geo keywords, negative keyword lists, dedicated single-project Next.js landing pages, budget-bracket dropdowns, and phone validation before leads enter your CRM or WhatsApp.',
+  },
+  {
+    q: 'Should real estate developers run Google Search Ads, Meta Ads, or both?',
+    a: 'High-intent Google Search captures buyers actively researching specific expressways, plot sizes, or RERA projects, while Meta Ads (Instagram/Facebook) scales inventory awareness and retargets brochure downloaders at lower cost per impression.',
+  },
+  {
+    q: 'How fast can a project landing page and lead campaign go live?',
+    a: 'Dedicated single-project Next.js landing pages with brochure download, floor-plan highlights, and Google/Meta conversion tracking typically launch within 7 to 14 days.',
+  },
+];
+
 const realEstateSchema = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -26,6 +41,14 @@ const realEstateSchema = {
       serviceType: 'Real Estate Websites, Property Buyer Ads & CRM Lead Filtering',
       url: 'https://www.digitacurve.com/solutions/real-estate',
       provider: { '@type': 'Organization', name: 'Digitacurve', url: 'https://www.digitacurve.com' },
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: realEstateFaqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
     },
   ],
 };
@@ -81,6 +104,15 @@ export default function RealEstatePage() {
       </section>
 
       <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-slate-200">
+        <div className="aeo-direct-answer mb-12 p-6 rounded-2xl bg-blue-50/70 border border-blue-200 max-w-4xl mx-auto">
+          <p className="text-[11px] font-mono font-bold text-blue-700 uppercase tracking-wider mb-1.5">
+            REAL ESTATE GROWTH SUMMARY
+          </p>
+          <p className="text-slate-800 text-sm sm:text-base font-medium leading-relaxed">
+            Digitacurve engineers dedicated real estate buyer acquisition systems combining sub-second Next.js project landing pages, micro-market Google Search and Meta Ads, mandatory budget/role qualification filters, and instant WhatsApp routing for developers and channel partners across Noida, Gurugram, Ayodhya, Lucknow, and Pan-India.
+          </p>
+        </div>
+
         <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
           <p className="text-xs font-mono text-blue-600 tracking-widest uppercase font-bold">TAILORED FEATURES</p>
           <h2 className="text-4xl font-black tracking-tight uppercase text-slate-900">BUILT FOR REAL ESTATE DEVELOPERS &amp; BROKERS</h2>
@@ -99,6 +131,51 @@ export default function RealEstatePage() {
               </div>
             );
           })}
+        </div>
+
+        <div className="mt-16 overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead className="bg-slate-900 text-white">
+              <tr>
+                <th className="px-4 py-3 font-mono font-bold uppercase">Stage</th>
+                <th className="px-4 py-3 font-mono font-bold uppercase">Typical Portal / Agency</th>
+                <th className="px-4 py-3 font-mono font-bold uppercase">Digitacurve Buyer Engine</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-200 bg-white">
+              <tr>
+                <td className="px-4 py-3 font-bold text-slate-900">Landing Destination</td>
+                <td className="px-4 py-3 text-slate-600">Multi-project homepage with slow 4G load</td>
+                <td className="px-4 py-3 text-slate-800 font-medium">Single-project Next.js page with RERA &amp; floor plans</td>
+              </tr>
+              <tr className="bg-slate-50/70">
+                <td className="px-4 py-3 font-bold text-slate-900">Lead Filtering</td>
+                <td className="px-4 py-3 text-slate-600">Name + phone only (high broker spam)</td>
+                <td className="px-4 py-3 text-slate-800 font-medium">Budget bracket + configuration + role selector</td>
+              </tr>
+              <tr>
+                <td className="px-4 py-3 font-bold text-slate-900">Tracking &amp; Handoff</td>
+                <td className="px-4 py-3 text-slate-600">CSV export next morning</td>
+                <td className="px-4 py-3 text-slate-800 font-medium">Server-side GTM/CAPI + instant WhatsApp CRM trigger</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div className="mt-16 max-w-4xl mx-auto space-y-4">
+          <h2 className="text-2xl sm:text-3xl font-black uppercase text-slate-900">Real Estate Lead Generation FAQs</h2>
+          {realEstateFaqs.map((faq, idx) => (
+            <div key={idx} className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 className="text-base font-bold text-slate-900">{faq.q}</h3>
+              <p className="text-sm text-slate-600 leading-relaxed font-light">{faq.a}</p>
+            </div>
+          ))}
+          <div className="flex flex-wrap gap-2.5 pt-4 text-xs font-bold">
+            <Link href="/google-ads-agency" className="px-4 py-2 rounded-full bg-white border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">Google Ads Agency →</Link>
+            <Link href="/gurugram-delhi-ncr" className="px-4 py-2 rounded-full bg-white border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">Gurugram &amp; Noida Hub →</Link>
+            <Link href="/conversion-rate-optimization" className="px-4 py-2 rounded-full bg-white border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">CRO Landing Audits →</Link>
+            <Link href="/pricing" className="px-4 py-2 rounded-full bg-white border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">View Pricing →</Link>
+          </div>
         </div>
       </section>
 

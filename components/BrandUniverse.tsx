@@ -123,6 +123,10 @@ export default function BrandUniverse() {
                   <img
                     src={brand.logoImg}
                     alt={brand.name}
+                    width={180}
+                    height={64}
+                    loading="lazy"
+                    decoding="async"
                     className="max-h-16 max-w-full object-contain"
                   />
                 </div>
@@ -164,6 +168,10 @@ export default function BrandUniverse() {
                   <img
                     src={brand.logoImg}
                     alt={brand.name}
+                    width={180}
+                    height={64}
+                    loading="lazy"
+                    decoding="async"
                     className="max-h-16 max-w-full object-contain"
                   />
                 </div>

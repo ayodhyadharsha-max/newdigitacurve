@@ -122,7 +122,7 @@ export default function LivingStudio() {
                 </div>
               </Link>
 
-              <Link href="/web-development" className="bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-400 rounded-xl p-3 space-y-1.5 relative block transition-all hover:scale-105">
+              <Link href="/seo-services" className="bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-400 rounded-xl p-3 space-y-1.5 relative block transition-all hover:scale-105">
                 <div className="flex justify-between items-start">
                   <Heart className="w-4 h-4 text-rose-600" />
                   <span className="text-[9px] font-mono text-slate-500 font-bold">04</span>
@@ -153,7 +153,7 @@ export default function LivingStudio() {
               loop
               playsInline
               controls={false}
-              preload="auto"
+              preload="none"
               poster="/media/digitacurve-poster.jpg"
               onLoadedData={(e) => {
                 e.currentTarget.play().catch(() => {});
@@ -195,7 +195,7 @@ export default function LivingStudio() {
 
             {/* 4 Grid Items (Matching Card 1's exact 2x2 grid pattern) */}
             <div className="grid grid-cols-2 gap-3 pt-2">
-              <Link href="/web-development" className="liquid-glass hover:bg-white/95 rounded-xl p-3 space-y-1.5 relative block transition-all hover:scale-105">
+              <Link href="/ecommerce-performance-marketing" className="liquid-glass hover:bg-white/95 rounded-xl p-3 space-y-1.5 relative block transition-all hover:scale-105">
                 <div className="flex justify-between items-start">
                   <ShoppingBag className="w-4 h-4 text-blue-600" />
                   <span className="text-[9px] font-mono text-slate-500 font-bold">05</span>
@@ -206,7 +206,7 @@ export default function LivingStudio() {
                 </div>
               </Link>
 
-              <Link href="/web-development" className="bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-400 rounded-xl p-3 space-y-1.5 relative block transition-all hover:scale-105">
+              <Link href="/lead-generation" className="bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-400 rounded-xl p-3 space-y-1.5 relative block transition-all hover:scale-105">
                 <div className="flex justify-between items-start">
                   <GraduationCap className="w-4 h-4 text-purple-600" />
                   <span className="text-[9px] font-mono text-slate-500 font-bold">06</span>
@@ -228,7 +228,7 @@ export default function LivingStudio() {
                 </div>
               </Link>
 
-              <Link href="/digital-marketing" className="bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-400 rounded-xl p-3 space-y-1.5 relative block transition-all hover:scale-105">
+              <Link href="/google-ads-agency" className="bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-400 rounded-xl p-3 space-y-1.5 relative block transition-all hover:scale-105">
                 <div className="flex justify-between items-start">
                   <Briefcase className="w-4 h-4 text-cyan-600" />
                   <span className="text-[9px] font-mono text-slate-500 font-bold">08</span>

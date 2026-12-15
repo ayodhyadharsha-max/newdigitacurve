@@ -10,6 +10,21 @@ export const metadata = buildPageMetadata({
   path: '/solutions/healthcare',
 });
 
+const healthcareFaqs = [
+  {
+    q: 'How can clinics and hospitals rank higher on Google Maps near me searches?',
+    a: 'We optimize your Google Business Profile categories, treatment-specific pages, NAP citations, doctor schema markup, and fast mobile booking pages so patients find your clinic in the Google Maps 3-Pack.',
+  },
+  {
+    q: 'Do you integrate WhatsApp appointment booking and OPD reminders?',
+    a: 'Yes. Patients can pick a specialty or doctor slot and send instant booking requests directly to your clinic front-desk WhatsApp or CRM without complicated multi-step registrations.',
+  },
+  {
+    q: 'Can you handle multi-specialty hospitals as well as single-doctor clinics?',
+    a: 'Yes. We structure dedicated treatment URLs (such as orthopaedics, IVF, dental, dermatology, or diagnostics) so each specialty ranks organically and runs focused Google Search campaigns.',
+  },
+];
+
 const healthcareSchema = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -26,6 +41,14 @@ const healthcareSchema = {
       serviceType: 'Clinic Websites, Patient Appointment Funnels & Local Healthcare SEO',
       url: 'https://www.digitacurve.com/solutions/healthcare',
       provider: { '@type': 'Organization', name: 'Digitacurve', url: 'https://www.digitacurve.com' },
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: healthcareFaqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
     },
   ],
 };
@@ -81,6 +104,15 @@ export default function HealthcarePage() {
       </section>
 
       <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-slate-200">
+        <div className="aeo-direct-answer mb-12 p-6 rounded-2xl bg-emerald-50/70 border border-emerald-200 max-w-4xl mx-auto">
+          <p className="text-[11px] font-mono font-bold text-emerald-700 uppercase tracking-wider mb-1.5">
+            HEALTHCARE DIGITAL SUMMARY
+          </p>
+          <p className="text-slate-800 text-sm sm:text-base font-medium leading-relaxed">
+            Digitacurve builds fast patient-first clinic and hospital websites paired with specialty local SEO, Google Business Profile optimization, and instant WhatsApp OPD booking workflows so doctors and diagnostics centers capture local patient appointments consistently.
+          </p>
+        </div>
+
         <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
           <p className="text-xs font-mono text-emerald-700 tracking-widest uppercase font-bold">SOLUTIONS</p>
           <h2 className="text-4xl font-black tracking-tight uppercase text-slate-900">DESIGNED FOR CLINICS, HOSPITALS &amp; WELLNESS BRANDS</h2>
@@ -99,6 +131,21 @@ export default function HealthcarePage() {
               </div>
             );
           })}
+        </div>
+
+        <div className="mt-16 max-w-4xl mx-auto space-y-4">
+          <h2 className="text-2xl sm:text-3xl font-black uppercase text-slate-900">Healthcare SEO &amp; Booking FAQs</h2>
+          {healthcareFaqs.map((faq, idx) => (
+            <div key={idx} className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 className="text-base font-bold text-slate-900">{faq.q}</h3>
+              <p className="text-sm text-slate-600 leading-relaxed font-light">{faq.a}</p>
+            </div>
+          ))}
+          <div className="flex flex-wrap gap-2.5 pt-4 text-xs font-bold">
+            <Link href="/seo-services" className="px-4 py-2 rounded-full bg-white border border-slate-200 hover:border-emerald-600 text-slate-700 hover:text-emerald-700">Local &amp; Technical SEO →</Link>
+            <Link href="/web-development" className="px-4 py-2 rounded-full bg-white border border-slate-200 hover:border-emerald-600 text-slate-700 hover:text-emerald-700">Custom Web Development →</Link>
+            <Link href="/pricing" className="px-4 py-2 rounded-full bg-white border border-slate-200 hover:border-emerald-600 text-slate-700 hover:text-emerald-700">View Pricing →</Link>
+          </div>
         </div>
       </section>
 

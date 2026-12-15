@@ -19,6 +19,8 @@ export default function Header() {
             <img
               src="/media/logo-dark.png?v=6"
               alt="Digitacurve Logo"
+              width={176}
+              height={40}
               className="h-9 sm:h-10 w-auto object-contain group-hover:scale-105 transition-transform"
             />
           </Link>

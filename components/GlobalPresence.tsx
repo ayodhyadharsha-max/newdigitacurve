@@ -26,7 +26,9 @@ export default function GlobalPresence() {
         <img
           src={hub.img}
           alt={hub.country}
-          loading="eager"
+          width={180}
+          height={128}
+          loading="lazy"
           decoding="async"
           className="max-h-28 sm:max-h-32 w-auto max-w-full object-contain filter drop-shadow-[0_0_12px_rgba(255,255,255,0.4)] group-hover:drop-shadow-[0_0_20px_rgba(59,130,246,0.7)] group-hover:scale-105 transition-all duration-500 opacity-95 group-hover:opacity-100"
         />

@@ -10,6 +10,21 @@ export const metadata = buildPageMetadata({
   path: '/solutions/solar-energy',
 });
 
+const solarFaqs = [
+  {
+    q: 'Why do solar EPC companies get higher conversions with a rooftop ROI calculator?',
+    a: 'Homeowners and factory managers hesitate when pricing feels opaque. An interactive bill-to-kW calculator gives an immediate estimated payback period and subsidy breakdown in exchange for verified site details.',
+  },
+  {
+    q: 'How do you target commercial & industrial (C&I) solar buyers separately from residential?',
+    a: 'We separate residential PM Surya Ghar campaigns from high-load commercial rooftop campaigns using distinct ad copy, state-level industrial search terms, and electricity-bill qualifiers.',
+  },
+  {
+    q: 'Can you target specific states or districts across India?',
+    a: 'Yes. We run hyper-local geo campaigns across Uttar Pradesh, Gujarat, Rajasthan, Maharashtra, Delhi NCR, and Madhya Pradesh matched to your installation team footprint.',
+  },
+];
+
 const solarSchema = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -26,6 +41,14 @@ const solarSchema = {
       serviceType: 'Solar EPC Websites, ROI Calculators & Solar Lead Generation Ads',
       url: 'https://www.digitacurve.com/solutions/solar-energy',
       provider: { '@type': 'Organization', name: 'Digitacurve', url: 'https://www.digitacurve.com' },
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: solarFaqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
     },
   ],
 };
@@ -81,6 +104,15 @@ export default function SolarEnergyPage() {
       </section>
 
       <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-slate-200">
+        <div className="aeo-direct-answer mb-12 p-6 rounded-2xl bg-amber-50/70 border border-amber-200 max-w-4xl mx-auto">
+          <p className="text-[11px] font-mono font-bold text-amber-800 uppercase tracking-wider mb-1.5">
+            SOLAR EPC LEAD ENGINE SUMMARY
+          </p>
+          <p className="text-slate-800 text-sm sm:text-base font-medium leading-relaxed">
+            Digitacurve builds conversion-engineered solar EPC websites featuring interactive bill-savings calculators, PM Surya Ghar subsidy guides, and district-targeted Google and Meta lead campaigns filtered by monthly electricity spend.
+          </p>
+        </div>
+
         <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
           <p className="text-xs font-mono text-amber-700 tracking-widest uppercase font-bold">SOLAR TOOLS &amp; MARKETING</p>
           <h2 className="text-4xl font-black tracking-tight uppercase text-slate-900">SCALE YOUR SOLAR INSTALLATION BUSINESS</h2>
@@ -99,6 +131,21 @@ export default function SolarEnergyPage() {
               </div>
             );
           })}
+        </div>
+
+        <div className="mt-16 max-w-4xl mx-auto space-y-4">
+          <h2 className="text-2xl sm:text-3xl font-black uppercase text-slate-900">Solar Lead Generation FAQs</h2>
+          {solarFaqs.map((faq, idx) => (
+            <div key={idx} className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 className="text-base font-bold text-slate-900">{faq.q}</h3>
+              <p className="text-sm text-slate-600 leading-relaxed font-light">{faq.a}</p>
+            </div>
+          ))}
+          <div className="flex flex-wrap gap-2.5 pt-4 text-xs font-bold">
+            <Link href="/lead-generation" className="px-4 py-2 rounded-full bg-white border border-slate-200 hover:border-amber-600 text-slate-700 hover:text-amber-700">B2B &amp; Consumer Lead Gen →</Link>
+            <Link href="/lucknow" className="px-4 py-2 rounded-full bg-white border border-slate-200 hover:border-amber-600 text-slate-700 hover:text-amber-700">UP / Lucknow Solar Growth →</Link>
+            <Link href="/pricing" className="px-4 py-2 rounded-full bg-white border border-slate-200 hover:border-amber-600 text-slate-700 hover:text-amber-700">View Pricing →</Link>
+          </div>
         </div>
       </section>
 

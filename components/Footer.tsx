@@ -57,6 +57,9 @@ export default function Footer() {
               <img
                 src="/media/logo-dark.png?v=6"
                 alt="Digitacurve Logo"
+                width={176}
+                height={40}
+                loading="lazy"
                 className="h-9 sm:h-10 w-auto object-contain"
               />
             </Link>
