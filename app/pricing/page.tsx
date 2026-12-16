@@ -141,6 +141,13 @@ export default function PricingPage() {
 
                 <div className="border-t border-b border-slate-200 py-6">
                   <div className="text-4xl font-black text-slate-900">{plan.price}</div>
+                  <div className="text-[11px] font-mono text-slate-500 mt-1 font-semibold">
+                    {plan.price === '₹24,999'
+                      ? 'Approx. AED 1,100 / USD $299 (Dubai & Global)'
+                      : plan.price === '₹49,999'
+                      ? 'Approx. AED 2,200 / USD $599 (Dubai & Global)'
+                      : 'International Retainers from AED 3,000 / USD $1,000 per mo'}
+                  </div>
                   <div className="text-xs font-mono text-blue-600 mt-1 uppercase font-bold">{plan.billing}</div>
                 </div>
 
@@ -155,8 +162,8 @@ export default function PricingPage() {
               </div>
 
               <div className="pt-8">
-                <Link
-                  href="/company/contact"
+                <a
+                  href="#pricing-audit-form"
                   className={`w-full inline-flex items-center justify-center gap-2 font-bold text-xs px-6 py-4 rounded-full transition-all ${
                     plan.highlighted
                       ? 'bg-blue-600 hover:bg-blue-700 text-white shadow-lg shadow-blue-600/30'
@@ -164,7 +171,7 @@ export default function PricingPage() {
                   }`}
                 >
                   SELECT PACKAGE <ArrowUpRight className="w-4 h-4" />
-                </Link>
+                </a>
               </div>
             </div>
           ))}
@@ -172,7 +179,7 @@ export default function PricingPage() {
       </section>
 
       {/* Direct Package Inquiry Section */}
-      <section className="py-20 bg-slate-50 border-t border-b border-slate-200">
+      <section id="pricing-audit-form" className="py-20 bg-slate-50 border-t border-b border-slate-200">
         <div className="max-w-3xl mx-auto px-4 space-y-8">
           <div className="text-center space-y-3">
             <ShieldCheck className="w-10 h-10 text-blue-600 mx-auto" />

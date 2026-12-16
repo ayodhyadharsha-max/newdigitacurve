@@ -146,7 +146,7 @@ export default function HeroSection() {
           {/* Metadata Top Pill */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-[10px] sm:text-[11px] font-mono text-slate-500 border-b border-slate-100 pb-3">
             <span className="font-bold text-slate-900">DIGITACURVE / #1 WEB DEVELOPMENT &amp; DIGITAL MARKETING STUDIO</span>
-            <span>NOIDA → INDIA</span>
+            <span>NOIDA · DUBAI · GLOBAL</span>
           </div>
 
           {/* Headline */}
@@ -158,7 +158,7 @@ export default function HeroSection() {
 
           {/* Subheading Intro */}
           <p className="text-xs sm:text-base text-slate-600 font-light leading-relaxed">
-            Founder-led Web Development, Technical SEO &amp; Google/Meta Ads agency in Noida, Delhi NCR &amp; Pan-India. Custom sites from ₹24,999 engineered for sub-second speed and real buyer leads.
+            Founder-led Web Development, Technical SEO &amp; Google/Meta Ads agency serving India, Dubai (UAE), UK &amp; USA. Custom sites from ₹24,999 (USD $299 / AED 1,100) engineered for sub-second speed and real buyer leads.
           </p>
 
           {/* Action CTAs */}
@@ -177,12 +177,12 @@ export default function HeroSection() {
             >
               PACKAGES (₹24,999) <ArrowUpRight className="w-4 h-4" />
             </Link>
-            <Link
-              href="/company/contact"
+            <a
+              href="#free-report"
               className="bg-white border-2 border-slate-300 hover:border-slate-900 text-slate-900 font-bold text-xs px-5 py-3.5 sm:px-6 sm:py-4 rounded-xl flex items-center justify-center gap-2 transition-all"
             >
-              SEND INQUIRY <ArrowUpRight className="w-4 h-4 text-slate-600" />
-            </Link>
+              FREE AUDIT &amp; INQUIRY <ArrowUpRight className="w-4 h-4 text-slate-600" />
+            </a>
           </div>
 
           {/* Proofline Grid Box (4 Columns) */}
