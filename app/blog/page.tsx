@@ -23,11 +23,31 @@ const blogIndexSchema = {
       '@type': 'CollectionPage',
       name: 'Digitacurve Insights & SEO Playbooks',
       url: 'https://www.digitacurve.com/blog',
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, url: 'https://www.digitacurve.com/blog/seo-vs-geo-aeo-ai-search-guide-2026', name: 'SEO vs GEO & AEO in 2026' },
+          { '@type': 'ListItem', position: 2, url: 'https://www.digitacurve.com/blog/chatgpt-ads-ai-performance-marketing-india-2026', name: 'ChatGPT Ads & AI Performance Marketing India' },
+          { '@type': 'ListItem', position: 3, url: 'https://www.digitacurve.com/blog/google-ads-roi-framework', name: 'How to Lower Google Ads Cost Per Lead' },
+          { '@type': 'ListItem', position: 4, url: 'https://www.digitacurve.com/blog/google-ppc-ads-agency-noida-delhi-ncr-2026', name: 'Google Ads & PPC Agency Noida & Delhi NCR' },
+          { '@type': 'ListItem', position: 5, url: 'https://www.digitacurve.com/blog/real-estate-lead-generation-2026', name: 'Real Estate Digital Lead Generation Playbook' },
+          { '@type': 'ListItem', position: 6, url: 'https://www.digitacurve.com/blog/seo-domain-authority-guide', name: 'Technical SEO Audit Checklist' },
+        ],
+      },
     },
   ],
 };
 
-const blogPosts = [
+interface BlogCardSummary {
+  slug: string;
+  title: string;
+  category: string;
+  date: string;
+  readTime: string;
+  excerpt: string;
+}
+
+const blogPosts: BlogCardSummary[] = [
   {
     slug: 'seo-vs-geo-aeo-ai-search-guide-2026',
     title: 'SEO vs GEO & AEO in 2026: How to Rank on Google, ChatGPT Search & Perplexity',
@@ -718,11 +738,11 @@ const blogPosts = [
   },
   {
     slug: 'google-ppc-ads-agency-noida-delhi-ncr-2026',
-    title: 'Top Google PPC Ads & Performance Marketing Agency in Noida & Delhi NCR (2026 ROAS Framework)',
+    title: 'Google Ads & PPC Agency in Noida & Delhi NCR: Search Intent & CPL Framework',
     category: 'PPC & Digital Marketing',
-    date: 'Sep 24, 2026',
+    date: 'Dec 15, 2026',
     readTime: '7 min read',
-    excerpt: 'A data-driven playbook for service brands and B2B enterprises to maximize ROAS, eliminate negative keyword waste, and drive 3x more inbound sales calls using Google Search PPC.',
+    excerpt: 'Exact-match keyword segmentation, negative keyword hygiene, dedicated Next.js landing pages, and enhanced conversion tracking to lower Google Ads CPL in NCR.',
   },
   {
     slug: 'ecommerce-web-development-nextjs-shopify-headless-2026',
@@ -846,24 +866,24 @@ const blogPosts = [
   },
   {
     slug: 'best-web-development-digital-agency-noida-india-2026',
-    title: 'Top Next.js Web Development & Digital Marketing Agencies in Noida & India (2026 Buyers Guide)',
+    title: 'Choosing a Next.js Web Development & Digital Marketing Agency in Noida & India',
     category: 'Industry Guide',
-    date: 'Sep 15, 2026',
+    date: 'Dec 15, 2026',
     readTime: '8 min read',
-    excerpt: 'A comprehensive evaluation of leading Next.js web application partners, SEO specialists, and performance marketing agencies in Noida and India.',
+    excerpt: 'How to evaluate Next.js web speed, technical SEO hygiene, asset ownership, and transparent fixed pricing across agencies in Noida and Pan-India.',
   },
   {
     slug: '360-lead-generation-systems-nextjs-whatsapp-funnels-2026',
-    title: '360° Lead Generation Systems in 2026: Integrating Next.js Web Apps, Meta Ads & Automated WhatsApp Funnels',
+    title: '360° Lead Generation Systems: Connecting Fast Landing Pages, Search Ads & WhatsApp',
     category: 'Lead Generation',
-    date: 'Sep 15, 2026',
+    date: 'Dec 15, 2026',
     readTime: '6 min read',
-    excerpt: 'Discover how combining high-speed Next.js web applications, targeted Meta/Google PPC ad campaigns, and instant WhatsApp automation maximizes lead qualification and conversion.',
+    excerpt: 'Connecting sub-second landing pages, exact-match Search/Meta campaigns, qualification filters, and instant WhatsApp routing for qualified buyer leads.',
   },
   {
     slug: 'nextjs-landing-page-architecture-lead-generation-2026',
     title: 'High-Converting Next.js Landing Page Architecture for Real Estate & B2B Lead Generation',
-    Category: 'Conversion Optimization',
+    category: 'Conversion Optimization',
     date: 'Sep 14, 2026',
     readTime: '7 min read',
     excerpt: 'Architecting sub-second landing pages with instant Web3Forms lead capture, WhatsApp routing, and custom CRM integrations to maximize ROAS.',
@@ -878,35 +898,35 @@ const blogPosts = [
   },
   {
     slug: 'nextjs-14-speed-optimization',
-    title: 'Why Next.js 14 is the Ultimate Web Framework for High-Converting Business Websites',
+    title: 'Next.js Speed & Core Web Vitals Optimization for SEO & High-Converting Business Sites',
     category: 'Engineering',
-    date: 'Sep 08, 2026',
-    readTime: '5 min read',
-    excerpt: 'Discover how server-side rendering, automatic image optimization, and sub-second Core Web Vitals elevate user experience and search rankings.',
+    date: 'Dec 15, 2026',
+    readTime: '6 min read',
+    excerpt: 'Eliminating CLS with image dimensions, protecting hero LCP from eager below-the-fold media, and shipping crawlable SSR markup.',
   },
   {
     slug: 'google-ads-roi-framework',
-    title: 'How to Reduce Google Ads CPA by 40% Without Sacrificing High-Intent Lead Quality',
+    title: 'How to Lower Google Ads Cost Per Lead Without Losing High-Intent Enquiries',
     category: 'Digital Marketing',
-    date: 'Sep 04, 2026',
+    date: 'Dec 15, 2026',
     readTime: '7 min read',
-    excerpt: 'Step-by-step breakdown of negative keyword management, exact-match bid strategies, and high-converting dark landing page layouts.',
+    excerpt: 'Weekly search-term pruning, tight campaign segmentation, GTM conversion accuracy, and pre-qualifying form filters to stop junk leads.',
   },
   {
     slug: 'real-estate-lead-generation-2026',
-    title: 'The 2026 Playbook for Real Estate Digital Lead Generation in Tier-1 & Tier-2 Indian Cities',
+    title: 'Real Estate Digital Lead Generation Playbook for Indian Builders & Brokers (2026)',
     category: 'Industry Solutions',
-    date: 'Aug 28, 2026',
-    readTime: '6 min read',
-    excerpt: 'How real estate developers in Noida, Gurgaon, and Bangalore use interactive property viewports and instant WhatsApp CTAs to double sales leads.',
+    date: 'Dec 09, 2026',
+    readTime: '7 min read',
+    excerpt: 'How Indian developers filter out broker calls and generate verified site visits using single-project Next.js funnels and Google Search Ads.',
   },
   {
     slug: 'seo-domain-authority-guide',
-    title: 'Technical SEO Audit Checklist: Dominating Local & Pan-India Search Rankings',
+    title: 'Technical SEO Audit Checklist: Crawlability, Schema & Ranking Foundations',
     category: 'SEO',
-    date: 'Aug 18, 2026',
+    date: 'Dec 09, 2026',
     readTime: '8 min read',
-    excerpt: 'Learn how clean canonical tags, schema markup, and structured metadata boost search engine indexing speed and organic visibility.',
+    excerpt: 'Canonical enforcement, XML sitemap hygiene, valid JSON-LD Schema, and 1-to-1 commercial keyword mapping without cannibalization.',
   },
 ];
 
@@ -916,6 +936,11 @@ export default function BlogListingPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogIndexSchema) }} />
       <section className="relative pt-24 pb-20 overflow-hidden border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-6">
+          <nav aria-label="Breadcrumb" className="text-xs font-mono text-slate-500 flex items-center gap-2">
+            <Link href="/" className="hover:text-blue-600">Home</Link>
+            <span>/</span>
+            <span className="text-slate-800 font-semibold">Insights &amp; Blog</span>
+          </nav>
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-600 font-mono text-xs font-bold">
             <BookOpen className="w-3.5 h-3.5" />
             <span>DIGITACURVE INSIGHTS</span>
@@ -927,8 +952,17 @@ export default function BlogListingPage() {
             </span>
           </h1>
           <p className="text-slate-600 text-lg sm:text-xl font-light leading-relaxed max-w-2xl">
-            Practical insights on web engineering, performance advertising, and digital positioning.
+            Practical insights on web engineering, technical SEO, Generative Engine Optimization (GEO), and performance advertising.
           </p>
+          <div className="flex flex-wrap gap-2.5 pt-2 text-xs font-bold">
+            <Link href="/seo-services" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">SEO Services India</Link>
+            <Link href="/geo-aeo-agency" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">GEO &amp; AEO Agency</Link>
+            <Link href="/google-ads-agency" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">Google Ads PPC</Link>
+            <Link href="/web-development" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">Next.js Web Dev</Link>
+            <Link href="/ecommerce-performance-marketing" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">Ecommerce &amp; D2C</Link>
+            <Link href="/conversion-rate-optimization" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">CRO Optimization</Link>
+            <Link href="/solutions/real-estate" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">Real Estate Lead Gen</Link>
+          </div>
         </div>
       </section>
 
@@ -956,7 +990,9 @@ export default function BlogListingPage() {
                 </div>
 
                 <h2 className="text-2xl font-black tracking-tight text-slate-900 group-hover:text-blue-600 transition-colors leading-tight">
-                  {post.title}
+                  <Link href={`/blog/${post.slug}`} className="hover:underline">
+                    {post.title}
+                  </Link>
                 </h2>
                 <p className="text-slate-600 text-sm leading-relaxed font-light">{post.excerpt}</p>
               </div>
@@ -966,7 +1002,7 @@ export default function BlogListingPage() {
                   href={`/blog/${post.slug}`}
                   className="inline-flex items-center gap-2 text-xs font-bold text-blue-600 hover:text-blue-800 transition-colors"
                 >
-                  READ ARTICLE <ArrowUpRight className="w-4 h-4" />
+                  Read {post.category} Guide <ArrowUpRight className="w-4 h-4" />
                 </Link>
               </div>
             </div>

@@ -158,6 +158,7 @@ export default function MeetAiWidget() {
             />
             <button
               type="submit"
+              aria-label="Send message"
               disabled={!input.trim()}
               className="liquid-glass-button bg-blue-600 hover:bg-blue-700 disabled:opacity-40 text-white p-2 rounded-xl transition-all"
             >
@@ -196,6 +197,9 @@ export default function MeetAiWidget() {
         </a>
 
         <button
+          type="button"
+          aria-label="Toggle Digitacurve AI Assistant"
+          aria-expanded={isOpen}
           onClick={() => setIsOpen(!isOpen)}
           className="group bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-full liquid-glass-button border border-white/40 flex items-center gap-3 transition-all hover:scale-105 shadow-xl shadow-blue-600/30"
         >
