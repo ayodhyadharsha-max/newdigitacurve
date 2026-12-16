@@ -198,6 +198,19 @@ export default function Header() {
                       <div className="text-[10px] text-slate-500">Instagram Reels &amp; Meta Ads</div>
                     </div>
                   </Link>
+
+                  <Link
+                    href="/dubai-uae"
+                    className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-slate-50 text-slate-800 transition-all group"
+                  >
+                    <div className="w-7 h-7 rounded-lg bg-sky-50 flex items-center justify-center text-sky-600 group-hover:bg-sky-600 group-hover:text-white transition-colors">
+                      <Target className="w-3.5 h-3.5" />
+                    </div>
+                    <div>
+                      <div className="text-xs font-bold">Dubai, UAE &amp; Global</div>
+                      <div className="text-[10px] text-slate-500">UAE, UK, US, AU &amp; SG growth</div>
+                    </div>
+                  </Link>
                 </div>
               </div>
             </div>

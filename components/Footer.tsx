@@ -268,6 +268,14 @@ export default function Footer() {
               Digital Marketing Agency Lucknow
             </Link>
             <span className="text-slate-300">·</span>
+            <Link href="/dubai-uae" className="hover:text-blue-600 transition-colors font-semibold text-blue-700">
+              Digital Marketing &amp; SEO Dubai UAE
+            </Link>
+            <span className="text-slate-300">·</span>
+            <Link href="/international-growth-agency" className="hover:text-blue-600 transition-colors">
+              Global Web &amp; SEO (UK/US/AU/SG)
+            </Link>
+            <span className="text-slate-300">·</span>
             <Link href="/solutions/real-estate" className="hover:text-blue-600 transition-colors">
               Real Estate Lead Generation Agency
             </Link>

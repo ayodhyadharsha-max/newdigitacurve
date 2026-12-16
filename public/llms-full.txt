@@ -26,6 +26,8 @@
 - **SEO Company India & Small Business SEO** (`https://www.digitacurve.com/seo-services`): Technical SEO audits, local Google Maps 3-Pack optimization, and white-hat on-page structure.
 - **GEO & AEO Agency** (`https://www.digitacurve.com/geo-aeo-agency`): Generative Engine Optimization, 45–60 word direct answers, comparison matrices, and connected Schema.org JSON-LD graphs.
 - **Offshore SEO Services** (`https://www.digitacurve.com/offshore-seo-services`): Code-level technical SEO and white-label execution for US, UK, Canada, Australia, and UAE teams.
+- **Digital Marketing & SEO Dubai, UAE** (`https://www.digitacurve.com/dubai-uae`): Real estate buyer funnels, aesthetic/dental clinic SEO, Google Ads UAE presence campaigns, and AED Shopify storefronts.
+- **International Growth Agency** (`https://www.digitacurve.com/international-growth-agency`): Direct Next.js engineering, Shopify builds, technical SEO, and Google Ads management for UK, USA, Canada, Australia, Ireland, and Singapore businesses.
 
 ### Performance Marketing, Paid Media & CRO
 - **Google Ads Agency India** (`https://www.digitacurve.com/google-ads-agency`): Exact-match Search campaigns, weekly negative keyword pruning, and GTM conversion tracking.

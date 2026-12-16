@@ -189,7 +189,7 @@ export default function QuickAuditForm({
               required
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
-              placeholder="+91 98XXXXXXXX"
+              placeholder="+971 / +44 / +1 / +91 ..."
               autoComplete="tel"
               className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-xs text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-600"
             />
@@ -231,9 +231,11 @@ export default function QuickAuditForm({
             onChange={(e) => setBudget(e.target.value)}
             className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-xs text-slate-900 focus:outline-none focus:border-blue-600"
           >
-            <option value="₹24,999 – ₹49,999 (Website / Starter)">₹24,999 – ₹49,999 (Essential / Scaler)</option>
-            <option value="₹50,000 – ₹1,00,000 / mo (Growth + Ads)">₹50,000 – ₹1,00,000 / mo (Growth + Ads)</option>
-            <option value="₹1,00,000+ (Custom / Enterprise)">₹1,00,000+ (Custom / Enterprise)</option>
+            <option value="₹24,999 – ₹49,999 (Website / Starter)">₹24,999 – ₹49,999 (Essential / Scaler · India)</option>
+            <option value="₹50,000 – ₹1,00,000 / mo (Growth + Ads)">₹50,000 – ₹1,00,000 / mo (Growth + Ads · India)</option>
+            <option value="₹1,00,000+ (Custom / Enterprise)">₹1,00,000+ / mo (Enterprise · India)</option>
+            <option value="AED 3,000 – AED 7,500 (Dubai / UAE Growth)">AED 3,000 – AED 7,500 / mo (Dubai &amp; UAE)</option>
+            <option value="USD $1,000 – $3,000 / mo (US / UK / AU / SG)">USD \$1,000 – \$3,000 / mo (US / UK / AU / Global)</option>
             <option value="Need Budget Recommendation">Not sure yet — suggest best option</option>
           </select>
         </div>

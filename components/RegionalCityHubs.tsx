@@ -153,6 +153,36 @@ export default function RegionalCityHubs() {
       guideLink: '/gurugram-delhi-ncr',
       waMessage: 'Hi Rishabh, I am searching for the best digital marketing & SEO agency in Delhi NCR & Gurugram.',
     },
+    {
+      city: 'DUBAI & UAE',
+      state: 'MIDDLE EAST · GCC',
+      badge: 'INTERNATIONAL HUB',
+      keywords: [
+        'Digital Marketing Agency Dubai',
+        'SEO Company Dubai & UAE',
+        'Real Estate Lead Generation Dubai',
+        'Google Ads & Shopify AED Stores',
+      ],
+      description:
+        'Dedicated Dubai Marina, Business Bay & Abu Dhabi buyer funnels, AED Shopify builds, aesthetic clinic SEO, and Google Search ads with 1.5h IST–GST live overlap.',
+      guideLink: '/dubai-uae',
+      waMessage: 'Hi Rishabh, I am based in Dubai / UAE and want to discuss SEO, Google Ads, or website development.',
+    },
+    {
+      city: 'UK · USA · AU · SG',
+      state: 'GLOBAL EXPORT DESK',
+      badge: 'CROSS-BORDER GROWTH',
+      keywords: [
+        'Offshore Next.js Web Engineering',
+        'Outsource Web Development to India',
+        'Technical SEO & Google Ads Partner',
+        'UK, USA, Canada, AU & Singapore',
+      ],
+      description:
+        'Helping UK, US, Australian, Canadian, Irish, and Singapore companies launch fast Next.js/Shopify websites, clean technical SEO, and Google Ads without inflated agency retainers.',
+      guideLink: '/international-growth-agency',
+      waMessage: 'Hi Rishabh, I want to discuss an international web development, SEO, or Google Ads partnership.',
+    },
   ];
 
   return (

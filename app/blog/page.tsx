@@ -26,12 +26,13 @@ const blogIndexSchema = {
       mainEntity: {
         '@type': 'ItemList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, url: 'https://www.digitacurve.com/blog/seo-vs-geo-aeo-ai-search-guide-2026', name: 'SEO vs GEO & AEO in 2026' },
-          { '@type': 'ListItem', position: 2, url: 'https://www.digitacurve.com/blog/chatgpt-ads-ai-performance-marketing-india-2026', name: 'ChatGPT Ads & AI Performance Marketing India' },
-          { '@type': 'ListItem', position: 3, url: 'https://www.digitacurve.com/blog/google-ads-roi-framework', name: 'How to Lower Google Ads Cost Per Lead' },
-          { '@type': 'ListItem', position: 4, url: 'https://www.digitacurve.com/blog/google-ppc-ads-agency-noida-delhi-ncr-2026', name: 'Google Ads & PPC Agency Noida & Delhi NCR' },
-          { '@type': 'ListItem', position: 5, url: 'https://www.digitacurve.com/blog/real-estate-lead-generation-2026', name: 'Real Estate Digital Lead Generation Playbook' },
-          { '@type': 'ListItem', position: 6, url: 'https://www.digitacurve.com/blog/seo-domain-authority-guide', name: 'Technical SEO Audit Checklist' },
+          { '@type': 'ListItem', position: 1, url: 'https://www.digitacurve.com/blog/dubai-uae-real-estate-seo-google-ads-guide-2026', name: 'SEO & Google Ads in Dubai, UAE' },
+          { '@type': 'ListItem', position: 2, url: 'https://www.digitacurve.com/blog/seo-vs-geo-aeo-ai-search-guide-2026', name: 'SEO vs GEO & AEO in 2026' },
+          { '@type': 'ListItem', position: 3, url: 'https://www.digitacurve.com/blog/chatgpt-ads-ai-performance-marketing-india-2026', name: 'ChatGPT Ads & AI Performance Marketing India' },
+          { '@type': 'ListItem', position: 4, url: 'https://www.digitacurve.com/blog/google-ads-roi-framework', name: 'How to Lower Google Ads Cost Per Lead' },
+          { '@type': 'ListItem', position: 5, url: 'https://www.digitacurve.com/blog/google-ppc-ads-agency-noida-delhi-ncr-2026', name: 'Google Ads & PPC Agency Noida & Delhi NCR' },
+          { '@type': 'ListItem', position: 6, url: 'https://www.digitacurve.com/blog/real-estate-lead-generation-2026', name: 'Real Estate Digital Lead Generation Playbook' },
+          { '@type': 'ListItem', position: 7, url: 'https://www.digitacurve.com/blog/seo-domain-authority-guide', name: 'Technical SEO Audit Checklist' },
         ],
       },
     },
@@ -48,6 +49,14 @@ interface BlogCardSummary {
 }
 
 const blogPosts: BlogCardSummary[] = [
+  {
+    slug: 'dubai-uae-real-estate-seo-google-ads-guide-2026',
+    title: 'SEO & Google Ads in Dubai, UAE: Lowering CPL for Real Estate, Clinics & D2C',
+    category: 'Dubai & UAE Growth',
+    date: 'Dec 16, 2026',
+    readTime: '8 min read',
+    excerpt: 'Presence-locked UAE Google Search ads, Next.js / Shopify AED conversion funnels, and local SEO structure for Dubai & GCC brands.',
+  },
   {
     slug: 'seo-vs-geo-aeo-ai-search-guide-2026',
     title: 'SEO vs GEO & AEO in 2026: How to Rank on Google, ChatGPT Search & Perplexity',
@@ -955,6 +964,8 @@ export default function BlogListingPage() {
             Practical insights on web engineering, technical SEO, Generative Engine Optimization (GEO), and performance advertising.
           </p>
           <div className="flex flex-wrap gap-2.5 pt-2 text-xs font-bold">
+            <Link href="/dubai-uae" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">Dubai &amp; UAE Growth</Link>
+            <Link href="/international-growth-agency" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">UK · US · AU · SG</Link>
             <Link href="/seo-services" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">SEO Services India</Link>
             <Link href="/geo-aeo-agency" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">GEO &amp; AEO Agency</Link>
             <Link href="/google-ads-agency" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">Google Ads PPC</Link>

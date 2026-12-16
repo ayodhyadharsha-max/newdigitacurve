@@ -26,6 +26,46 @@ interface BlogPostEntry {
 }
 
 const postsMap: Record<string, BlogPostEntry> = {
+  'dubai-uae-real-estate-seo-google-ads-guide-2026': {
+    title: 'SEO & Google Ads in Dubai, UAE: Lowering CPL for Real Estate, Clinics & D2C',
+    category: 'Dubai & UAE Growth',
+    date: 'Dec 16, 2026',
+    readTime: '8 min read',
+    content: [
+      'Businesses targeting Dubai, Abu Dhabi, and the UAE cut wasted ad spend and lower Cost Per Qualified Lead by pairing presence-locked UAE Google Search campaigns, sub-second Next.js or Shopify AED landing pages, mandatory budget/Emirate qualification filters, and English/Arabic local SEO architecture instead of broad-match traffic sent to slow multi-page sites.',
+      'Why Dubai Google Ads Campaigns Get Expensive Quickly: High-ticket UAE sectors—especially off-plan property launches in Business Bay and Dubai Marina, aesthetic/dental clinics, and luxury hospitality—command aggressive CPCs. Running broad match or Search-with-Display expansion drains AED budgets on overseas job seekers and non-buyer researchers.',
+      'Location Presence & Exact Buyer Intent Filtering: Setting Google Ads targeting strictly to "Presence: People in or regularly in your targeted locations (Dubai / UAE)" rather than "Presence or interest" keeps clicks locked inside the Emirates and high-intent GCC investor hubs.',
+      'UAE E-Commerce, Tabby/Tamara & Apple Pay Conversion UX: Online shoppers in the UAE expect sub-second mobile checkout in AED with Apple Pay and BNPL options like Tabby or Tamara alongside clean WhatsApp customer support.',
+      'Why Indian Engineering + Growth Execution Wins for UAE SMEs: With only a 1.5-hour time difference between Dubai (GST) and India (IST), Digitacurve delivers senior Next.js builds, local SEO, and Google Ads optimization during live UAE office hours without Dubai local office overhead.',
+    ],
+    comparisonTable: {
+      title: 'Common UAE Ad Waste vs Digitacurve Dubai Growth Funnel',
+      headers: ['Funnel Layer', 'High-Waste UAE Setup', 'Digitacurve UAE Architecture'],
+      rows: [
+        ['Geo Setting', 'Default "Presence or Interest" globally', 'Strict UAE Presence lock + negative country exclusions'],
+        ['Landing Experience', 'Slow bloated multi-plugin brochure site', 'Sub-second Next.js / Shopify AED storefront + WhatsApp route'],
+        ['Lead Qualification', 'Open form inviting job/spam clicks', 'Budget bracket + service intent selector + validation'],
+      ],
+    },
+    faqs: [
+      {
+        question: 'Can Digitacurve manage SEO and Google Ads for Dubai real estate and clinic brands remotely?',
+        answer:
+          'Yes. Because India is only 1.5 hours ahead of Dubai, our team operates seamlessly during UAE business hours for live calls, Google Ads pruning, and landing page sprints.',
+      },
+      {
+        question: 'Do you support AED pricing and UAE payment flows on Shopify?',
+        answer:
+          'Yes. We build and optimize UAE Shopify storefronts with AED pricing, Apple Pay, Tabby/Tamara BNPL integrations, and Meta CAPI conversion tracking.',
+      },
+    ],
+    relatedLinks: [
+      { label: 'Digital Marketing Agency Dubai & UAE', href: '/dubai-uae' },
+      { label: 'Real Estate Lead Generation', href: '/solutions/real-estate' },
+      { label: 'Shopify Website Development', href: '/shopify-development' },
+      { label: 'International Growth (UK/US/AU)', href: '/international-growth-agency' },
+    ],
+  },
   'seo-vs-geo-aeo-ai-search-guide-2026': {
     title: 'SEO vs GEO & AEO in 2026: How to Rank on Google, ChatGPT Search & Perplexity',
     category: 'AI Search, GEO & Technical SEO',
@@ -2064,6 +2104,14 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 
 function getTopicRelatedLinks(slug: string, category: string, title: string) {
   const hay = `${slug} ${category} ${title}`.toLowerCase();
+  if (hay.includes('dubai') || hay.includes('uae') || hay.includes('gcc')) {
+    return [
+      { label: 'Digital Marketing Agency Dubai & UAE', href: '/dubai-uae' },
+      { label: 'Real Estate Lead Generation', href: '/solutions/real-estate' },
+      { label: 'International Growth Agency', href: '/international-growth-agency' },
+      { label: 'Google Ads Agency', href: '/google-ads-agency' },
+    ];
+  }
   if (hay.includes('real-estate') || hay.includes('real estate') || hay.includes('proptech') || hay.includes('rera')) {
     return [
       { label: 'Real Estate Lead Generation', href: '/solutions/real-estate' },
