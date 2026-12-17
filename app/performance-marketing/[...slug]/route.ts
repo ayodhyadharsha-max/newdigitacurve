@@ -9,6 +9,7 @@ export async function GET() {
     headers: {
       'content-type': 'text/html; charset=utf-8',
       'cache-control': 'public, max-age=0, must-revalidate',
+      'X-Robots-Tag': 'noindex, nofollow',
     },
   });
 }
@@ -18,6 +19,7 @@ export async function HEAD() {
     status: 200,
     headers: {
       'content-type': 'text/html; charset=utf-8',
+      'X-Robots-Tag': 'noindex, nofollow',
     },
   });
 }

@@ -32,13 +32,31 @@ const pricingSchema = {
       ],
     },
     {
-      '@type': 'PriceSpecification',
+      '@type': 'OfferCatalog',
       name: 'Digitacurve Growth Packages',
-      description: 'Transparent fixed pricing for custom website development, SEO, and performance marketing in India.',
-      priceCurrency: 'INR',
-      minPrice: '24999',
-      maxPrice: '99999',
       url: 'https://www.digitacurve.com/pricing',
+      itemListElement: [
+        {
+          '@type': 'Offer',
+          name: 'Essential Growth',
+          price: '24999',
+          priceCurrency: 'INR',
+          description: '5–7 Page Custom Next.js Website, Sub-Second LCP, Google Business Profile & Local SEO, WhatsApp & Lead Form Integration.',
+        },
+        {
+          '@type': 'Offer',
+          name: 'Business Scaler',
+          price: '49999',
+          priceCurrency: 'INR',
+          description: 'Up to 12 Page High-Converting Web Portal, Google Ads & Meta Ads Funnel Setup, Targeted Keyword SEO & CRM Routing.',
+        },
+        {
+          '@type': 'Offer',
+          name: 'Enterprise Custom',
+          priceCurrency: 'INR',
+          description: 'Unlimited Next.js Pages, Omnichannel PPC + SEO, E-Commerce & Payment Gateway API Integration (custom scoped quote).',
+        },
+      ],
     },
   ],
 };
@@ -135,7 +153,7 @@ export default function PricingPage() {
 
               <div className="space-y-6">
                 <div>
-                  <h3 className="text-2xl font-black tracking-tight uppercase text-slate-900">{plan.name}</h3>
+                  <h2 className="text-2xl font-black tracking-tight uppercase text-slate-900">{plan.name}</h2>
                   <p className="text-slate-600 text-xs mt-2 leading-relaxed font-light">{plan.tagline}</p>
                 </div>
 
