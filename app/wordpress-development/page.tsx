@@ -2,9 +2,9 @@ import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/Servi
 import { buildPageMetadata } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
-  title: 'WordPress Development Company India | Themes & Migrations',
+  title: 'WordPress Website Developer & Solutions India',
   description:
-    'WordPress development company in India building fast custom themes, WooCommerce stores, security hardening, and SEO-safe WordPress-to-Next.js migrations.',
+    'Fast WordPress website developer & development solutions in India (from ₹24,999): custom themes, WooCommerce stores, speed cleanup, and Next.js SEO migrations.',
   path: '/wordpress-development',
 });
 

@@ -2,9 +2,9 @@ import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/Servi
 import { buildPageMetadata } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
-  title: 'Ecommerce & D2C Performance Marketing Agency India',
+  title: 'D2C ROAS Optimisation & Ecommerce Agency India',
   description:
-    'Specialized D2C and ecommerce performance marketing in India combining Meta Ads media buying, Google Shopping/PMax, creative testing, and Meta CAPI.',
+    'D2C ROAS optimisation & Next.js ecommerce agency in India combining Meta Ads CAPI, Google Shopping/PMax, creative testing, and conversion rate optimization.',
   path: '/ecommerce-performance-marketing',
 });
 

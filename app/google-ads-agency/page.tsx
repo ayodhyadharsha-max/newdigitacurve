@@ -2,9 +2,9 @@ import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/Servi
 import { buildPageMetadata } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
-  title: 'Google Ads Agency India | Certified PPC Management',
+  title: 'Google Ads Management Company & PPC Agency India',
   description:
-    'ROI-focused Google Ads agency in India offering Search PPC management, negative keyword control, conversion tracking, and qualified buyer lead funnels.',
+    'ROI-focused Google Ads management company in India cutting wasted ad spend with exact Search PPC, negative keywords, GTM conversion tracking, and buyer funnels.',
   path: '/google-ads-agency',
 });
 

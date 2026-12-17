@@ -2,9 +2,9 @@ import ServiceLandingTemplate, { ServiceLandingConfig } from '@/components/Servi
 import { buildPageMetadata } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
-  title: 'Performance Marketing & SEO Agency Gurugram & Delhi NCR',
+  title: 'Digital Marketing Agency in Gurgaon, Noida & Delhi NCR',
   description:
-    'ROI-focused Digital Marketing, Performance Marketing, SEO, Google Ads & Next.js Web Development Agency serving Gurugram Cyber City, Noida & South Delhi NCR.',
+    'ROI-focused Digital Marketing, SEO, Google Ads & Next.js Web Development Agency serving Gurgaon (Gurugram Cyber City), Noida & South Delhi NCR from ₹24,999.',
   path: '/gurugram-delhi-ncr',
 });
 
