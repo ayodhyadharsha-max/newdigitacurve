@@ -8,9 +8,28 @@ export const metadata = buildPageMetadata({
   path: '/terms',
 });
 
+const termsSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.digitacurve.com' },
+        { '@type': 'ListItem', position: 2, name: 'Terms & Conditions', item: 'https://www.digitacurve.com/terms' },
+      ],
+    },
+    {
+      '@type': 'WebPage',
+      name: 'Terms & Conditions | Digitacurve Digital Agency',
+      url: 'https://www.digitacurve.com/terms',
+    },
+  ],
+};
+
 export default function TermsPage() {
   return (
     <div className="min-h-screen bg-white text-slate-900 py-24 px-4 sm:px-6 lg:px-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(termsSchema) }} />
       <div className="max-w-3xl mx-auto space-y-6">
         <nav aria-label="Breadcrumb" className="text-xs font-mono text-slate-500 flex items-center gap-2">
           <Link href="/" className="hover:text-blue-600">Home</Link>

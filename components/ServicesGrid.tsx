@@ -35,7 +35,7 @@ export default function ServicesGrid() {
       tagline: 'CREATOR ROSTER · BRAND COLLABORATIONS · VIRAL CAMPAIGNS',
       title: 'INFLUENCER MARKETING AGENCY INDIA',
       desc: 'India’s premier influencer agency and brand collaboration agency pairing hyper-engaged tier-1 to micro creators with viral performance tracking and creator management.',
-      link: '/blog/influencer-marketing-agency-india-brand-collaborations-roi-2026',
+      link: '/influencer-marketing',
       badge: 'CREATOR NETWORK',
     },
     {

@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/shopify-development',
     '/lead-generation',
     '/social-media-marketing',
+    '/influencer-marketing',
     '/ayodhya',
     '/lucknow',
     '/dubai-uae',
@@ -163,6 +164,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/shopify-development',
     '/lead-generation',
     '/social-media-marketing',
+    '/influencer-marketing',
     '/ayodhya',
     '/lucknow',
     '/dubai-uae',
@@ -175,7 +177,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/company/contact',
     '/blog',
   ];
-  const releaseDate = new Date('2026-12-17T00:00:00.000Z');
+  const releaseDate = new Date('2026-12-21T00:00:00.000Z');
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: releaseDate,

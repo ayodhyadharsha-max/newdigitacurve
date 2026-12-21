@@ -260,6 +260,10 @@ export default function Footer() {
               Social Media Marketing Agency India
             </Link>
             <span className="text-slate-300">·</span>
+            <Link href="/influencer-marketing" className="hover:text-blue-600 transition-colors">
+              Influencer Marketing Agency India
+            </Link>
+            <span className="text-slate-300">·</span>
             <Link href="/ayodhya" className="hover:text-blue-600 transition-colors">
               Digital Marketing Agency Ayodhya
             </Link>
