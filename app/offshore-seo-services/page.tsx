@@ -15,6 +15,17 @@ const config: ServiceLandingConfig = {
   h1Highlight: 'SERVICES INDIA.',
   intro:
     'Partner with an engineering-first Indian SEO team that speaks clean English, understands Core Web Vitals, writes white-hat content, and delivers reliable offshore SEO & web execution for global businesses and agencies.',
+  directAnswer:
+    'Digitacurve delivers white-hat offshore SEO services from India for US, UK, Canada, Australia, and UAE companies and partner agencies—handling code-level Next.js, WordPress, and Shopify technical fixes, clean US/UK English AEO/GEO content, Schema.org markup, and unbranded white-label reporting without spam backlinks.',
+  comparisonTable: {
+    title: 'Low-Cost Link Farms vs Engineering-Led Offshore SEO',
+    headers: ['Offshore Factor', 'Generic Link Vendor', 'Digitacurve Technical Offshore SEO'],
+    rows: [
+      ['Technical Implementation', 'PDF checklist only—your devs fix it', 'Direct GitHub/CMS fixes for canonicals, schema & CWV'],
+      ['Content & Links', 'Spam directory backlinks & AI fluff', 'Clean US/UK English guides & structured comparison assets'],
+      ['Agency White-Label', 'Opaque reporting', 'NDA-protected unbranded deliverables synced to your timezone'],
+    ],
+  },
   primaryCtaText: 'BOOK OFFSHORE SEO CONSULTATION',
   waMessage: 'Hi Rishabh, I want to discuss Offshore SEO Services for my international business/agency.',
   serviceName: 'Offshore SEO Services',

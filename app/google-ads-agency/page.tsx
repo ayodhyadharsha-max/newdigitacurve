@@ -15,6 +15,17 @@ const config: ServiceLandingConfig = {
   h1Highlight: 'INDIA.',
   intro:
     'Turn high-intent Google searches into qualified sales calls. Digitacurve delivers structured Google Ads management services built around exact-match keywords, conversion tracking, and landing page optimization.',
+  directAnswer:
+    'Digitacurve is a Google Ads management company in India running exact and phrase-match Search PPC campaigns, weekly negative-keyword pruning, Google Tag Manager (GTM) conversion verification, and sub-second Next.js landing pages to reduce wasted ad clicks and lower Cost Per Lead for Indian and Dubai/global brands.',
+  comparisonTable: {
+    title: 'Broad Ad Wastage vs Digitacurve Google Search Intent System',
+    headers: ['PPC Layer', 'Unfiltered Account Setup', 'Digitacurve Managed Google Ads'],
+    rows: [
+      ['Keyword Targeting', 'Broad match + Display Network expansion enabled', 'Exact & Phrase match ad groups with Search Partners off'],
+      ['Search Terms Hygiene', 'Rarely audited monthly', 'Weekly negative keyword exclusions stopping job/free/spam clicks'],
+      ['Landing Destination', 'Slow multi-purpose homepage', 'Intent-matched landing page with budget qualifier & GTM conversion tag'],
+    ],
+  },
   primaryCtaText: 'REQUEST FREE GOOGLE ADS AUDIT',
   waMessage: 'Hi Rishabh, I want to discuss Google Ads management services for my business.',
   serviceName: 'Google Ads Agency India',

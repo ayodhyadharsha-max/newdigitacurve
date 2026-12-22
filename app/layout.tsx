@@ -31,6 +31,9 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: 'https://www.digitacurve.com',
+    types: {
+      'text/plain': 'https://www.digitacurve.com/llms.txt',
+    },
   },
   icons: {
     icon: [
@@ -107,6 +110,7 @@ const jsonLd = {
         telephone: '+91-9315822996',
         contactType: 'customer service',
         email: 'contact@digitacurve.com',
+        availableLanguage: ['English', 'Hindi'],
       },
       sameAs: ['https://www.instagram.com/digitacurve/'],
     },
@@ -115,7 +119,11 @@ const jsonLd = {
       '@id': 'https://www.digitacurve.com/#website',
       url: 'https://www.digitacurve.com',
       name: 'Digitacurve',
-      description: 'Next.js Web Development Agency & Digital Growth Studio',
+      description: 'Next.js Web Development Agency, Technical SEO, GEO/AEO & Performance Marketing Studio',
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', '.aeo-direct-answer'],
+      },
       publisher: {
         '@id': 'https://www.digitacurve.com/#organization',
       },

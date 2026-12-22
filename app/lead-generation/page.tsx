@@ -15,6 +15,17 @@ const config: ServiceLandingConfig = {
   h1Highlight: 'AGENCY INDIA.',
   intro:
     'Stop burning ad budget on junk inquiries. Digitacurve builds complete lead generation systems combining exact-match Google Search, targeted Meta funnels, smart qualification forms, and instant WhatsApp sales routing.',
+  directAnswer:
+    'Digitacurve engineers high-intent lead generation systems across India and the UAE combining search-matched landing pages, budget and role qualification dropdowns, bot-trap validation, GTM/Meta CAPI attribution, and instant WhatsApp routing so sales teams receive verified buyer enquiries within seconds.',
+  comparisonTable: {
+    title: 'Unfiltered Lead Forms vs Qualified Revenue Pipeline',
+    headers: ['Funnel Stage', 'Basic Lead Form', 'Digitacurve Qualified Pipeline'],
+    rows: [
+      ['Form Filtering', 'Name + phone only (high spam & wrong numbers)', 'Role, industry, budget bracket, city & honeypot validation'],
+      ['Sales Follow-Up Speed', 'Manual email check hours later', 'Instant Web3Forms alert + pre-filled WhatsApp sales routing'],
+      ['Ad Signal Feedback', 'Optimizes for raw clicks', 'Server-verified conversion events sent to Google & Meta'],
+    ],
+  },
   primaryCtaText: 'GET LEAD GENERATION PLAN',
   waMessage: 'Hi Rishabh, I want to build a qualified lead generation system for my business.',
   serviceName: 'Lead Generation Agency India',

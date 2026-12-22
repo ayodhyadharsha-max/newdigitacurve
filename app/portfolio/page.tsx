@@ -24,6 +24,7 @@ const portfolioSchema = {
       '@type': 'CollectionPage',
       name: 'Digitacurve Capabilities & Work Roster',
       url: 'https://www.digitacurve.com/portfolio',
+      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.aeo-direct-answer'] },
     },
   ],
 };
@@ -87,6 +88,13 @@ export default function PortfolioPage() {
 
       {/* Projects Grid */}
       <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="aeo-direct-answer mb-12 p-6 rounded-2xl bg-blue-50/70 border border-blue-200 max-w-4xl">
+          <p className="text-[11px] font-mono font-bold text-blue-700 uppercase tracking-wider mb-1">WORK CAPABILITIES SUMMARY</p>
+          <p className="text-slate-800 text-xs sm:text-sm font-medium leading-relaxed">
+            Digitacurve designs and builds production web applications and performance funnels across real estate, multi-specialty clinics, rooftop solar calculators, travel itinerary engines, and Shopify/Next.js D2C ecommerce across India and international markets.
+          </p>
+        </div>
+
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {projects.map((project, idx) => (
             <div

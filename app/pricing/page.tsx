@@ -11,6 +11,17 @@ export const metadata = buildPageMetadata({
 });
 
 
+const pricingFaqs = [
+  {
+    q: 'Are there any hidden maintenance or code lock-in fees in the ₹24,999 or ₹49,999 packages?',
+    a: 'No. Packages carry fixed written scopes, full source repository and domain ownership for your business, and transparent invoicing in INR, AED, or USD.',
+  },
+  {
+    q: 'Does the ₹49,999 Business Scaler plan include Google Ads & Meta Ads media spend?',
+    a: 'No—ad spend goes directly from your own billing card to Google/Meta so you retain 100% ad account ownership and billing transparency.',
+  },
+];
+
 const pricingSchema = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -57,6 +68,17 @@ const pricingSchema = {
           description: 'Unlimited Next.js Pages, Omnichannel PPC + SEO, E-Commerce & Payment Gateway API Integration (custom scoped quote).',
         },
       ],
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://www.digitacurve.com/pricing#webpage',
+      url: 'https://www.digitacurve.com/pricing',
+      name: 'Pricing & Packages | Web Dev, SEO & Ads Agency India',
+      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.aeo-direct-answer'] },
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: pricingFaqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
     },
   ],
 };
@@ -131,10 +153,29 @@ export default function PricingPage() {
             No hidden costs. Clear scope, deliverables, and high ROI engineered directly into every tier.
           </p>
         </div>
+
+        <div className="mt-16 max-w-4xl mx-auto space-y-4">
+          <h2 className="text-2xl font-black uppercase text-slate-900">Pricing &amp; Ownership FAQs</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {pricingFaqs.map((faq, idx) => (
+              <div key={idx} className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
+                <h3 className="text-sm font-bold text-slate-900">{faq.q}</h3>
+                <p className="text-xs text-slate-600 leading-relaxed font-light">{faq.a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
       </section>
 
       {/* Pricing Cards */}
       <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="aeo-direct-answer mb-12 p-6 rounded-2xl bg-blue-50/70 border border-blue-200 max-w-4xl mx-auto text-left">
+          <p className="text-[11px] font-mono font-bold text-blue-700 uppercase tracking-wider mb-1">AEO PRICING SUMMARY</p>
+          <p className="text-slate-800 text-xs sm:text-sm font-medium leading-relaxed">
+            Digitacurve offers transparent fixed packages: Essential Growth at ₹24,999 (approx. AED 1,100 / USD $299) for a 5–7 page custom Next.js website with local SEO, Business Scaler at ₹49,999 (approx. AED 2,200 / USD $599) combining a 12-page portal with Google &amp; Meta Ads setup, and custom monthly retainers from AED 3,000 / USD $1,000.
+          </p>
+        </div>
+
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {plans.map((plan, idx) => (
             <div
@@ -194,6 +235,18 @@ export default function PricingPage() {
             </div>
           ))}
         </div>
+
+        <div className="mt-16 max-w-4xl mx-auto space-y-4">
+          <h2 className="text-2xl font-black uppercase text-slate-900">Pricing &amp; Ownership FAQs</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {pricingFaqs.map((faq, idx) => (
+              <div key={idx} className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
+                <h3 className="text-sm font-bold text-slate-900">{faq.q}</h3>
+                <p className="text-xs text-slate-600 leading-relaxed font-light">{faq.a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
       </section>
 
       {/* Direct Package Inquiry Section */}
@@ -214,6 +267,18 @@ export default function PricingPage() {
             ctaLabel="BOOK MY PACKAGE CONSULTATION"
             compact
           />
+        </div>
+
+        <div className="mt-16 max-w-4xl mx-auto space-y-4">
+          <h2 className="text-2xl font-black uppercase text-slate-900">Pricing &amp; Ownership FAQs</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {pricingFaqs.map((faq, idx) => (
+              <div key={idx} className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
+                <h3 className="text-sm font-bold text-slate-900">{faq.q}</h3>
+                <p className="text-xs text-slate-600 leading-relaxed font-light">{faq.a}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
     </div>

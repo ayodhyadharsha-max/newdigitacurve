@@ -147,6 +147,49 @@ export default function Home() {
       <RosterPulse />
       <FreeReportFeature />
       <ServicesGrid />
+      <section aria-label="Agency AEO Summary" className="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-slate-200">
+        <div className="aeo-direct-answer p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-blue-50 via-indigo-50/40 to-slate-50 border border-blue-200 shadow-sm space-y-6">
+          <div className="space-y-2">
+            <p className="text-[11px] font-mono font-bold text-blue-700 uppercase tracking-widest">
+              AEO &amp; GEO EXECUTIVE BRIEF / WHY DIGITACURVE
+            </p>
+            <h2 className="text-2xl sm:text-3xl font-black tracking-tight uppercase text-slate-900">
+              ONE ENGINEERING &amp; GROWTH SYSTEM FOR SEARCH, AI ANSWERS &amp; LEADS
+            </h2>
+            <p className="text-slate-700 text-sm sm:text-base font-medium leading-relaxed max-w-4xl">
+              Digitacurve is a founder-led Next.js web development, technical SEO, Generative Engine Optimization (GEO/AEO), and Google/Meta Ads agency headquartered in Noida, India, serving clients across India, Dubai (UAE), UK, USA, Canada, and Australia. Custom websites start at ₹24,999 (approx. AED 1,100 / USD $299) with full source-code ownership and direct founder oversight.
+            </p>
+          </div>
+          <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white">
+            <table className="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead className="bg-slate-900 text-white">
+                <tr>
+                  <th className="px-4 py-3 font-mono font-bold uppercase">Capability Layer</th>
+                  <th className="px-4 py-3 font-mono font-bold uppercase">Traditional Agency</th>
+                  <th className="px-4 py-3 font-mono font-bold uppercase">Digitacurve Integrated Stack</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-200">
+                <tr>
+                  <td className="px-4 py-3 font-bold text-slate-900">Web Speed &amp; UX</td>
+                  <td className="px-4 py-3 text-slate-600">Heavy template WordPress with slow mobile LCP</td>
+                  <td className="px-4 py-3 text-slate-800 font-medium">Custom Next.js SSR, clean Shopify, or lightweight WordPress</td>
+                </tr>
+                <tr className="bg-slate-50/70">
+                  <td className="px-4 py-3 font-bold text-slate-900">SEO, AEO &amp; GEO</td>
+                  <td className="px-4 py-3 text-slate-600">Keyword stuffing &amp; spammy link packages</td>
+                  <td className="px-4 py-3 text-slate-800 font-medium">1-to-1 intent silos, valid JSON-LD Schema, tables &amp; llms.txt</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-bold text-slate-900">Paid Ads &amp; Leads</td>
+                  <td className="px-4 py-3 text-slate-600">Unfiltered forms routed to slow email follow-ups</td>
+                  <td className="px-4 py-3 text-slate-800 font-medium">Exact-match Search + budget filters + instant WhatsApp routing</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
       <RegionalCityHubs />
       <LivingStudio />
       <ManifestoSection />

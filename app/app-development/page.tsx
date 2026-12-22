@@ -10,6 +10,17 @@ export const metadata = buildPageMetadata({
   path: '/app-development',
 });
 
+const appFaqs = [
+  {
+    q: 'Should we build a native Swift/Kotlin app or cross-platform React Native/Flutter?',
+    a: 'React Native or Flutter works well when launching iOS and Android fast from one shared codebase; choose native SwiftUI and Kotlin when hardware-intensive animations, background sensors, or deep on-device Apple Intelligence workflows are core.',
+  },
+  {
+    q: 'Does Digitacurve handle Play Store and App Store publishing plus backend APIs?',
+    a: 'Yes. We engineer the Node.js/Firebase/PostgreSQL APIs, payment integrations (Razorpay/Stripe), and end-to-end App Store Connect and Google Play Console compliance.',
+  },
+];
+
 const appDevSchema = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -26,6 +37,17 @@ const appDevSchema = {
       serviceType: 'iOS, Android, React Native & Flutter App Development',
       url: 'https://www.digitacurve.com/app-development',
       provider: { '@type': 'Organization', name: 'Digitacurve', url: 'https://www.digitacurve.com' },
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://www.digitacurve.com/app-development#webpage',
+      url: 'https://www.digitacurve.com/app-development',
+      name: 'Mobile App Development Company Noida & India',
+      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.aeo-direct-answer'] },
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: appFaqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
     },
   ],
 };
@@ -104,6 +126,13 @@ export default function AppDevelopmentPage() {
 
       {/* Capabilities Grid */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-slate-200">
+        <div className="aeo-direct-answer mb-12 p-6 rounded-2xl bg-blue-50/70 border border-blue-200 max-w-4xl">
+          <p className="text-[11px] font-mono font-bold text-blue-700 uppercase tracking-wider mb-1">MOBILE APP ENGINEERING BRIEF</p>
+          <p className="text-slate-800 text-xs sm:text-sm font-medium leading-relaxed">
+            Digitacurve engineers native iOS (SwiftUI), Android (Kotlin), React Native, and Flutter mobile apps paired with secure REST/GraphQL backends, payment gateways (Razorpay/Stripe), and App Store / Google Play deployment from Noida for Indian and global businesses.
+          </p>
+        </div>
+
         <div className="space-y-4 mb-12">
           <p className="text-xs font-mono text-blue-600 tracking-widest uppercase font-bold">
             MOBILE ENGINEERING STACK
@@ -164,6 +193,18 @@ export default function AppDevelopmentPage() {
             <div className="p-4 bg-white border border-slate-200 rounded-xl space-y-1 shadow-sm">
               <div className="text-blue-600 font-bold">BACKEND &amp; CLOUD</div>
               <div className="text-slate-700">Node.js, Firebase, AWS</div>
+            </div>
+          </div>
+
+          <div className="pt-6 space-y-3">
+            <h3 className="text-xl font-black uppercase text-slate-900">Mobile App Development FAQs</h3>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {appFaqs.map((faq, idx) => (
+                <div key={idx} className="p-5 bg-white border border-slate-200 rounded-2xl space-y-1.5">
+                  <h4 className="text-sm font-bold text-slate-900">{faq.q}</h4>
+                  <p className="text-xs text-slate-600 leading-relaxed font-light">{faq.a}</p>
+                </div>
+              ))}
             </div>
           </div>
         </div>

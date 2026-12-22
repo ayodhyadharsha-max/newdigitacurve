@@ -15,6 +15,17 @@ const config: ServiceLandingConfig = {
   h1Highlight: 'AGENCY INDIA.',
   intro:
     'Move beyond static template posts that get ignored. Digitacurve blends high-retention Reels, brand storytelling, Meta Ads amplification, and automated DM/WhatsApp lead capture for Indian businesses.',
+  directAnswer:
+    'Digitacurve runs conversion-focused social media marketing across India and UAE—uniting hook-tested Instagram Reels and YouTube Shorts, targeted Meta Ads audience testing, creator whitelisting, and WhatsApp/DM lead capture designed to lower acquisition cost rather than chase empty reach.',
+  comparisonTable: {
+    title: 'Static Calendar Posting vs Performance Social Growth',
+    headers: ['Social Layer', 'Static Template Agency', 'Digitacurve Social + Paid Funnel'],
+    rows: [
+      ['Creative Format', 'Generic Canva posts with zero hooks', 'Short-form Reels & UGC ads scripted around buyer pain points'],
+      ['Paid Amplification', 'Random "Boost Post" clicks', 'Structured Meta Ads sets with CAPI & retargeting funnels'],
+      ['Lead Capture', 'Untracked inbox comments', 'Automated DM + WhatsApp routing & UTM conversion tracking'],
+    ],
+  },
   primaryCtaText: 'REQUEST SOCIAL GROWTH AUDIT',
   waMessage: 'Hi Rishabh, I want to discuss social media marketing and Instagram growth for my business.',
   serviceName: 'Social Media Marketing Agency India',

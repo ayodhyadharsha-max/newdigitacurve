@@ -15,6 +15,17 @@ const config: ServiceLandingConfig = {
   h1Highlight: 'COMPANY INDIA.',
   intro:
     'Clean, fast, and easy-to-manage WordPress websites engineered without bloated page-builder lag. Whether you need a new WordPress business site, WooCommerce store, or a speed/SEO overhaul, Digitacurve delivers full ownership.',
+  directAnswer:
+    'Digitacurve provides WordPress website development, speed cleanup, WooCommerce engineering, and zero-downtime WordPress-to-Next.js migrations in India from ₹24,999—eliminating bloated multi-plugin themes to improve Core Web Vitals, security hardening, and SEO permalink hygiene.',
+  comparisonTable: {
+    title: 'Heavy Page-Builder WordPress vs Clean Custom WordPress / Next.js',
+    headers: ['Criteria', 'Bloated Page-Builder Site', 'Digitacurve Custom WordPress / Next.js'],
+    rows: [
+      ['Page Speed & Core Vitals', 'Slow TTFB with stacked CSS/JS plugins', 'Minimal plugins, compressed WebP assets & edge caching'],
+      ['SEO Permalinks & Schema', 'Duplicate tag archives & broken canonicals', 'Clean canonical hierarchy, XML sitemap & structured JSON-LD'],
+      ['Upgrade Path', 'Locked into fragile builder shortcodes', 'SEO-safe 301 redirect migration ready for Next.js anytime'],
+    ],
+  },
   primaryCtaText: 'REQUEST WORDPRESS QUOTE',
   waMessage: 'Hi Rishabh, I am looking for a WordPress development company in India for my website.',
   serviceName: 'WordPress Development Company India',

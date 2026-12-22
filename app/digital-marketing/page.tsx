@@ -109,6 +109,16 @@ const digitalMarketingSchema = {
         },
       ],
     },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://www.digitacurve.com/digital-marketing#webpage',
+      url: 'https://www.digitacurve.com/digital-marketing',
+      name: 'Digital Marketing & SEO Agency India | PPC & Lead Gen',
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', '.aeo-direct-answer'],
+      },
+    },
   ],
 };
 
@@ -268,6 +278,35 @@ export default function DigitalMarketingPage() {
               <p className="text-slate-600 text-sm leading-relaxed font-light">
                 Many agencies focus on vanity metrics like impressions and clicks. At Digitacurve, we align every campaign with your bottom line — tracking cost per lead (CPL), conversion rate, and revenue generation.
               </p>
+              <div className="aeo-direct-answer p-5 rounded-2xl bg-blue-50/70 border border-blue-200 space-y-2">
+                <p className="text-[11px] font-mono font-bold text-blue-700 uppercase tracking-wider">AEO / GEO EXECUTIVE SUMMARY</p>
+                <p className="text-slate-800 text-xs sm:text-sm font-medium leading-relaxed">
+                  Digitacurve connects Google Search PPC, Meta Ads with Server-Side CAPI, Technical SEO, Answer Engine Optimization (AEO), and fast Next.js landing pages from Noida for businesses across India and Dubai/UAE—focusing strictly on Cost Per Qualified Lead rather than empty clicks.
+                </p>
+              </div>
+              <div className="overflow-x-auto rounded-xl border border-slate-200">
+                <table className="w-full text-left border-collapse text-xs">
+                  <thead className="bg-slate-900 text-white">
+                    <tr>
+                      <th className="px-3 py-2.5 font-mono uppercase">Channel</th>
+                      <th className="px-3 py-2.5 font-mono uppercase">Primary Role</th>
+                      <th className="px-3 py-2.5 font-mono uppercase">Verified Tracking</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-200 bg-white">
+                    <tr>
+                      <td className="px-3 py-2.5 font-bold text-slate-900">Google &amp; Meta Ads</td>
+                      <td className="px-3 py-2.5 text-slate-600">Immediate high-intent buyer leads</td>
+                      <td className="px-3 py-2.5 text-slate-700">GTM + Meta CAPI + budget filters</td>
+                    </tr>
+                    <tr className="bg-slate-50/70">
+                      <td className="px-3 py-2.5 font-bold text-slate-900">SEO, AEO &amp; GEO</td>
+                      <td className="px-3 py-2.5 text-slate-600">Organic Search + ChatGPT/Gemini clarity</td>
+                      <td className="px-3 py-2.5 text-slate-700">GSC non-branded clicks &amp; JSON-LD</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {highlights.map((h, i) => (

@@ -107,6 +107,17 @@ const webDevSchema = {
         },
       ],
     },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://www.digitacurve.com/web-development#webpage',
+      url: 'https://www.digitacurve.com/web-development',
+      name: 'Enterprise Web Development Company India | Next.js & Full-Stack Engineering',
+      isPartOf: { '@id': 'https://www.digitacurve.com/#website' },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', '.aeo-direct-answer'],
+      },
+    },
   ],
 };
 
@@ -221,6 +232,51 @@ export default function WebDevelopmentPage() {
 
       {/* Capabilities Grid */}
       <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-slate-200">
+        {/* AEO Direct Answer & Architecture Comparison */}
+        <div className="mb-16 space-y-6">
+          <div className="aeo-direct-answer bg-slate-50 border border-slate-200 p-6 md:p-8 rounded-sm">
+            <p className="text-[10px] font-mono font-bold uppercase tracking-widest text-blue-600 mb-2">
+              AEO Executive Summary — Enterprise Web Engineering
+            </p>
+            <p className="text-sm md:text-base text-slate-700 leading-relaxed font-medium">
+              Digitacurve builds custom Next.js, TypeScript, and headless e-commerce web platforms engineered for sub-second Core Web Vitals, clean technical SEO crawlability, and AI answer-engine extraction. Projects include semantic HTML hierarchy, automated Schema.org JSON-LD graphs, and conversion-tracked inquiry pipelines with full source-code ownership.
+            </p>
+          </div>
+
+          <div className="overflow-x-auto border border-slate-200 rounded-sm">
+            <table className="w-full text-left border-collapse text-xs sm:text-sm bg-white">
+              <thead className="bg-slate-900 text-white uppercase font-mono text-[11px] tracking-wider">
+                <tr>
+                  <th className="p-4 border-b border-slate-800">Stack Architecture</th>
+                  <th className="p-4 border-b border-slate-800">Best Fit</th>
+                  <th className="p-4 border-b border-slate-800">Performance &amp; SEO Edge</th>
+                  <th className="p-4 border-b border-slate-800">Starting Build Scope</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-200 text-slate-700">
+                <tr>
+                  <td className="p-4 font-bold text-slate-900">Next.js App Router + Tailwind</td>
+                  <td className="p-4">SaaS, B2B, High-Growth Brands</td>
+                  <td className="p-4">SSR/SSG edge delivery, high Core Web Vitals &amp; zero plugin bloat</td>
+                  <td className="p-4 font-mono">₹35,000+</td>
+                </tr>
+                <tr className="bg-slate-50/70">
+                  <td className="p-4 font-bold text-slate-900">Headless Shopify + Next.js</td>
+                  <td className="p-4">D2C Ecommerce &amp; High-SKU Catalogs</td>
+                  <td className="p-4">Instant storefront navigation, GA4 checkout tracking &amp; custom CRO</td>
+                  <td className="p-4 font-mono">₹45,000+</td>
+                </tr>
+                <tr>
+                  <td className="p-4 font-bold text-slate-900">Custom WordPress + Speed Stack</td>
+                  <td className="p-4">Editorial, Clinics &amp; Service Teams</td>
+                  <td className="p-4">Easy CMS publishing with clean schema markup and cached pages</td>
+                  <td className="p-4 font-mono">₹35,000+</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
         <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
           <p className="text-xs font-mono text-blue-600 tracking-widest uppercase font-bold">TECHNICAL & PLATFORM CAPABILITIES</p>
           <h2 className="text-4xl font-black tracking-tight uppercase text-slate-900">ENGINEERED TO OUTPERFORM COMPETITORS</h2>

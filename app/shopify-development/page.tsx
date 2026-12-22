@@ -15,6 +15,17 @@ const config: ServiceLandingConfig = {
   h1Highlight: 'DEVELOPMENT COMPANY.',
   intro:
     'Launch or scale a fast, conversion-engineered Shopify store tailored for Indian and global D2C shoppers. Digitacurve builds clean Liquid themes, frictionless UPI/COD checkouts, and SEO-structured product catalogs.',
+  directAnswer:
+    'Digitacurve builds fast Shopify and Shopify Plus D2C stores engineered for Indian and UAE/global ecommerce—combining lean Liquid themes without heavy app bloat, UPI/COD and AED Apple Pay/Tabby checkouts, structured Product Schema, and Meta CAPI + Google Shopping conversion tracking.',
+  comparisonTable: {
+    title: 'App-Heavy Template vs Digitacurve Conversion Shopify Build',
+    headers: ['Store Layer', 'Generic App-Bloated Theme', 'Digitacurve Shopify Build'],
+    rows: [
+      ['Mobile Performance', '15–25 blocking app scripts slowing PDPs', 'Clean custom Liquid sections & lazy-loaded collection media'],
+      ['Checkout Localization', 'Default card-heavy checkout', 'Razorpay/Cashfree UPI + COD filters (or UAE AED/Tabby)'],
+      ['SEO & Rich Snippets', 'Duplicate collection filter URLs', 'Clean canonicals + Product JSON-LD + Google Shopping feed'],
+    ],
+  },
   primaryCtaText: 'REQUEST SHOPIFY STORE QUOTE',
   waMessage: 'Hi Rishabh, I want to discuss Shopify website development for my brand.',
   serviceName: 'Shopify Website Development Company',

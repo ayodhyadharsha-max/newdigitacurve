@@ -15,6 +15,17 @@ const config: ServiceLandingConfig = {
   h1Highlight: 'INDIA.',
   intro:
     'Practical, transparent SEO services for small businesses and growing brands across India. We fix technical bottlenecks, structure commercial service pages, and strengthen local search visibility without spammy backlink shortcuts.',
+  directAnswer:
+    'Digitacurve provides white-hat technical SEO, small-business local SEO (Google Business Profile 3-Pack), Schema.org entity engineering, and Answer/Generative Engine Optimization (AEO/GEO) across India. Every sprint fixes crawlability, Core Web Vitals, and 1-to-1 commercial page intent without toxic link schemes.',
+  comparisonTable: {
+    title: 'Spam Backlink Packages vs Digitacurve White-Hat SEO Engineering',
+    headers: ['SEO Signal', 'Cheap Automated Packages', 'Digitacurve Technical & Local SEO'],
+    rows: [
+      ['Technical Foundation', 'Ignored canonicals, duplicate H1s & slow mobile CWV', 'Clean SSR HTML, valid canonicals, XML sitemap & fast LCP'],
+      ['Search & AI Readiness', 'Thin keyword-stuffed pages', '45–60 word AEO direct answers, tables & Schema.org JSON-LD'],
+      ['Local & Commercial Links', 'Directory/PBN link blasts', 'Verified GBP categories, city hubs & descriptive internal anchors'],
+    ],
+  },
   primaryCtaText: 'REQUEST FREE WEBSITE SEO AUDIT',
   waMessage: 'Hi Rishabh, I want to discuss SEO services for my business website.',
   serviceName: 'SEO Company India',
