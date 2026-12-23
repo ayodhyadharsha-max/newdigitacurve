@@ -50,6 +50,17 @@ const travelSchema = {
         acceptedAnswer: { '@type': 'Answer', text: f.a },
       })),
     },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://www.digitacurve.com/solutions/travel-tourism#webpage',
+      url: 'https://www.digitacurve.com/solutions/travel-tourism',
+      name: 'Travel Agency Digital Marketing & Booking Websites India',
+      isPartOf: { '@id': 'https://www.digitacurve.com/#website' },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', '.aeo-direct-answer'],
+      },
+    },
   ],
 };
 

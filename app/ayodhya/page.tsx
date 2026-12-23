@@ -15,6 +15,17 @@ const config: ServiceLandingConfig = {
   h1Highlight: 'IN AYODHYA.',
   intro:
     'Helping Ayodhya’s rapidly growing hotels, homestays, real estate developers, hospitals, coaching institutes, and local businesses capture high-intent visitors through Google Maps 3-Pack SEO, Google Ads, and fast websites.',
+  directAnswer:
+    'Digitacurve helps Ayodhya hotels, homestays, real estate projects, clinics, and local showrooms generate direct customer calls and bookings using Google Business Profile SEO, bilingual search and Meta ads, and mobile-first Next.js websites starting at ₹24,999.',
+  comparisonTable: {
+    title: 'Ayodhya Growth & Digital Package Comparison',
+    headers: ['Ayodhya Business Category', 'Primary Growth Channel', 'Typical Deliverable', 'Starting Package'],
+    rows: [
+      ['Hotels, Homestays & Guest Houses', 'Google Maps 3-Pack + Hotel Search Ads', 'Direct booking site & WhatsApp desk', '₹24,999 Build'],
+      ['Real Estate & Plot Developers', 'Outstation Search + Meta Lead Funnels', 'Project microsite & budget filter form', '₹49,999 Scaler'],
+      ['Clinics, Diagnostics & Coaching', 'Local Maps SEO + Radius Ads', 'Appointment portal & call tracking', '₹24,999 Build'],
+    ],
+  },
   primaryCtaText: 'GET AYODHYA GROWTH PLAN',
   waMessage: 'Hi Rishabh, I am looking for digital marketing, SEO, or website development in Ayodhya.',
   serviceName: 'Digital Marketing Agency Ayodhya',

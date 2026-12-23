@@ -15,6 +15,17 @@ const config: ServiceLandingConfig = {
   h1Highlight: 'IN LUCKNOW.',
   intro:
     'Helping Lucknow businesses across Gomti Nagar, Hazratganj, Indira Nagar, and Shaheed Path scale qualified inquiries through technical SEO, Google Ads, social media marketing, and sub-second websites.',
+  directAnswer:
+    'Digitacurve delivers technical SEO, Google Maps 3-Pack optimization, high-intent Google and Meta lead campaigns, and custom Next.js, Shopify, or WordPress websites for Lucknow real estate builders, healthcare clinics, coaching institutes, and retail brands from ₹24,999.',
+  comparisonTable: {
+    title: 'Lucknow Sector Strategy & Package Matrix',
+    headers: ['Lucknow Corridor & Sector', 'Recommended Strategy', 'Lead Qualification Setup', 'Starting Scope'],
+    rows: [
+      ['Gomti Nagar & Hazratganj B2B / Clinics', 'Local Maps SEO + Exact Search Ads', 'WhatsApp & CRM appointment routing', '₹24,999 Build'],
+      ['Shaheed Path & Real Estate Townships', 'Google Search + Instagram Reels Ads', 'Budget & location pre-qualified forms', '₹49,999 Scaler'],
+      ['Lucknow D2C, Jewellery & Showrooms', 'Shopify / WooCommerce + Meta CAPI', 'Catalog checkout & store visit tracking', 'Custom / ₹49,999'],
+    ],
+  },
   primaryCtaText: 'GET LUCKNOW GROWTH AUDIT',
   waMessage: 'Hi Rishabh, I am looking for digital marketing, SEO, or website development in Lucknow.',
   serviceName: 'Digital Marketing Agency Lucknow',

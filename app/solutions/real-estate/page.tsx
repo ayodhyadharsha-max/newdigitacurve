@@ -50,6 +50,17 @@ const realEstateSchema = {
         acceptedAnswer: { '@type': 'Answer', text: f.a },
       })),
     },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://www.digitacurve.com/solutions/real-estate#webpage',
+      url: 'https://www.digitacurve.com/solutions/real-estate',
+      name: 'Real Estate Lead Generation Agency India | Websites & Ads',
+      isPartOf: { '@id': 'https://www.digitacurve.com/#website' },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', '.aeo-direct-answer'],
+      },
+    },
   ],
 };
 

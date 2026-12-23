@@ -50,6 +50,17 @@ const healthcareSchema = {
         acceptedAnswer: { '@type': 'Answer', text: f.a },
       })),
     },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://www.digitacurve.com/solutions/healthcare#webpage',
+      url: 'https://www.digitacurve.com/solutions/healthcare',
+      name: 'Healthcare & Clinic Website Design & Local SEO India',
+      isPartOf: { '@id': 'https://www.digitacurve.com/#website' },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', '.aeo-direct-answer'],
+      },
+    },
   ],
 };
 

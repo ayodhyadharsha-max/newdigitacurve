@@ -50,6 +50,17 @@ const solarSchema = {
         acceptedAnswer: { '@type': 'Answer', text: f.a },
       })),
     },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://www.digitacurve.com/solutions/solar-energy#webpage',
+      url: 'https://www.digitacurve.com/solutions/solar-energy',
+      name: 'Solar Energy Website & Lead Generation Agency India',
+      isPartOf: { '@id': 'https://www.digitacurve.com/#website' },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', '.aeo-direct-answer'],
+      },
+    },
   ],
 };
 

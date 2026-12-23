@@ -1,12 +1,12 @@
+import type { Metadata } from 'next';
 import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata = buildPageMetadata({
-  title: 'Contact Us | Digital Marketing & Web Agency in Noida',
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Contact Digitacurve | Noida Digital Marketing & Web Studio',
   description:
-    'Contact Digitacurve in Noida for custom Next.js web applications, technical SEO, Google Ads PPC management, and performance marketing.',
+    'Contact Digitacurve in Noida, India for Next.js web development, SEO, GEO/AEO, Google Ads, and qualified lead generation. Direct founder consultation within 24 hours.',
   path: '/company/contact',
 });
-
 
 const contactSchema = {
   '@context': 'https://schema.org',
@@ -14,18 +14,8 @@ const contactSchema = {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        {
-          '@type': 'ListItem',
-          position: 1,
-          name: 'Home',
-          item: 'https://www.digitacurve.com',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
-          name: 'Contact Us',
-          item: 'https://www.digitacurve.com/company/contact',
-        },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.digitacurve.com' },
+        { '@type': 'ListItem', position: 2, name: 'Contact', item: 'https://www.digitacurve.com/company/contact' },
       ],
     },
     {
@@ -33,42 +23,44 @@ const contactSchema = {
       '@id': 'https://www.digitacurve.com/company/contact#webpage',
       url: 'https://www.digitacurve.com/company/contact',
       name: 'Contact Digitacurve Digital Agency',
-      description: 'Get in touch with Digitacurve for custom Next.js web application development, SEO, PPC performance marketing, and digital growth consultation.',
-      mainEntity: {
-        '@type': 'ProfessionalService',
-        name: 'Digitacurve',
-        url: 'https://www.digitacurve.com',
-        telephone: '+91-9315822996',
-        email: 'contact@digitacurve.com',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: 'Sector 62 IT Corridor',
-          addressLocality: 'Noida',
-          addressRegion: 'Uttar Pradesh',
-          postalCode: '201301',
-          addressCountry: 'IN',
-        },
-        openingHoursSpecification: [
-          {
-            '@type': 'OpeningHoursSpecification',
-            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-            opens: '09:00',
-            closes: '20:00',
-          },
-        ],
+      isPartOf: { '@id': 'https://www.digitacurve.com/#website' },
+      about: { '@id': 'https://www.digitacurve.com/#organization' },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1'],
+      },
+    },
+    {
+      '@type': 'LocalBusiness',
+      '@id': 'https://www.digitacurve.com/#noida-studio',
+      name: 'Digitacurve Digital Agency',
+      url: 'https://www.digitacurve.com',
+      telephone: '+91-93158-22996',
+      email: 'contact@digitacurve.com',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Noida',
+        addressRegion: 'Uttar Pradesh',
+        postalCode: '201301',
+        addressCountry: 'IN',
+      },
+      openingHoursSpecification: {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+        opens: '10:00',
+        closes: '20:00',
       },
     },
   ],
 };
 
-export default function ContactLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function ContactLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactSchema) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(contactSchema) }}
+      />
       {children}
     </>
   );

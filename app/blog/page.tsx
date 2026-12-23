@@ -21,8 +21,14 @@ const blogIndexSchema = {
     },
     {
       '@type': 'CollectionPage',
+      '@id': 'https://www.digitacurve.com/blog#webpage',
       name: 'Digitacurve Insights & SEO Playbooks',
       url: 'https://www.digitacurve.com/blog',
+      isPartOf: { '@id': 'https://www.digitacurve.com/#website' },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', '.aeo-direct-answer'],
+      },
       mainEntity: {
         '@type': 'ItemList',
         itemListElement: [
@@ -963,12 +969,21 @@ export default function BlogListingPage() {
           <p className="text-slate-600 text-lg sm:text-xl font-light leading-relaxed max-w-2xl">
             Practical insights on web engineering, technical SEO, Generative Engine Optimization (GEO), and performance advertising.
           </p>
+          <div className="aeo-direct-answer max-w-3xl bg-slate-50 border border-slate-200 p-5 rounded-sm">
+            <p className="text-[10px] font-mono font-bold uppercase tracking-widest text-blue-600 mb-1.5">
+              AEO Playbook Summary — Technical SEO, GEO &amp; Paid Media
+            </p>
+            <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
+              The Digitacurve Knowledge Hub publishes practical implementation guides on technical SEO audits, Generative Engine Optimization (GEO) for AI search citations, exact-match Google Ads lead filtering, Conversion Rate Optimization (CRO), and Next.js engineering for Indian, UAE, and global growth teams.
+            </p>
+          </div>
           <div className="flex flex-wrap gap-2.5 pt-2 text-xs font-bold">
             <Link href="/dubai-uae" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">Dubai &amp; UAE Growth</Link>
             <Link href="/international-growth-agency" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">UK · US · AU · SG</Link>
             <Link href="/seo-services" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">SEO Services India</Link>
             <Link href="/geo-aeo-agency" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">GEO &amp; AEO Agency</Link>
             <Link href="/google-ads-agency" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">Google Ads PPC</Link>
+            <Link href="/influencer-marketing" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">Influencer Marketing</Link>
             <Link href="/web-development" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">Next.js Web Dev</Link>
             <Link href="/ecommerce-performance-marketing" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">Ecommerce &amp; D2C</Link>
             <Link href="/conversion-rate-optimization" className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-600 text-slate-700 hover:text-blue-600">CRO Optimization</Link>
